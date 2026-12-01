@@ -1,0 +1,142 @@
+// Lexio vocabulary – C2 (part 2)
+!level C2
+
+@formal-c2 | Formell & Juristisch | Wortschatz für Verträge, Recht, Verwaltung und Fachliteratur.
+adjudicate|v|əˈdʒuːdɪkeɪt|entscheiden|schlichten; ein Urteil fällen|to make an official decision about a disagreement|A panel will [adjudicate] the dispute.|judge, arbitrate|
+arbitration|n|ˌɑːbɪˈtreɪʃn|das Schiedsverfahren|die Schlichtung|the process of solving a dispute through an independent person|The case went to [arbitration].|mediation, adjudication|
+statute|n|ˈstætʃuːt|das Gesetz|die Satzung; das Statut|a written law passed by a parliament|The rights are protected by [statute].|law, act|
+jurisdiction|n|ˌdʒʊərɪsˈdɪkʃn|die Zuständigkeit|die Gerichtsbarkeit|the official power to make legal decisions|The case falls outside the court's [jurisdiction].|authority, competence|
+litigation|n|ˌlɪtɪˈɡeɪʃn|der Rechtsstreit|das Gerichtsverfahren|the process of taking legal action|The company is facing expensive [litigation].|legal action, lawsuit|
+plaintiff|n|ˈpleɪntɪf|der Kläger|die Klägerin|a person who brings a legal case against someone in court|The [plaintiff] is seeking damages.|claimant|defendant
+defendant|n|dɪˈfendənt|der Angeklagte|die Beklagte|a person in a court who is accused of a crime or sued|The [defendant] pleaded not guilty.|accused|plaintiff
+prosecute|v|ˈprɒsɪkjuːt|strafrechtlich verfolgen|anklagen|to officially accuse someone of a crime in court|Shoplifters will be [prosecuted].|charge, indict|defend
+acquit|v|əˈkwɪt|freisprechen||to decide in court that someone is not guilty|The jury [acquitted] him of all charges.|clear, exonerate|convict
+convict|v|kənˈvɪkt|für schuldig erklären|verurteilen|to decide officially in court that someone is guilty|She was [convicted] of fraud.|find guilty|acquit
+indictment|n|ɪnˈdaɪtmənt|die Anklage|die Anklageschrift; das Armutszeugnis|a formal accusation of a crime; a sign that a system is very bad|The report is a damning [indictment] of the government.|accusation, condemnation|
+testimony|n|ˈtestɪməni|die Zeugenaussage|das Zeugnis; der Beweis|a formal statement made in court|Her [testimony] was crucial to the case.|statement, evidence|
+perjury|n|ˈpɜːdʒəri|der Meineid|die Falschaussage|the crime of telling a lie in court after promising to tell the truth|He was jailed for [perjury].|false testimony|
+clause|n|klɔːz|die Klausel|der Nebensatz|a part of a legal document or contract; a part of a sentence|There's a [clause] in the contract about overtime.|provision, article|
+stipulate|v|ˈstɪpjuleɪt|festlegen|vorschreiben; bestimmen|to state clearly that something must be done, especially in an agreement|The contract [stipulates] a 30-day notice period.|specify, require|
+hereby|adv|ˌhɪəˈbaɪ|hiermit||as a result of this statement (formal)|I [hereby] declare the meeting open.||
+aforementioned|adj|əˈfɔːmenʃənd|oben genannt|vorerwähnt|mentioned earlier (formal)|The [aforementioned] rules apply to all staff.|above-mentioned|
+null and void|exp||null und nichtig|ungültig|having no legal force|The agreement was declared [null and void].|invalid, void|valid
+precedent|n|ˈpresɪdənt|der Präzedenzfall||an action or decision that can be used as an example for later ones|The ruling sets an important [precedent].|model, example|
+ratify|v|ˈrætɪfaɪ|ratifizieren|bestätigen|to make an agreement officially valid by signing it|The treaty was [ratified] by all member states.|approve, sanction|reject
+revoke|v|rɪˈvəʊk|entziehen|widerrufen; aufheben|to officially end a law, decision or permission|His licence was [revoked].|cancel, withdraw|grant
+waive|v|weɪv|verzichten auf|erlassen|to choose not to demand something you have a right to|The bank agreed to [waive] the fee.|forgo, set aside|enforce
+contravene|v|ˌkɒntrəˈviːn|verstoßen gegen|zuwiderhandeln|to break a law or rule|The company [contravened] safety regulations.|break, violate|comply with
+infringe|v|ɪnˈfrɪndʒ|verletzen|verstoßen gegen; eingreifen in|to break a law or limit someone's rights|The new law [infringes] on freedom of speech.|violate, encroach on|respect
+liable|adj|ˈlaɪəbl|haftbar|verantwortlich; anfällig|legally responsible for something|You will be [liable] for any damage.|responsible, accountable|exempt
+exempt|adj|ɪɡˈzempt|befreit|ausgenommen|not required to do or pay something|Charities are [exempt] from tax.|free, excused|liable
+bona fide|adj|ˌbəʊnə ˈfaɪdi|echt|seriös; gutgläubig|real and genuine, not false|Only [bona fide] journalists were allowed in.|genuine, authentic|fake
+inter alia|adv|ˌɪntər ˈeɪliə|unter anderem||among other things (formal)|The report covers, [inter alia], education and health.|among other things|
+de facto|adj|ˌdeɪ ˈfæktəʊ|faktisch|tatsächlich; De-facto-|existing in fact, although not officially|English is the [de facto] language of business.|actual, effective|de jure
+ad hoc|adj|ˌæd ˈhɒk|spontan|ad hoc; eigens dafür|done only when needed, without planning|Decisions were made on an [ad hoc] basis.|improvised, impromptu|planned
+per se|adv|ˌpɜː ˈseɪ|an sich|per se|by itself; in itself|Money isn't bad [per se].|in itself, intrinsically|
+caveat|n|ˈkæviæt|der Vorbehalt|die Einschränkung|a warning that something is only true or possible under certain conditions|I'll agree, with one [caveat].|proviso, condition|
+proviso|n|prəˈvaɪzəʊ|die Bedingung|die Auflage|a condition attached to an agreement|You can go, with the [proviso] that you're back by ten.|condition, stipulation|
+promulgate|v|ˈprɒmlɡeɪt|verkünden|öffentlich bekannt machen; verbreiten|to announce a law officially; to spread an idea|The new rules were [promulgated] last week.|proclaim, publicise|
+expedite|v|ˈekspədaɪt|vorantreiben|beschleunigen|to make a process happen more quickly|We will [expedite] your application.|accelerate, speed up|delay
+commensurate|adj|kəˈmenʃərət|entsprechend|angemessen|matching something in size, quality or amount|Salary will be [commensurate] with experience.|proportionate, appropriate|disproportionate
+incumbent upon|exp||obliegen|die Pflicht sein von|necessary as a duty (formal)|It is [incumbent upon] us to help.|required of|
+heretofore|adv|ˌhɪətuˈfɔː|bisher|bis jetzt|until now (formal)|Scientists found a [heretofore] unknown species.|until now, previously|
+pursuant to|prep|pəˈsjuːənt tə|gemäß|entsprechend|in accordance with (formal)|[Pursuant to] section 4, the contract is terminated.|in accordance with, according to|
+remuneration|n|rɪˌmjuːnəˈreɪʃn|die Vergütung|das Entgelt|payment for work or services (formal)|The [remuneration] package includes a car.|pay, salary|
+tenure|n|ˈtenjə|die Amtszeit|die Festanstellung; der Besitz|the period of time when someone holds a job; a permanent academic position|During her [tenure] as director, sales doubled.|term, incumbency|
+compliance|n|kəmˈplaɪəns|die Einhaltung|die Befolgung; die Compliance|the practice of obeying rules or requests|The company must ensure [compliance] with the law.|adherence, conformity|violation
+due diligence|n|ˌdjuː ˈdɪlɪdʒəns|die Sorgfaltspflicht|die gründliche Prüfung|careful investigation before making a business decision|Investors must carry out [due diligence].||
+fiduciary|adj|fɪˈdjuːʃəri|treuhänderisch||involving trust, especially when one person manages money for another|Directors have a [fiduciary] duty to shareholders.||
+indemnify|v|ɪnˈdemnɪfaɪ|schadlos halten|absichern; entschädigen|to promise to pay for damage or loss|The insurer will [indemnify] you against any loss.|insure, compensate|
+
+@abstract-c2 | Abstrakte Begriffe | Nomen für komplexe Ideen, Haltungen und Zusammenhänge.
+dichotomy|n|daɪˈkɒtəmi|die Dichotomie|der Gegensatz; die Zweiteilung|a difference between two completely opposite ideas or things|There's a [dichotomy] between what he says and what he does.|division, contrast|
+paradox|n|ˈpærədɒks|das Paradox|der Widerspruch|a situation or statement that seems impossible because it contains two opposite facts|It's a [paradox] that we feel lonely in crowded cities.|contradiction, anomaly|
+conundrum|n|kəˈnʌndrəm|das Rätsel|die verzwickte Frage|a confusing and difficult problem|How to fund the project is a real [conundrum].|puzzle, enigma|
+dilemma|n|dɪˈlemə|das Dilemma|die Zwickmühle|a situation in which you have to make a difficult choice|I'm in a [dilemma] about whether to accept the job.|quandary|
+predicament|n|prɪˈdɪkəmənt|die missliche Lage|die Zwangslage|an unpleasant situation that is difficult to get out of|She was in a terrible [predicament].|plight, quandary|
+plight|n|plaɪt|die Notlage|das Elend|a very difficult or dangerous situation|The film highlights the [plight] of refugees.|predicament, hardship|
+impetus|n|ˈɪmpɪtəs|der Anstoß|der Impuls; die Triebkraft|something that encourages a process to happen or develop faster|The crisis gave new [impetus] to the reforms.|momentum, stimulus|
+catalyst|n|ˈkætəlɪst|der Katalysator|der Auslöser|a person or thing that causes an important change|The protests were a [catalyst] for change.|trigger, stimulus|
+juncture|n|ˈdʒʌŋktʃə|der Zeitpunkt|der Augenblick; die Phase|a particular point in time or stage in a series of events|At this [juncture], we need to make a decision.|point, stage|
+ramification|n|ˌræmɪfɪˈkeɪʃn|die Tragweite|die Auswirkung; die Folge|a possible result of an action, often complicated and unexpected|The decision has serious legal [ramifications].|consequence, implication|
+repercussion|n|ˌriːpəˈkʌʃn|die Rückwirkung|die Konsequenz; das Nachspiel|an unexpected, usually bad, result of an action|The scandal had [repercussions] for the whole party.|consequence, fallout|
+propensity|n|prəˈpensəti|der Hang|die Neigung|a natural tendency to behave in a particular way|He has a [propensity] to exaggerate.|tendency, inclination|
+predilection|n|ˌpriːdɪˈlekʃn|die Vorliebe|die Schwäche für|a strong liking for something|She has a [predilection] for spicy food.|preference, fondness|aversion
+aversion|n|əˈvɜːʃn|die Abneigung|die Aversion|a strong dislike of something|He has an [aversion] to hard work.|dislike, distaste|predilection
+animosity|n|ˌænɪˈmɒsəti|die Feindseligkeit|der Groll|a strong feeling of dislike or anger|There's a lot of [animosity] between the two teams.|hostility, antagonism|friendship
+camaraderie|n|ˌkæməˈrɑːdəri|die Kameradschaft|der Zusammenhalt|a feeling of friendship and trust among people who spend a lot of time together|There's a great sense of [camaraderie] in the team.|fellowship, solidarity|
+complacency|n|kəmˈpleɪsnsi|die Selbstzufriedenheit|die Selbstgefälligkeit; die Nachlässigkeit|a feeling of being too satisfied, so that you stop trying|There's no room for [complacency].|smugness|vigilance
+integrity|n|ɪnˈteɡrəti|die Integrität|die Rechtschaffenheit|the quality of being honest and having strong moral principles|She's a woman of great [integrity].|honesty, probity|dishonesty
+probity|n|ˈprəʊbəti|die Redlichkeit|die Unbestechlichkeit|complete honesty (formal)|Nobody doubts the [probity] of the judge.|integrity, honesty|corruption
+hubris|n|ˈhjuːbrɪs|die Hybris|die Überheblichkeit; der Hochmut|too much pride, often leading to failure|The CEO's [hubris] led to the company's downfall.|arrogance, conceit|humility
+humility|n|hjuːˈmɪləti|die Demut|die Bescheidenheit|the quality of not being proud|He accepted the award with [humility].|modesty, humbleness|arrogance, hubris
+zeitgeist|n|ˈzaɪtɡaɪst|der Zeitgeist||the general beliefs and ideas typical of a particular period|The film perfectly captures the [zeitgeist] of the 1960s.|spirit of the age|
+ethos|n|ˈiːθɒs|das Ethos|die Grundhaltung; die Philosophie|the set of beliefs and values of a person or group|The school has a strong [ethos] of community.|values, spirit|
+rapport|n|ræˈpɔː|der gute Draht|das gute Verhältnis|a good relationship in which people understand each other well|She quickly built a [rapport] with her students.|bond, affinity|
+affinity|n|əˈfɪnəti|die Affinität|die Verbundenheit; die Vorliebe|a natural liking for or understanding of someone or something|He has a strong [affinity] for nature.|kinship, empathy|
+disparity|n|dɪˈspærəti|das Gefälle|die Ungleichheit; die Diskrepanz|a large difference, especially an unfair one|There's a huge [disparity] between rich and poor.|inequality, gap|parity
+dearth|n|dɜːθ|der Mangel|die Knappheit|a lack of something (formal)|There's a [dearth] of good teachers in the area.|shortage, scarcity|abundance
+plethora|n|ˈpleθərə|die Fülle|die Unmenge; das Überangebot|a very large amount of something, often more than needed|There's a [plethora] of apps to choose from.|abundance, glut|dearth
+semblance|n|ˈsembləns|der Anschein|ein gewisses Maß|a situation that seems to exist although it may not|We tried to keep some [semblance] of normality.|appearance, veneer|
+facade|n|fəˈsɑːd|die Fassade|der Schein|a false appearance hiding someone's real feelings; the front of a building|Behind her cheerful [facade] she was very lonely.|front, veneer|
+veneer|n|vəˈnɪə|der Anstrich|der Firnis; das Furnier|a thin layer hiding the real nature of someone or something|Beneath his [veneer] of politeness, he was furious.|facade, surface|
+anomaly|n|əˈnɒməli|die Anomalie|die Unregelmäßigkeit; die Abweichung|something that is different from what is usual or expected|The results showed a strange [anomaly].|irregularity, aberration|norm
+epitome|n|ɪˈpɪtəmi|der Inbegriff|das Musterbeispiel|a perfect example of a quality or type of thing|She is the [epitome] of elegance.|embodiment, essence|
+status quo|n|ˌsteɪtəs ˈkwəʊ|der Status quo|der gegenwärtige Zustand|the existing situation|They want to maintain the [status quo].|current situation|
+trade-off|n|ˈtreɪd ɒf|der Zielkonflikt|die Abwägung; der Kompromiss|a balance between two things you want but cannot both have|There's a [trade-off] between speed and quality.|compromise, balance|
+hindsight|n|ˈhaɪndsaɪt|die Rückschau|im Nachhinein|understanding a situation only after it has happened|In [hindsight], I should have taken the job.|retrospect|foresight
+foresight|n|ˈfɔːsaɪt|die Weitsicht|der Weitblick|the ability to judge what will happen in the future and plan for it|She had the [foresight] to save some money.|vision, prudence|hindsight
+legacy|n|ˈleɡəsi|das Vermächtnis|das Erbe|something passed on from the past or from an earlier time|The war left a [legacy] of bitterness.|heritage, inheritance|
+tenet|n|ˈtenɪt|der Grundsatz|das Prinzip; der Lehrsatz|one of the main principles of a belief or theory|Non-violence is a central [tenet] of his philosophy.|principle, doctrine|
+vicissitudes|n|vɪˈsɪsɪtjuːdz|die Wechselfälle|die Höhen und Tiefen|unexpected changes, especially ones that make things worse|She survived the [vicissitudes] of a long career.|ups and downs, fluctuations|
+tenacity|n|təˈnæsəti|die Beharrlichkeit|die Zähigkeit; die Hartnäckigkeit|determination to continue despite difficulties|Her [tenacity] finally paid off.|persistence, determination|
+acumen|n|ˈækjəmən|der Scharfsinn|das Gespür|the ability to make good judgements, especially in business|She's known for her business [acumen].|shrewdness, insight|
+candour|n|ˈkændə|die Offenheit|die Aufrichtigkeit|the quality of being honest and direct|I appreciate your [candour].|frankness, openness|evasiveness
+aplomb|n|əˈplɒm|die Souveränität|die Gelassenheit|great confidence and skill in a difficult situation|She handled the crisis with [aplomb].|poise, composure|
+malaise|n|məˈleɪz|das Unbehagen|die Misere; das Unwohlsein|a general feeling that something is wrong, without knowing exactly what|There's a deep economic [malaise] in the region.|unease, depression|
+
+@rhetoric | Literatur & Rhetorik | Stilmittel, Kritik und literarische Sprache.
+allegory|n|ˈæləɡəri|die Allegorie|das Gleichnis|a story in which characters and events represent deeper meanings|The novel is an [allegory] of the Russian Revolution.|parable, fable|
+allusion|n|əˈluːʒn|die Anspielung||an indirect reference to something|The title is an [allusion] to a Shakespeare play.|reference, hint|
+anecdote|n|ˈænɪkdəʊt|die Anekdote||a short, interesting story about a real event|He told a funny [anecdote] about his childhood.|story, tale|
+cliché|n|ˈkliːʃeɪ|das Klischee|die Floskel|an idea or phrase used so often that it is no longer interesting|The speech was full of [clichés].|platitude, stereotype|
+connotation|n|ˌkɒnəˈteɪʃn|die Konnotation|die Nebenbedeutung|a feeling or idea suggested by a word in addition to its basic meaning|The word "cheap" has negative [connotations].|association, overtone|
+euphemism|n|ˈjuːfəmɪzəm|der Euphemismus|die beschönigende Umschreibung|a polite word used to avoid saying something unpleasant|"Passed away" is a [euphemism] for "died".||
+hyperbole|n|haɪˈpɜːbəli|die Übertreibung|die Hyperbel|a way of speaking that makes something sound much bigger or better than it is|Calling it the best film ever made is pure [hyperbole].|exaggeration, overstatement|understatement
+irony|n|ˈaɪrəni|die Ironie||a situation that is strange because it is the opposite of what you expect; using words to mean the opposite|The [irony] is that he became a teacher himself.|sarcasm, paradox|
+metaphor|n|ˈmetəfə|die Metapher|das Sprachbild|a word or phrase that describes something by comparing it to something else|"A sea of troubles" is a [metaphor].|image, figure of speech|
+narrative|n|ˈnærətɪv|das Narrativ|die Erzählung; die Darstellung|a story or description of events; a way of explaining events|The government's [narrative] is not convincing.|story, account|
+pathos|n|ˈpeɪθɒs|das Pathos|die Ergriffenheit|the quality in a situation or story that makes you feel sadness or pity|The final scene is full of [pathos].|poignancy, emotion|
+poignant|adj|ˈpɔɪnjənt|ergreifend|berührend; bewegend|causing a strong feeling of sadness|It was a [poignant] reminder of the war.|moving, touching|
+prose|n|prəʊz|die Prosa||written language in its ordinary form, not poetry|Her [prose] is clear and elegant.|writing|verse, poetry
+satire|n|ˈsætaɪə|die Satire||using humour to criticise people or ideas|The show is a brilliant political [satire].|parody, lampoon|
+subtext|n|ˈsʌbtekst|der Subtext|die unterschwellige Botschaft|a hidden meaning in what someone says or writes|The [subtext] of the speech was clear.|undertone, implication|
+verbose|adj|vɜːˈbəʊs|weitschweifig|wortreich; langatmig|using more words than needed|His writing is very [verbose].|wordy, long-winded|concise, succinct
+concise|adj|kənˈsaɪs|prägnant|knapp; kurz und bündig|short and clear, giving only necessary information|Please give a [concise] summary.|succinct, brief|verbose, wordy
+succinct|adj|səkˈsɪŋkt|kurz und bündig|prägnant; knapp|expressed clearly in a few words|Her answer was [succinct] and to the point.|concise, terse|verbose
+eloquence|n|ˈeləkwəns|die Eloquenz|die Beredsamkeit; die Redekunst|the ability to speak or write well and persuasively|He spoke with great [eloquence].|fluency, articulacy|
+rhetorical question|n|rɪˌtɒrɪkl ˈkwestʃən|die rhetorische Frage||a question asked for effect, not to get an answer|"Who cares?" is a [rhetorical question].||
+understatement|n|ˌʌndəˈsteɪtmənt|die Untertreibung|das Understatement|a statement that makes something seem less important than it really is|To say she was annoyed is an [understatement].|litotes|exaggeration, hyperbole
+platitude|n|ˈplætɪtjuːd|die Plattitüde|die Binsenweisheit|a statement that is true but boring because it has been said many times|His speech was full of empty [platitudes].|cliché, truism|
+eulogy|n|ˈjuːlədʒi|die Grabrede|die Lobrede|a speech praising someone, especially at a funeral|Her son gave a moving [eulogy].|tribute, panegyric|
+diatribe|n|ˈdaɪətraɪb|die Schmährede|die Hetzrede|an angry speech or piece of writing attacking someone|He launched into a [diatribe] against the media.|tirade, rant|
+tirade|n|taɪˈreɪd|die Tirade|der Wortschwall|a long angry speech criticising someone|She delivered a [tirade] against her ex-husband.|rant, diatribe|
+parody|n|ˈpærədi|die Parodie||a piece of writing or music that copies a style in an exaggerated way to be funny|The film is a [parody] of horror movies.|spoof, satire|
+protagonist|n|prəˈtæɡənɪst|die Hauptfigur|der Protagonist; der Vorkämpfer|the main character in a story; a supporter of an idea|The [protagonist] is a young detective.|hero, lead|antagonist
+antagonist|n|ænˈtæɡənɪst|der Gegenspieler|der Antagonist; der Widersacher|a person who opposes another, especially in a story|The [antagonist] is a corrupt politician.|opponent, adversary|protagonist
+denouement|n|deɪˈnuːmɒ̃|die Auflösung|der Ausgang einer Handlung|the end of a story in which everything is explained|The film has a surprising [denouement].|conclusion, resolution|
+foreshadow|v|fɔːˈʃædəʊ|vorausdeuten|ankündigen; vorwegnehmen|to be a sign of something that will happen later|The storm [foreshadows] the tragedy to come.|presage, prefigure|
+evocative|adj|ɪˈvɒkətɪv|stimmungsvoll|eindrucksvoll; beschwörend|making you remember or imagine something|The music is [evocative] of summer nights.|redolent, suggestive|
+lyrical|adj|ˈlɪrɪkl|lyrisch|gefühlvoll; schwärmerisch|expressing strong emotions in a beautiful way|The book contains some [lyrical] descriptions of nature.|poetic, expressive|
+prosaic|adj|prəˈzeɪɪk|prosaisch|nüchtern; alltäglich|ordinary and not interesting or imaginative|The truth was far more [prosaic].|mundane, dull|imaginative
+pithy|adj|ˈpɪθi|markig|prägnant; treffend|short but expressed in a clever way|She's known for her [pithy] remarks.|succinct, terse|verbose
+trite|adj|traɪt|abgedroschen|banal; nichtssagend|used so often that it is no longer interesting|The film's message was rather [trite].|hackneyed, banal|original
+hackneyed|adj|ˈhæknid|abgegriffen|abgedroschen; klischeehaft|used so often that it has lost its effect|It's a [hackneyed] plot about a lost treasure.|clichéd, trite|fresh
+oxymoron|n|ˌɒksɪˈmɔːrɒn|das Oxymoron||a phrase combining two words with opposite meanings|"Deafening silence" is an [oxymoron].||
+alliteration|n|əˌlɪtəˈreɪʃn|die Alliteration|der Stabreim|the use of the same sound at the start of several words|"Peter Piper picked" is an example of [alliteration].||
+critique|n|krɪˈtiːk|die Kritik|die kritische Analyse|a careful written examination of a subject, giving an opinion|She wrote a detailed [critique] of the novel.|review, analysis|
+acclaim|n|əˈkleɪm|die Anerkennung|der Beifall; das Lob|praise and approval, especially for an achievement|The book received critical [acclaim].|praise, applause|criticism
+scathing|adj|ˈskeɪðɪŋ|vernichtend|beißend; scharf|severely critical|The film received a [scathing] review.|withering, harsh|complimentary
+ambiguity|n|ˌæmbɪˈɡjuːəti|die Mehrdeutigkeit|die Zweideutigkeit|the state of having more than one possible meaning|The poem's [ambiguity] is part of its charm.|vagueness, equivocality|clarity
+imagery|n|ˈɪmɪdʒəri|die Bildsprache|die Bilder|language that produces pictures in the mind|The poem is full of vivid [imagery].|symbolism, figurative language|
+genre|n|ˈʒɒnrə|das Genre|die Gattung|a style or category of art, music or literature|Science fiction is my favourite [genre].|category, type|

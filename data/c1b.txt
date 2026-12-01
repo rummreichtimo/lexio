@@ -1,0 +1,143 @@
+// Lexio vocabulary – C1 (part 2)
+!level C1
+
+@politics-c1 | Politik & Macht | Institutionen, Wahlen und öffentliche Debatten auf hohem Niveau.
+accountability|n|əˌkaʊntəˈbɪləti|die Rechenschaftspflicht|die Verantwortlichkeit|the fact of being responsible for your decisions and having to explain them|There's a lack of [accountability] in the system.|responsibility, answerability|
+austerity|n|ɒˈsterəti|die Sparpolitik|die Sparmaßnahmen; die Strenge|a situation in which a government cuts spending to reduce debt|Years of [austerity] have damaged public services.|cutbacks, belt-tightening|
+bureaucracy|n|bjʊəˈrɒkrəsi|die Bürokratie|der Verwaltungsapparat|a complicated system of rules and official processes|Small businesses complain about excessive [bureaucracy].|administration, red tape|
+red tape|n|ˌred ˈteɪp|der Papierkrieg|die Bürokratie; der Amtsschimmel|official rules that seem unnecessary and cause delay|Cutting through the [red tape] took months.|bureaucracy|
+coalition|n|ˌkəʊəˈlɪʃn|die Koalition|das Bündnis|a government formed by two or more political parties working together|The two parties formed a [coalition].|alliance, partnership|
+constituency|n|kənˈstɪtʃuənsi|der Wahlkreis|die Wählerschaft|an area whose voters elect a representative to parliament|She represents a rural [constituency].|electoral district|
+constitution|n|ˌkɒnstɪˈtjuːʃn|die Verfassung|das Grundgesetz|the set of basic laws by which a country is governed|The right to free speech is guaranteed by the [constitution].|charter|
+enact|v|ɪˈnækt|erlassen|verabschieden; inszenieren|to make a proposal into law|The new law was [enacted] last year.|pass, decree|repeal
+repeal|v|rɪˈpiːl|aufheben|außer Kraft setzen|to officially end a law|The ban was [repealed] in 2010.|revoke, rescind|enact
+sovereignty|n|ˈsɒvrənti|die Souveränität|die Hoheit|complete power to govern a country|The country fiercely defends its [sovereignty].|independence, autonomy|
+autonomy|n|ɔːˈtɒnəmi|die Autonomie|die Selbstbestimmung; die Eigenständigkeit|the freedom to govern or control yourself|The region has gained greater [autonomy].|independence, self-rule|dependence
+grassroots|adj|ˈɡrɑːsruːts|Basis-|von der Basis ausgehend|involving ordinary people in a society rather than its leaders|The movement began as a [grassroots] campaign.|popular, local|
+lobby|v|ˈlɒbi|Lobbyarbeit betreiben|beeinflussen; sich einsetzen|to try to influence politicians on a particular issue|Farmers are [lobbying] for more subsidies.|campaign, press|
+polarised|adj|ˈpəʊləraɪzd|gespalten|polarisiert|divided into two opposing groups|Public opinion is deeply [polarised].|divided, split|united
+populism|n|ˈpɒpjəlɪzəm|der Populismus||politics that claims to represent ordinary people against elites|The rise of [populism] worries many observers.||
+propaganda|n|ˌprɒpəˈɡændə|die Propaganda||information, often false, used to influence public opinion|The state media is full of government [propaganda].|disinformation|
+referendum|n|ˌrefəˈrendəm|der Volksentscheid|das Referendum|a vote in which all the people of a country decide on a single issue|The country held a [referendum] on independence.|plebiscite|
+scandal|n|ˈskændl|der Skandal||an action or event that shocks people because it is morally or legally wrong|The minister resigned over a financial [scandal].|outrage, disgrace|
+transparency|n|trænsˈpærənsi|die Transparenz|die Durchschaubarkeit|the quality of being open and honest about decisions|Voters demand more [transparency] from politicians.|openness, clarity|secrecy
+unrest|n|ʌnˈrest|die Unruhen|die Unruhe|a situation in which people are angry and likely to protest or fight|The price rises led to social [unrest].|turmoil, disorder|calm
+uprising|n|ˈʌpraɪzɪŋ|der Aufstand|die Erhebung|a situation in which people fight against those in power|The [uprising] was brutally crushed.|rebellion, revolt|
+veto|n|ˈviːtəʊ|das Veto|das Einspruchsrecht|the right to officially refuse or stop a decision|The president used his [veto] to block the bill.|rejection, ban|
+bill|n|bɪl|der Gesetzentwurf|die Rechnung|a written proposal for a new law|The [bill] was passed by a narrow majority.|draft law|
+turnout|n|ˈtɜːnaʊt|die Wahlbeteiligung|die Beteiligung|the number of people who vote in an election|[Turnout] was lower than in previous elections.|attendance, participation|
+incumbent|n|ɪnˈkʌmbənt|der Amtsinhaber|die Amtsinhaberin|a person who currently holds an official position|The [incumbent] is expected to win again.|officeholder|challenger
+landslide|n|ˈlændslaɪd|der Erdrutschsieg|der Erdrutsch|an election win by a very large majority; a mass of earth falling down a slope|The party won by a [landslide].|overwhelming victory|
+rhetoric|n|ˈretərɪk|die Rhetorik|leere Worte; die Phrasendrescherei|speech or writing intended to persuade, often seen as insincere|His speech was full of empty [rhetoric].|oratory|
+dissent|n|dɪˈsent|der Widerspruch|die abweichende Meinung; der Dissens|strong disagreement with official or popular opinion|The regime does not tolerate [dissent].|disagreement, opposition|assent
+censor|v|ˈsensə|zensieren||to remove parts of a book, film or news considered offensive or politically unacceptable|The film was heavily [censored].|suppress, ban|
+marginalise|v|ˈmɑːdʒɪnəlaɪz|an den Rand drängen|ausgrenzen; marginalisieren|to make a person or group feel unimportant and without power|Many elderly people feel [marginalised].|sideline, exclude|include
+oppress|v|əˈpres|unterdrücken|bedrücken|to treat people cruelly and unfairly, especially by limiting their freedom|The regime [oppressed] ethnic minorities.|persecute, subjugate|liberate
+exploit|v|ɪkˈsplɔɪt|ausbeuten|ausnutzen; nutzen|to treat someone unfairly for your own advantage; to use something well|Workers were [exploited] and badly paid.|take advantage of, abuse|
+mandate|n|ˈmændeɪt|das Mandat|der Auftrag|the authority given to a government by voters to do something|The government has a clear [mandate] for reform.|authority, authorisation|
+partisan|adj|ˌpɑːtɪˈzæn|parteiisch|parteipolitisch|strongly supporting one person or political group|The debate became bitterly [partisan].|one-sided|bipartisan, impartial
+bipartisan|adj|ˌbaɪpɑːtɪˈzæn|überparteilich||involving two political parties working together|The bill has [bipartisan] support.|cross-party|partisan
+electorate|n|ɪˈlektərət|die Wählerschaft|die Wähler|all the people in a country or area who are allowed to vote|The [electorate] rejected the proposal.|voters, constituents|
+ideology|n|ˌaɪdiˈɒlədʒi|die Ideologie|die Weltanschauung|a set of beliefs, especially political ones|The party has abandoned its socialist [ideology].|doctrine, creed|
+welfare state|n|ˌwelfeə ˈsteɪt|der Sozialstaat|der Wohlfahrtsstaat|a system in which the government provides services such as healthcare and pensions|Scandinavia is known for its generous [welfare state].||
+amnesty|n|ˈæmnəsti|die Amnestie|der Straferlass|an official order that frees prisoners or forgives a crime|The government declared an [amnesty] for political prisoners.|pardon|
+asylum|n|əˈsaɪləm|das Asyl||protection given by a country to someone who has fled danger in their own country|He applied for political [asylum].|refuge, sanctuary|
+deport|v|dɪˈpɔːt|abschieben|ausweisen|to force someone to leave a country, usually back to their own|He was [deported] for overstaying his visa.|expel, banish|
+summit|n|ˈsʌmɪt|der Gipfel|das Gipfeltreffen|an important meeting between government leaders; the top of a mountain|World leaders met at a climate [summit].|conference, meeting|
+sanction|n|ˈsæŋkʃn|die Sanktion|die Billigung|an official order to stop trade or contact with a country as punishment|The UN imposed [sanctions] on the regime.|penalty, embargo|
+diplomacy|n|dɪˈpləʊməsi|die Diplomatie|das diplomatische Geschick|managing relations between countries; skill in dealing with people|The crisis was solved through [diplomacy].|negotiation, tact|
+stalemate|n|ˈsteɪlmeɪt|die Pattsituation|der Stillstand; das Patt|a situation in which neither side can make progress|The talks ended in [stalemate].|deadlock, impasse|breakthrough
+
+@psychology | Psychologie & Verhalten | Denken, Fühlen und menschliches Verhalten verstehen.
+cognitive|adj|ˈkɒɡnətɪv|kognitiv|geistig; Erkenntnis-|connected with thinking, learning and remembering|Reading improves [cognitive] skills.|mental, intellectual|
+perception|n|pəˈsepʃn|die Wahrnehmung|die Auffassung|the way you notice or understand something|Our [perception] of time changes as we age.|awareness, impression|
+subconscious|adj|ˌsʌbˈkɒnʃəs|unterbewusst||existing in the mind without being consciously known|His fear of dogs is [subconscious].|unconscious, latent|conscious
+trauma|n|ˈtrɔːmə|das Trauma||severe shock or distress caused by an extremely upsetting experience|Many soldiers suffer from [trauma] after the war.|shock, distress|
+resilience|n|rɪˈzɪliəns|die Widerstandsfähigkeit|die Resilienz; die Belastbarkeit|the ability to recover quickly from difficulties|Children often show remarkable [resilience].|toughness, adaptability|vulnerability
+vulnerable|adj|ˈvʌlnərəbl|verletzlich|verwundbar; gefährdet|easily hurt physically or emotionally|Old people are particularly [vulnerable] to the cold.|exposed, susceptible|resilient
+anxiety|n|æŋˈzaɪəti|die Angst|die Besorgnis; die Angststörung|a feeling of worry or nervousness|Exams cause a lot of [anxiety] for students.|worry, unease|calm
+self-esteem|n|ˌself ɪˈstiːm|das Selbstwertgefühl|das Selbstbewusstsein|confidence in your own value and abilities|Bullying can seriously damage [self-esteem].|self-worth|
+impulsive|adj|ɪmˈpʌlsɪv|impulsiv|spontan; unüberlegt|acting suddenly without thinking about the results|He's very [impulsive] with money.|rash, hasty|cautious
+compulsive|adj|kəmˈpʌlsɪv|zwanghaft|krankhaft|unable to stop doing something, especially something harmful|He's a [compulsive] gambler.|obsessive, addicted|
+obsessed|adj|əbˈsest|besessen|versessen|thinking about someone or something all the time|She's [obsessed] with her weight.|fixated, preoccupied|
+conformity|n|kənˈfɔːməti|die Anpassung|die Konformität|behaviour that follows the usual standards of a group|There's strong pressure towards [conformity] at school.|compliance, conventionality|nonconformity
+deprive|v|dɪˈpraɪv|berauben|vorenthalten; entziehen|to take something important away from someone|The prisoners were [deprived] of sleep.|deny, rob|
+empathise|v|ˈempəθaɪz|sich einfühlen|mitfühlen|to understand another person's feelings and experiences|It's hard to [empathise] with someone so rude.|sympathise, identify with|
+grief|n|ɡriːf|die Trauer|der Kummer|great sadness, especially when someone dies|She was overcome with [grief].|sorrow, mourning|joy
+gratification|n|ˌɡrætɪfɪˈkeɪʃn|die Befriedigung|die Genugtuung|a feeling of pleasure, especially when a desire is satisfied|Children often want instant [gratification].|satisfaction, pleasure|
+inhibition|n|ˌɪnhɪˈbɪʃn|die Hemmung||a feeling of embarrassment that stops you behaving naturally|After a few drinks, he lost all his [inhibitions].|reserve, restraint|
+introvert|n|ˈɪntrəvɜːt|der introvertierte Mensch|der Introvertierte|a quiet person who prefers being alone or with few people|As an [introvert], I find parties exhausting.||extrovert
+extrovert|n|ˈekstrəvɜːt|der extrovertierte Mensch|der Extrovertierte|a lively, confident person who enjoys being with others|She's a natural [extrovert] who loves meeting people.||introvert
+mindset|n|ˈmaɪndset|die Denkweise|die Einstellung; die Mentalität|a set of attitudes or ways of thinking|You need a positive [mindset] to succeed.|attitude, outlook|
+morale|n|məˈrɑːl|die Moral|die Stimmung; die Kampfmoral|the level of confidence and enthusiasm in a group|Staff [morale] is very low after the job cuts.|spirit, confidence|
+nostalgia|n|nɒˈstældʒə|die Nostalgie|die Sehnsucht nach früher|a feeling of happiness mixed with sadness when you think about the past|The song filled me with [nostalgia].|longing, wistfulness|
+phobia|n|ˈfəʊbiə|die Phobie|die krankhafte Angst|an extreme and unreasonable fear of something|She has a [phobia] of flying.|fear, dread|
+procrastinate|v|prəʊˈkræstɪneɪt|prokrastinieren|aufschieben; trödeln|to keep delaying things you should do|I always [procrastinate] when I have an essay to write.|dawdle, stall|
+rational|adj|ˈræʃnəl|rational|vernünftig|based on reason rather than emotions|There must be a [rational] explanation.|logical, reasonable|irrational
+irrational|adj|ɪˈræʃənl|irrational|unvernünftig|not based on clear thought or reason|He has an [irrational] fear of spiders.|illogical, unreasonable|rational
+stimulus|n|ˈstɪmjələs|der Reiz|der Anreiz; der Stimulus|something that causes a reaction or makes something develop|Babies respond to every [stimulus] around them.|trigger|
+temperament|n|ˈtemprəmənt|das Temperament|das Wesen; die Veranlagung|a person's basic nature, shown in how they behave and react|She has a calm [temperament].|disposition, nature|
+trait|n|treɪt|die Eigenschaft|der Charakterzug; das Merkmal|a particular quality in someone's character|Patience is one of her best [traits].|characteristic, quality|
+instinct|n|ˈɪnstɪŋkt|der Instinkt|das Bauchgefühl|a natural tendency to behave in a particular way without thinking|Trust your [instincts].|intuition, gut feeling|
+intuition|n|ˌɪntjuˈɪʃn|die Intuition|das Gespür|the ability to know something without proof or conscious reasoning|My [intuition] told me something was wrong.|instinct, sixth sense|
+denial|n|dɪˈnaɪəl|die Verleugnung|das Leugnen; die Ablehnung|refusing to accept that something unpleasant is true|He's in [denial] about his drinking problem.|refusal, rejection|acceptance
+overcome|v|ˌəʊvəˈkʌm|überwinden|bewältigen|to succeed in dealing with a problem or difficulty|She [overcame] her fear of public speaking.|conquer, get over|
+well-being|n|ˌwel ˈbiːɪŋ|das Wohlbefinden||the state of feeling healthy and happy|Exercise is good for your mental [well-being].|welfare, wellness|
+mental health|n|ˌmentl ˈhelθ|die psychische Gesundheit|die seelische Gesundheit|a person's condition with regard to their emotional and psychological well-being|Talking about [mental health] is no longer taboo.||
+therapy|n|ˈθerəpi|die Therapie|die Behandlung|treatment that helps someone with physical or mental problems|She's been in [therapy] for two years.|counselling, treatment|
+counselling|n|ˈkaʊnsəlɪŋ|die Beratung|die psychologische Beratung|professional advice and support for personal problems|The school offers free [counselling].|therapy, guidance|
+manipulate|v|məˈnɪpjuleɪt|manipulieren|beeinflussen|to control or influence someone cleverly and unfairly|He [manipulated] her into giving him money.|exploit, influence|
+gullible|adj|ˈɡʌləbl|leichtgläubig|naiv; gutgläubig|easily tricked because you believe everything people tell you|Only [gullible] people fall for such scams.|credulous, naive|sceptical
+complacent|adj|kəmˈpleɪsnt|selbstgefällig|selbstzufrieden; nachlässig|too satisfied with yourself, so that you stop trying hard|We can't afford to become [complacent].|smug, self-satisfied|vigilant
+aspiration|n|ˌæspəˈreɪʃn|das Streben|die Bestrebung; der Wunsch|a strong desire to achieve something|She has [aspirations] to become a politician.|ambition, goal|
+apathy|n|ˈæpəθi|die Gleichgültigkeit|die Apathie; die Teilnahmslosigkeit|lack of interest or enthusiasm|Voter [apathy] is a growing problem.|indifference|enthusiasm
+dwell on|pv||grübeln über|nicht loskommen von|to keep thinking or talking about something, especially something unpleasant|Try not to [dwell on] your mistakes.|brood over, ruminate on|
+envy|n|ˈenvi|der Neid|die Missgunst|the feeling of wanting something someone else has|She looked at his new car with [envy].|jealousy, resentment|
+elated|adj|iˈleɪtɪd|überglücklich|begeistert; in Hochstimmung|extremely happy and excited|We were [elated] by the news.|overjoyed, ecstatic|dejected
+
+@character-c1 | Charakter & Auftreten | Menschen präzise beschreiben – positiv wie negativ.
+assertive|adj|əˈsɜːtɪv|durchsetzungsfähig|bestimmt; selbstbewusst|behaving confidently and stating your opinions clearly|You need to be more [assertive] in meetings.|forceful, self-assured|timid, submissive
+conscientious|adj|ˌkɒnʃiˈenʃəs|gewissenhaft|pflichtbewusst|careful to do your work well and thoroughly|She's a very [conscientious] student.|diligent, dutiful|careless
+diligent|adj|ˈdɪlɪdʒənt|fleißig|sorgfältig; emsig|working hard and carefully|He's a [diligent] worker.|hard-working, industrious|lazy
+meticulous|adj|məˈtɪkjələs|akribisch|peinlich genau|very careful and paying great attention to every detail|He keeps [meticulous] records.|painstaking, thorough|careless, sloppy
+decisive|adj|dɪˈsaɪsɪv|entschlussfreudig|entschlossen; entscheidend|able to make decisions quickly and with confidence|We need a [decisive] leader.|resolute, determined|indecisive
+indecisive|adj|ˌɪndɪˈsaɪsɪv|unentschlossen|zögerlich|unable to make decisions quickly|He's too [indecisive] to run a company.|hesitant, irresolute|decisive
+articulate|adj|ɑːˈtɪkjələt|redegewandt|artikuliert; ausdrucksstark|able to express ideas clearly in words|She's an intelligent and [articulate] speaker.|fluent, well-spoken|inarticulate
+eloquent|adj|ˈeləkwənt|eloquent|beredt; wortgewandt|able to use language well, especially to persuade people|He made an [eloquent] plea for peace.|articulate, expressive|
+charismatic|adj|ˌkærɪzˈmætɪk|charismatisch|mitreißend|having a strong personal charm that attracts others|She's a [charismatic] leader.|charming, magnetic|
+cynical|adj|ˈsɪnɪkl|zynisch|misstrauisch|believing that people only care about themselves|He's very [cynical] about politicians.|distrustful, jaded|idealistic
+naive|adj|naɪˈiːv|naiv|blauäugig|lacking experience and too ready to believe what people say|It was [naive] of me to trust him.|innocent, unworldly|worldly
+pragmatic|adj|præɡˈmætɪk|pragmatisch|sachbezogen|dealing with problems in a practical way rather than following theory|We need a [pragmatic] approach.|practical, realistic|idealistic
+idealistic|adj|ˌaɪdiəˈlɪstɪk|idealistisch||believing that very high standards can be achieved|She was young and [idealistic].|utopian, romantic|pragmatic, realistic
+opinionated|adj|əˈpɪnjəneɪtɪd|meinungsstark|rechthaberisch; selbstgerecht|having strong opinions and refusing to consider others|He's loud and [opinionated].|dogmatic|open-minded
+open-minded|adj|ˌəʊpən ˈmaɪndɪd|aufgeschlossen|offen; vorurteilsfrei|willing to consider new ideas|My grandparents are surprisingly [open-minded].|tolerant, receptive|narrow-minded
+narrow-minded|adj|ˌnærəʊ ˈmaɪndɪd|engstirnig|kleinkariert|not willing to accept ideas different from your own|It's [narrow-minded] to judge people by their accent.|bigoted, intolerant|open-minded
+resourceful|adj|rɪˈzɔːsfl|einfallsreich|findig|good at finding ways of solving problems|She's [resourceful] and always finds a solution.|inventive, ingenious|
+tactful|adj|ˈtæktfl|taktvoll|diplomatisch|careful not to say anything that might upset people|It wasn't very [tactful] to mention his weight.|diplomatic, discreet|tactless
+tactless|adj|ˈtæktləs|taktlos|undiplomatisch|saying things that upset or embarrass people|What a [tactless] remark!|insensitive, undiplomatic|tactful
+blunt|adj|blʌnt|unverblümt|direkt; stumpf|saying exactly what you think without trying to be polite|To be [blunt], your work isn't good enough.|frank, outspoken|tactful
+outspoken|adj|aʊtˈspəʊkən|freimütig|offen; deutlich|expressing opinions directly even if they shock people|She's an [outspoken] critic of the government.|candid, forthright|reticent
+candid|adj|ˈkændɪd|offen|ehrlich; aufrichtig|honest and direct|She was [candid] about her mistakes.|frank, open|guarded
+discreet|adj|dɪˈskriːt|diskret|unauffällig; verschwiegen|careful not to attract attention or reveal private information|He's very [discreet] about his private life.|tactful, careful|indiscreet
+aloof|adj|əˈluːf|distanziert|unnahbar|unfriendly and not interested in other people|She seems [aloof] but she's actually shy.|distant, detached|friendly
+condescending|adj|ˌkɒndɪˈsendɪŋ|herablassend|gönnerhaft|behaving as if you are more important or intelligent than others|I hate his [condescending] tone.|patronising, superior|
+patronising|adj|ˈpætrənaɪzɪŋ|bevormundend|von oben herab|speaking to someone as if they were stupid or unimportant|Stop being so [patronising]!|condescending|
+compassionate|adj|kəmˈpæʃənət|mitfühlend|barmherzig|showing sympathy and concern for others' suffering|She's a kind and [compassionate] doctor.|caring, sympathetic|callous
+callous|adj|ˈkæləs|gefühllos|herzlos; kaltschnäuzig|not caring about other people's feelings|It was a [callous] thing to say.|heartless, cruel|compassionate
+vindictive|adj|vɪnˈdɪktɪv|rachsüchtig|nachtragend|wanting to harm someone who has harmed you|His ex-wife was very [vindictive].|vengeful, spiteful|forgiving
+spiteful|adj|ˈspaɪtfl|gehässig|boshaft|deliberately trying to hurt or upset someone|That was a [spiteful] comment.|malicious, mean|kind
+manipulative|adj|məˈnɪpjələtɪv|manipulativ|berechnend|cleverly controlling people for your own advantage|He's charming but [manipulative].|scheming, calculating|
+sincere|adj|sɪnˈsɪə|aufrichtig|ernst gemeint|honest and meaning what you say|Please accept my [sincere] apologies.|genuine, heartfelt|insincere
+hypocritical|adj|ˌhɪpəˈkrɪtɪkl|scheinheilig|heuchlerisch|saying you have beliefs that you do not actually follow|It's [hypocritical] to preach about health while smoking.|two-faced, insincere|sincere
+grumpy|adj|ˈɡrʌmpi|mürrisch|griesgrämig|bad-tempered and easily annoyed|He's always [grumpy] in the morning.|irritable, crabby|cheerful
+headstrong|adj|ˈhedstrɒŋ|eigensinnig|starrköpfig|determined to do what you want without listening to advice|She was a [headstrong] teenager.|wilful, stubborn|docile
+laid-back|adj|ˌleɪd ˈbæk|entspannt|gelassen; lässig|relaxed and calm about things|He has a very [laid-back] attitude to life.|easy-going, relaxed|uptight
+uptight|adj|ʌpˈtaɪt|verklemmt|angespannt; nervös|anxious and nervous, unable to relax|Don't be so [uptight] – it's only a game.|tense, nervous|relaxed
+self-centred|adj|ˌself ˈsentəd|egozentrisch|ichbezogen|thinking only of yourself|He's too [self-centred] to notice anyone else.|selfish, egocentric|selfless
+down-to-earth|adj|ˌdaʊn tu ˈɜːθ|bodenständig|unkompliziert; realistisch|practical and sensible; friendly and natural|Despite her fame, she's very [down-to-earth].|unpretentious, practical|pretentious
+pretentious|adj|prɪˈtenʃəs|prätentiös|hochgestochen; angeberisch|trying to seem more important or clever than you are|The restaurant was expensive and [pretentious].|affected, showy|unpretentious
+eccentric|adj|ɪkˈsentrɪk|exzentrisch|verschroben; schrullig|unusual and strange in behaviour|My [eccentric] uncle collects old telephones.|quirky, unconventional|conventional
+versatile|adj|ˈvɜːsətaɪl|vielseitig||able to do many different things|She's a very [versatile] actress.|adaptable, all-round|
+tenacious|adj|təˈneɪʃəs|hartnäckig|beharrlich|determined and not giving up easily|She's a [tenacious] journalist.|persistent, determined|irresolute
+humble|adj|ˈhʌmbl|demütig|bescheiden|not proud; not thinking you are better than others|Despite his success, he remained [humble].|modest, unassuming|arrogant, proud
+obnoxious|adj|əbˈnɒkʃəs|unausstehlich|widerlich|extremely unpleasant or rude|He was loud and [obnoxious] at the party.|unbearable, offensive|pleasant

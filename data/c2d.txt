@@ -1,0 +1,143 @@
+// Lexio vocabulary – C2 (part 4)
+!level C2
+
+@academic-c2 | Wissenschaftlicher Diskurs | Präzise Begriffe für Fachaufsätze, Forschung und Argumentation.
+posit|v|ˈpɒzɪt|postulieren|annehmen; voraussetzen|to suggest something as a basic fact for an argument|The theory [posits] that the universe is expanding.|postulate, propose|
+postulate|v|ˈpɒstjuleɪt|aufstellen|postulieren; fordern|to suggest that something is true as a basis for reasoning|Scientists [postulated] the existence of a new planet.|posit, hypothesise|
+ascertain|v|ˌæsəˈteɪn|feststellen|ermitteln|to find out the truth about something (formal)|Police are trying to [ascertain] the cause of the fire.|determine, establish|
+elucidate|v|iˈluːsɪdeɪt|erhellen|erläutern; aufklären|to explain something clearly (formal)|Could you [elucidate] your argument?|clarify, explain|obscure
+explicate|v|ˈeksplɪkeɪt|darlegen|erklären; auslegen|to explain an idea or work of literature in detail|The professor [explicated] the poem line by line.|explain, interpret|
+conjecture|n|kənˈdʒektʃə|die Vermutung|die Mutmaßung|an opinion formed without complete information|The cause of the crash is still a matter of [conjecture].|speculation, guesswork|fact
+axiom|n|ˈæksiəm|das Axiom|der Grundsatz|a statement accepted as true without proof|It's an [axiom] that the customer is always right.|principle, truism|
+corollary|n|kəˈrɒləri|die logische Folge|die Konsequenz|a result or fact that follows naturally from another|Unemployment is a [corollary] of recession.|consequence, result|
+heuristic|adj|hjʊˈrɪstɪk|heuristisch|erkenntnisleitend|helping people learn by discovering things themselves; based on practical rules|They used a [heuristic] approach to the problem.|exploratory|
+holistic|adj|həʊˈlɪstɪk|ganzheitlich|holistisch|treating the whole of something rather than separate parts|The clinic takes a [holistic] approach to health.|integrated, comprehensive|
+inductive|adj|ɪnˈdʌktɪv|induktiv||reasoning from particular cases to general principles|[Inductive] reasoning moves from examples to rules.||deductive
+deductive|adj|dɪˈdʌktɪv|deduktiv||reasoning from general principles to particular cases|Sherlock Holmes is famous for his [deductive] skills.||inductive
+tautology|n|tɔːˈtɒlədʒi|die Tautologie|der Pleonasmus|saying the same thing twice in different words|"Free gift" is a [tautology].|redundancy|
+semantic|adj|sɪˈmæntɪk|semantisch|bedeutungsbezogen|connected with the meanings of words|It's just a [semantic] difference.||
+synthesis|n|ˈsɪnθəsɪs|die Synthese|die Verbindung|the combination of separate ideas into a whole|Her work is a [synthesis] of different theories.|combination, fusion|analysis
+antithesis|n|ænˈtɪθəsɪs|das genaue Gegenteil|die Antithese|the exact opposite of something|Her style is the [antithesis] of elegance.|opposite, converse|epitome
+compendium|n|kəmˈpendiəm|das Kompendium|die Sammlung; das Handbuch|a collection of detailed information about a subject|The book is a [compendium] of folk tales.|collection, digest|
+treatise|n|ˈtriːtɪs|die Abhandlung|die Studie|a long, formal piece of writing on a subject|He wrote a [treatise] on political philosophy.|monograph, dissertation|
+rigorous|adj|ˈrɪɡərəs|gründlich|streng; rigoros|done carefully with great attention to detail; strict|The drugs undergo [rigorous] testing.|thorough, meticulous|lax
+cursory|adj|ˈkɜːsəri|flüchtig|oberflächlich|done quickly without much attention to detail|He gave the report a [cursory] glance.|superficial, hasty|thorough
+exhaustive|adj|ɪɡˈzɔːstɪv|erschöpfend|umfassend; vollständig|including everything possible; very thorough|The list is not [exhaustive].|comprehensive, thorough|incomplete
+seminal|adj|ˈsemɪnl|wegweisend|bahnbrechend|very important and influencing later developments|She wrote a [seminal] paper on climate change.|influential, groundbreaking|
+groundbreaking|adj|ˈɡraʊndbreɪkɪŋ|bahnbrechend|wegweisend|making new discoveries; using new methods|It was [groundbreaking] research.|pioneering, innovative|
+preliminary|adj|prɪˈlɪmɪnəri|vorläufig|Vor-; einleitend|happening before a more important action or event|[Preliminary] results look promising.|initial, provisional|final
+inconclusive|adj|ˌɪnkənˈkluːsɪv|ergebnislos|nicht schlüssig|not leading to a definite result|The evidence was [inconclusive].|unresolved, indecisive|conclusive
+verifiable|adj|ˈverɪfaɪəbl|überprüfbar|nachprüfbar|able to be checked to see if it is true|We need [verifiable] facts.|checkable, provable|unverifiable
+nomenclature|n|nəˈmenklətʃə|die Nomenklatur|die Fachterminologie|a system of names used in a particular subject|The [nomenclature] of chemistry can be confusing.|terminology|
+taxonomy|n|tækˈsɒnəmi|die Taxonomie|die Klassifikation|a system for classifying things into groups|They developed a [taxonomy] of learning styles.|classification|
+dissertation|n|ˌdɪsəˈteɪʃn|die Dissertation|die Doktorarbeit|a long piece of writing on a subject, especially for a university degree|She's writing her [dissertation] on Shakespeare.|thesis|
+anecdotal|adj|ˌænɪkˈdəʊtl|anekdotisch|nicht wissenschaftlich belegt|based on personal stories rather than research|The evidence is purely [anecdotal].|unscientific|empirical
+contingent|adj|kənˈtɪndʒənt|abhängig|bedingt|depending on something else|The offer is [contingent] on your passing the exam.|dependent, conditional|independent
+concomitant|adj|kənˈkɒmɪtənt|begleitend|einhergehend|happening together with something else (formal)|War brings [concomitant] suffering.|accompanying, attendant|
+latent|adj|ˈleɪtnt|latent|verborgen; schlummernd|existing but not yet developed or visible|She has a [latent] talent for music.|dormant, hidden|
+nascent|adj|ˈnæsnt|aufkommend|im Entstehen begriffen|beginning to exist; not yet fully developed|The [nascent] industry needs support.|emerging, budding|established
+germane|adj|dʒɜːˈmeɪn|zur Sache gehörend|relevant|relevant to a subject (formal)|That point is not [germane] to the discussion.|relevant, pertinent|irrelevant
+tangential|adj|tænˈdʒenʃl|nebensächlich|am Rande; abschweifend|only slightly connected with the main subject|His comments were [tangential] to the debate.|peripheral, incidental|central
+paradigm shift|n|ˈpærədaɪm ʃɪft|der Paradigmenwechsel||a major change in the way people think about something|The internet caused a [paradigm shift] in communication.||
+de rigueur|adj|ˌdə rɪˈɡɜː|unerlässlich|obligatorisch; ein Muss|necessary because of fashion or custom|A tie is [de rigueur] at the club.|obligatory, compulsory|optional
+sine qua non|n|ˌsɪni kwɑː ˈnəʊn|die unabdingbare Voraussetzung|die Grundvoraussetzung|something that is absolutely necessary|Trust is a [sine qua non] of any partnership.|prerequisite, essential|
+a priori|adv|ˌeɪ praɪˈɔːraɪ|von vornherein|a priori|based on theory rather than experience|We cannot assume [a priori] that the results are wrong.||a posteriori
+vis-à-vis|prep|ˌviːz ɑː ˈviː|im Hinblick auf|gegenüber|in relation to; compared with|What's our position [vis-à-vis] the new rules?|regarding, concerning|
+ergo|adv|ˈɜːɡəʊ|ergo|folglich; also|therefore (formal or humorous)|He's never late; [ergo], something is wrong.|therefore, hence|
+quasi|adj|ˈkweɪzaɪ|quasi|gewissermaßen; Schein-|partly; almost (used before nouns and adjectives)|It's a [quasi]-official organisation.|semi, pseudo|
+ostensibly|adv|ɒˈstensəbli|angeblich|vorgeblich|apparently, but perhaps not really|He was [ostensibly] there on business.|supposedly, seemingly|actually
+hitherto|adv|ˌhɪðəˈtuː|bislang|bisher|until now (formal)|A [hitherto] unknown virus was discovered.|previously, until now|
+
+@society-c2 | Gesellschaft & Zeitgeschehen | Begriffe für anspruchsvolle Debatten über Politik und Gesellschaft.
+gentrification|n|ˌdʒentrɪfɪˈkeɪʃn|die Gentrifizierung||the process by which a poor area changes as wealthier people move in|[Gentrification] has pushed up rents in the area.||
+disenfranchise|v|ˌdɪsɪnˈfræntʃaɪz|entrechten|das Wahlrecht entziehen|to take away someone's rights, especially the right to vote|Many poor voters feel [disenfranchised].|exclude, marginalise|empower
+empower|v|ɪmˈpaʊə|befähigen|stärken; ermächtigen|to give someone more control over their life or more power|Education [empowers] women.|enable, strengthen|disempower
+xenophobia|n|ˌzenəˈfəʊbiə|die Fremdenfeindlichkeit||strong dislike or fear of people from other countries|The campaign was accused of fuelling [xenophobia].|racism, bigotry|
+bigotry|n|ˈbɪɡətri|die Intoleranz|die Bigotterie; die Engstirnigkeit|strong unreasonable dislike of other groups|We must stand up against [bigotry].|prejudice, intolerance|tolerance
+demagogue|n|ˈdeməɡɒɡ|der Demagoge|der Volksverhetzer|a political leader who wins support by appealing to emotions and prejudice|The [demagogue] promised simple solutions.|rabble-rouser, populist|
+polemic|n|pəˈlemɪk|die Polemik|die Streitschrift|a strong written or spoken attack on someone's opinions|The book is a fierce [polemic] against capitalism.|diatribe, tirade|
+dissident|n|ˈdɪsɪdənt|der Dissident|der Regimekritiker|a person who publicly criticises the government|The [dissident] was sent to prison.|rebel, protester|
+insurgency|n|ɪnˈsɜːdʒənsi|die Rebellion|der bewaffnete Aufstand|an attempt to take control of a country by force|The army is fighting a long [insurgency].|uprising, rebellion|
+hegemony|n|hɪˈɡeməni|die Vorherrschaft|die Hegemonie|control by one country or group over others|The country challenged American [hegemony].|dominance, supremacy|
+oligarch|n|ˈɒlɪɡɑːk|der Oligarch||a very rich and powerful business leader with political influence|Several [oligarchs] own the country's media.|tycoon, magnate|
+nepotism|n|ˈnepətɪzəm|die Vetternwirtschaft|der Nepotismus|giving jobs to your relatives or friends|The minister was accused of [nepotism].|favouritism, cronyism|
+meritocracy|n|ˌmerɪˈtɒkrəsi|die Leistungsgesellschaft|die Meritokratie|a system in which people get power because of their abilities|Is our society really a [meritocracy]?||
+inequity|n|ɪnˈekwəti|die Benachteiligung|die Ungerechtigkeit|lack of fairness|The report highlights [inequities] in healthcare.|injustice, unfairness|equity
+precarity|n|prɪˈkærəti|die Prekarität|die unsichere Lage|a state of uncertainty, especially about work and income|Many young people live in [precarity].|insecurity, instability|
+gig economy|n|ˈɡɪɡ iˌkɒnəmi|die Gig-Economy|die Plattformarbeit|a system of short-term jobs rather than permanent employment|Delivery riders work in the [gig economy].||
+brain drain|n|ˈbreɪn dreɪn|die Abwanderung von Fachkräften|der Braindrain|the movement of highly skilled people to another country|The country suffers from a severe [brain drain].||
+urban sprawl|n|ˌɜːbən ˈsprɔːl|die Zersiedelung||the spread of a city into the surrounding countryside|[Urban sprawl] is destroying farmland.||
+philanthropy|n|fɪˈlænθrəpi|die Philanthropie|die Menschenliebe; die Wohltätigkeit|giving money and time to help others|She's known for her [philanthropy].|charity, benevolence|
+altruism|n|ˈæltruɪzəm|der Altruismus|die Selbstlosigkeit|caring about others more than yourself|She acted out of pure [altruism].|selflessness, unselfishness|selfishness
+complicity|n|kəmˈplɪsəti|die Mittäterschaft|die Komplizenschaft|involvement in a crime or wrongdoing with others|He denied any [complicity] in the fraud.|collusion, involvement|innocence
+collusion|n|kəˈluːʒn|die geheime Absprache|das Komplott|secret cooperation to cheat or deceive others|The two firms were accused of [collusion].|conspiracy, connivance|
+jingoism|n|ˈdʒɪŋɡəʊɪzəm|der Hurrapatriotismus|der Chauvinismus|extreme and aggressive patriotism|The newspapers were full of [jingoism].|chauvinism, nationalism|
+secular|adj|ˈsekjələ|säkular|weltlich|not connected with religion|France is a [secular] state.|non-religious, lay|religious
+pluralism|n|ˈplʊərəlɪzəm|der Pluralismus|die Vielfalt der Meinungen|the existence of different groups and beliefs in one society|Democracy depends on political [pluralism].|diversity|
+dystopian|adj|dɪsˈtəʊpiən|dystopisch||describing an imaginary world in which everything is bad|The novel describes a [dystopian] future.|nightmarish|utopian
+utopian|adj|juːˈtəʊpiən|utopisch|weltfremd|aiming for a perfect society that is probably impossible|Their plans are hopelessly [utopian].|idealistic, visionary|dystopian
+status symbol|n|ˈsteɪtəs sɪmbl|das Statussymbol||a possession that shows wealth or high social position|A big car is still a [status symbol].||
+conspicuous consumption|n|kənˌspɪkjuəs kənˈsʌmpʃn|der Geltungskonsum|demonstrativer Konsum|spending money on expensive things to show wealth|Luxury brands thrive on [conspicuous consumption].||
+consumerism|n|kənˈsjuːmərɪzəm|der Konsumismus|die Konsumgesellschaft|the belief that buying goods is good, often criticised as excessive|Christmas has become a festival of [consumerism].|materialism|
+materialistic|adj|məˌtɪəriəˈlɪstɪk|materialistisch||caring too much about money and possessions|Our society has become very [materialistic].|acquisitive|spiritual
+virtue signalling|n|ˈvɜːtʃuː ˌsɪɡnəlɪŋ|die moralische Selbstdarstellung|das Zurschaustellen von Tugend|expressing opinions publicly to show you are a good person|Critics dismissed the campaign as [virtue signalling].||
+cancel culture|n|ˈkænsl ˌkʌltʃə|die Cancel Culture||the practice of publicly rejecting people who have said something offensive|The debate about [cancel culture] is highly polarised.||
+polarisation|n|ˌpəʊləraɪˈzeɪʃn|die Polarisierung|die Spaltung|the division into two sharply opposing groups|Political [polarisation] is increasing.|division, split|
+grievance|n|ˈɡriːvns|der Missstand|die Beschwerde; der Groll|a complaint or a strong feeling that you have been treated unfairly|Workers aired their [grievances] at the meeting.|complaint, grudge|
+disillusioned|adj|ˌdɪsɪˈluːʒnd|desillusioniert|ernüchtert|disappointed because something is not as good as you believed|Many voters are [disillusioned] with politics.|disenchanted, disappointed|
+apathetic|adj|ˌæpəˈθetɪk|apathisch|teilnahmslos|showing no interest or enthusiasm|Young people are often accused of being politically [apathetic].|indifferent, uninterested|enthusiastic
+pragmatism|n|ˈpræɡmətɪzəm|der Pragmatismus|die Sachlichkeit|dealing with problems in a practical way|The deal was a triumph of [pragmatism].|realism, practicality|idealism
+disenchantment|n|ˌdɪsɪnˈtʃɑːntmənt|die Ernüchterung|die Enttäuschung|the feeling of being disappointed with something you used to believe in|There's growing [disenchantment] with the government.|disillusionment|
+schism|n|ˈskɪzəm|das Schisma|die Spaltung|a division between groups because of different beliefs|The issue caused a [schism] within the party.|split, rift|
+rift|n|rɪft|der Riss|der Bruch; die Kluft|a serious disagreement that separates people|There's a deep [rift] between the two brothers.|split, breach|
+rapprochement|n|ræˈprɒʃmɒ̃|die Annäherung||an improvement in relations between two countries or groups|There are signs of a [rapprochement] between the two countries.|reconciliation, détente|estrangement
+détente|n|deɪˈtɒnt|die Entspannungspolitik|die politische Entspannung|a time of improved relations between countries|The two superpowers entered a period of [détente].|rapprochement, thaw|
+groundswell|n|ˈɡraʊndswel|die wachsende Unterstützung|die Welle (der Zustimmung)|a sudden increase in public feeling about something|There's a [groundswell] of support for the proposal.|surge, upsurge|
+tipping point|n|ˈtɪpɪŋ pɔɪnt|der Kipppunkt|der Wendepunkt|the point at which a series of small changes becomes significant|We may be approaching a climate [tipping point].|turning point, threshold|
+
+@senses-c2 | Sinneseindrücke & Stimmungen | Literarisch-präzise Wörter für Klänge, Licht, Geschmack und Gefühle.
+cacophony|n|kəˈkɒfəni|die Kakophonie|der Missklang; das Getöse|an unpleasant mixture of loud sounds|A [cacophony] of car horns filled the street.|din, racket|harmony
+din|n|dɪn|der Lärm|das Getöse|a loud, unpleasant noise that continues for a long time|I couldn't hear over the [din] of the traffic.|racket, clamour|silence
+murmur|n|ˈmɜːmə|das Raunen|das Murmeln; das Rauschen|a soft, low sound of voices or water|A [murmur] of approval went through the crowd.|whisper, hum|
+rustle|v|ˈrʌsl|rascheln||to make a soft sound like leaves or paper moving|The leaves [rustled] in the wind.|swish|
+creak|v|kriːk|knarren|quietschen|to make a high sound when moved, like an old door|The old stairs [creaked] under his feet.|squeak, groan|
+glimmer|n|ˈɡlɪmə|der Schimmer|der Lichtschein; der Hoffnungsschimmer|a faint, unsteady light; a small sign of something|There's a [glimmer] of hope.|flicker, gleam|
+flicker|v|ˈflɪkə|flackern|flimmern|to shine unsteadily, getting brighter and darker|The candle [flickered] in the draught.|waver, glimmer|
+dazzling|adj|ˈdæzlɪŋ|blendend|strahlend; umwerfend|extremely bright; very impressive|She gave a [dazzling] smile.|brilliant, stunning|dull
+luminous|adj|ˈluːmɪnəs|leuchtend|strahlend; hell|producing or reflecting bright light|The watch has [luminous] hands.|glowing, radiant|dark
+murky|adj|ˈmɜːki|trüb|düster; zwielichtig|dark and dirty; unclear and possibly dishonest|The water was too [murky] to see the bottom.|cloudy, shady|clear
+hazy|adj|ˈheɪzi|dunstig|verschwommen; diesig|not clear because of smoke or mist; not clearly remembered|My memories of that night are [hazy].|misty, vague|clear
+pungent|adj|ˈpʌndʒənt|stechend|scharf; beißend|having a strong, sharp smell or taste|The [pungent] smell of garlic filled the kitchen.|strong, acrid|mild
+fragrant|adj|ˈfreɪɡrənt|duftend|wohlriechend|having a pleasant smell|The garden was full of [fragrant] roses.|aromatic, scented|smelly
+acrid|adj|ˈækrɪd|beißend|ätzend|having a strong, bitter smell or taste that is unpleasant|[Acrid] smoke filled the room.|pungent, bitter|
+rancid|adj|ˈrænsɪd|ranzig||smelling or tasting unpleasant because it is no longer fresh (of fat or butter)|The butter had gone [rancid].|rotten, sour|fresh
+succulent|adj|ˈsʌkjələnt|saftig||juicy and delicious|We had a [succulent] steak.|juicy, moist|dry
+bland|adj|blænd|fade|geschmacklos; nichtssagend|without much flavour; not interesting|The soup was rather [bland].|tasteless, insipid|spicy
+insipid|adj|ɪnˈsɪpɪd|schal|fade; geistlos|having almost no taste; boring|The coffee was weak and [insipid].|bland, tasteless|flavourful
+serene|adj|səˈriːn|heiter|gelassen; ruhig|calm and peaceful|She looked [serene] despite the chaos.|tranquil, calm|agitated
+tranquil|adj|ˈtræŋkwɪl|friedlich|ruhig; still|calm and quiet|We stayed in a [tranquil] mountain village.|peaceful, serene|noisy
+desolate|adj|ˈdesələt|öde|trostlos; verlassen|empty and without people, making you feel sad|The landscape was bleak and [desolate].|bleak, barren|lively
+barren|adj|ˈbærən|unfruchtbar|kahl; öde|not able to produce plants or crops|The land was dry and [barren].|infertile, arid|fertile
+arid|adj|ˈærɪd|dürr|trocken|having very little rain|Few plants grow in this [arid] region.|dry, parched|humid
+lush|adj|lʌʃ|saftig grün|üppig|having a lot of healthy green plants|The valley is [lush] and green.|verdant, luxuriant|barren
+verdant|adj|ˈvɜːdnt|grün bewachsen|üppig grün|covered with green plants (literary)|The hills were [verdant] after the rain.|lush, green|barren
+sweltering|adj|ˈsweltərɪŋ|drückend heiß|schwül|extremely hot and uncomfortable|It was a [sweltering] afternoon in July.|scorching, stifling|freezing
+balmy|adj|ˈbɑːmi|lau|mild; angenehm warm|pleasantly warm (of weather)|We sat outside on a [balmy] evening.|mild, pleasant|harsh
+torrential|adj|təˈrenʃl|sintflutartig|strömend|falling in large amounts (of rain)|[Torrential] rain caused flooding.|pouring, heavy|light
+sombre|adj|ˈsɒmbə|düster|ernst; dunkel|sad and serious; dark in colour|The mood at the funeral was [sombre].|gloomy, solemn|cheerful
+eerie|adj|ˈɪəri|unheimlich|gespenstisch|strange and frightening|There was an [eerie] silence in the house.|creepy, spooky|
+ethereal|adj|iˈθɪəriəl|ätherisch|zart; überirdisch|extremely light and delicate, almost seeming not of this world|The singer has an [ethereal] voice.|delicate, otherworldly|
+visceral|adj|ˈvɪsərəl|instinktiv|tief empfunden; aus dem Bauch heraus|based on deep feelings rather than reason|He had a [visceral] dislike of violence.|instinctive, gut|rational
+cathartic|adj|kəˈθɑːtɪk|kathartisch|befreiend; reinigend|helping you release strong emotions|Writing about the experience was [cathartic].|purifying, liberating|
+euphoric|adj|juːˈfɒrɪk|euphorisch|überschwänglich|feeling extremely happy and excited|The fans were [euphoric] after the win.|exhilarated|depressed
+melancholy|n|ˈmelənkəli|die Melancholie|die Schwermut|a feeling of deep sadness that lasts a long time|A sense of [melancholy] hung over the town.|sadness, gloom|cheerfulness
+wistful|adj|ˈwɪstfl|sehnsuchtsvoll|wehmütig|slightly sad because you want something you cannot have|She gave a [wistful] smile.|nostalgic, longing|
+forlorn|adj|fəˈlɔːn|verloren|einsam und verlassen; hoffnungslos|lonely and unhappy|A [forlorn] figure stood at the bus stop.|lonely, abandoned|
+jubilant|adj|ˈdʒuːbɪlənt|jubelnd|frohlockend|extremely happy because of a success|The [jubilant] crowd celebrated in the streets.|triumphant, exultant|
+ecstatic|adj|ɪkˈstætɪk|ekstatisch|außer sich vor Freude|extremely happy and excited|She was [ecstatic] about winning.|elated, overjoyed|
+aghast|adj|əˈɡɑːst|entsetzt|bestürzt|filled with horror and shock|She looked at him [aghast].|horrified, appalled|
+appalled|adj|əˈpɔːld|empört|entsetzt|very shocked and upset|I was [appalled] by the conditions.|horrified, shocked|
+incensed|adj|ɪnˈsenst|erzürnt|aufgebracht|extremely angry|Residents are [incensed] by the plans.|furious, enraged|
+livid|adj|ˈlɪvɪd|fuchsteufelswild|außer sich vor Wut|extremely angry|Dad was [livid] when he saw the car.|furious, incensed|
+crestfallen|adj|ˈkrestfɔːlən|geknickt|niedergeschlagen|sad and disappointed|He looked [crestfallen] when he heard the news.|downcast, dejected|elated
+nonplussed|adj|ˌnɒnˈplʌst|perplex|verblüfft; ratlos|so surprised that you do not know what to do|She was [nonplussed] by his question.|baffled, bewildered|

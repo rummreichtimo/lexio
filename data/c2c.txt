@@ -1,0 +1,143 @@
+// Lexio vocabulary – C2 (part 3)
+!level C2
+
+@idioms-c2 | Redewendungen (C2) | Seltene, aber gebräuchliche Wendungen für muttersprachliches Niveau.
+a pyrrhic victory|phr||ein Pyrrhussieg||a victory that costs so much that it is hardly worth winning|Winning the court case was [a pyrrhic victory].||
+beyond the pale|phr||jenseits aller Grenzen|inakzeptabel; untragbar|completely unacceptable|His comments were [beyond the pale].|unacceptable, outrageous|
+a moot point|phr||eine strittige Frage|eine offene Frage|a matter that is uncertain or no longer important|Whether he knew is [a moot point].|debatable question|
+throw down the gauntlet|phr||den Fehdehandschuh hinwerfen|herausfordern|to challenge someone|The rival company has [thrown down the gauntlet].|issue a challenge|
+the writing is on the wall|phr||das Ende ist abzusehen|die Zeichen stehen auf Sturm|there are clear signs that something bad will happen|For the old shop, [the writing is on the wall].||
+a Trojan horse|phr||ein Trojanisches Pferd||something that seems harmless but is intended to cause harm|The free software turned out to be [a Trojan horse].||
+cut the Gordian knot|phr||den gordischen Knoten durchschlagen||to solve a difficult problem in a quick and decisive way|The new manager [cut the Gordian knot].||
+rest on your laurels|phr||sich auf seinen Lorbeeren ausruhen||to be satisfied with past success and stop trying|Don't [rest on your laurels] after one good result.||
+a baptism of fire|phr||eine Feuertaufe||a difficult first experience of something|My first week as a teacher was [a baptism of fire].||
+grasp the nettle|phr||das heiße Eisen anfassen|ein Problem beherzt angehen|to deal with a difficult problem bravely|It's time to [grasp the nettle] and cut costs.|take the bull by the horns|
+take the bull by the horns|phr||den Stier bei den Hörnern packen||to deal with a difficult situation directly and confidently|She [took the bull by the horns] and confronted her boss.|grasp the nettle|
+a damp squib|phr||ein Reinfall|eine Enttäuschung; ein Rohrkrepierer|something that is much less impressive than expected|The much-hyped launch was [a damp squib].|letdown, anticlimax|
+put the cart before the horse|phr||das Pferd von hinten aufzäumen||to do things in the wrong order|Buying furniture before the house is [putting the cart before the horse].||
+hold water|phr||stichhaltig sein|überzeugen|to be believable or logical (usually in negatives)|His excuse doesn't [hold water].|stand up|
+a red herring|phr||eine falsche Fährte|ein Ablenkungsmanöver|something that takes attention away from the important issue|The question about costs is [a red herring].|distraction, diversion|
+come full circle|phr||sich schließt der Kreis|wieder am Ausgangspunkt sein|to return to the original position or situation|Fashion has [come full circle].||
+play devil's advocate|phr||den Advocatus Diaboli spielen|bewusst die Gegenposition einnehmen|to argue against something to test the arguments for it|Let me [play devil's advocate] for a moment.||
+an axe to grind|phr||ein persönliches Interesse|eigene Ziele verfolgen|a private reason for doing something, often a grievance|He has [an axe to grind] with the management.|ulterior motive, grudge|
+a sea change|phr||ein grundlegender Wandel|ein tiefgreifender Umschwung|a complete change|There's been [a sea change] in public opinion.|transformation, upheaval|
+tilt at windmills|phr||gegen Windmühlen kämpfen||to fight imaginary enemies or pointless battles|Complaining to the council is like [tilting at windmills].||
+a storm in a teacup|phr||ein Sturm im Wasserglas||a lot of anger or worry about something unimportant|The row was just [a storm in a teacup].|fuss about nothing|
+the lion's share|phr||der Löwenanteil||the largest part of something|The top earners get [the lion's share] of the profits.|the majority|
+by and large|phr||weitgehend|im Großen und Ganzen|generally; mostly|[By and large], the plan was a success.|on the whole, mostly|
+a fly in the ointment|phr||der Wermutstropfen|ein Haar in der Suppe|a small problem that spoils something good|The only [fly in the ointment] was the weather.|drawback, snag|
+at loggerheads|phr||im Streit|uneins; über Kreuz|disagreeing strongly|The two ministers are [at loggerheads] over the budget.|in conflict|in agreement
+a bone of contention|phr||ein Zankapfel|ein Streitpunkt|a subject that causes disagreement|Money has always been [a bone of contention] between them.|point of dispute|
+cut and dried|phr||klar entschieden|eindeutig; ausgemacht|already decided and unlikely to change|The decision isn't as [cut and dried] as it seems.|clear-cut, settled|
+in the offing|phr||in Aussicht|bevorstehend|likely to happen soon|A merger may be [in the offing].|on the horizon|
+on the cards|phr||zu erwarten|wahrscheinlich|likely to happen|A rise in interest rates is [on the cards].|likely, probable|
+a stone's throw|phr||ein Katzensprung|ganz in der Nähe|a very short distance|The hotel is [a stone's throw] from the beach.|close by|
+fall on deaf ears|phr||auf taube Ohren stoßen||to be ignored|Our warnings [fell on deaf ears].|be ignored|
+a wolf in sheep's clothing|phr||ein Wolf im Schafspelz||a person who seems friendly but is dangerous|Don't trust him – he's [a wolf in sheep's clothing].||
+have the last laugh|phr||zuletzt lachen|am Ende recht behalten|to be successful after others doubted or mocked you|Critics mocked her, but she [had the last laugh].||
+kill two birds with one stone|phr||zwei Fliegen mit einer Klappe schlagen||to achieve two things with one action|Cycling to work [kills two birds with one stone].||
+let sleeping dogs lie|phr||schlafende Hunde nicht wecken||to avoid talking about a past problem|I'd [let sleeping dogs lie] if I were you.||
+nip in the bud|phr||im Keim ersticken||to stop something bad at an early stage|The rebellion was [nipped in the bud].|stop, quash|
+par for the course|phr||ganz normal|das Übliche|normal and expected, especially something unpleasant|Delays are [par for the course] at this airport.|normal, typical|
+pass the buck|phr||den Schwarzen Peter zuschieben|die Verantwortung abschieben|to make someone else responsible for a problem|Stop trying to [pass the buck]!|shift the blame|
+a white elephant|phr||eine kostspielige Fehlinvestition|ein teurer Fehlschlag|something expensive that is useless|The new stadium has become [a white elephant].||
+the whole nine yards|phr||das volle Programm|alles Drum und Dran|everything; the whole thing|They did [the whole nine yards] – fireworks, music and dinner.|everything|
+stick your neck out|phr||sich weit aus dem Fenster lehnen|ein Risiko eingehen|to take a risk by saying or doing something|I'll [stick my neck out] and say we'll win.|take a risk|
+cry wolf|phr||falschen Alarm schlagen||to ask for help when you do not need it, so that people do not believe you later|If you [cry wolf] too often, nobody will listen.||
+leave no stone unturned|phr||nichts unversucht lassen|alle Hebel in Bewegung setzen|to try every possible way to find or achieve something|Police will [leave no stone unturned].||
+on tenterhooks|phr||wie auf glühenden Kohlen|gespannt|nervous and excited about what will happen|We were [on tenterhooks] waiting for the results.|in suspense|
+spill the beans|phr||auspacken|ein Geheimnis ausplaudern|to tell people secret information|Come on, [spill the beans]!|let slip|
+
+@expressions-c2 | Feste Wendungen & Kollokationen | Wortverbindungen, die Muttersprachler sofort erkennen.
+a foregone conclusion|exp||eine ausgemachte Sache||a result that is certain before it happens|Victory was [a foregone conclusion].|certainty|
+to all intents and purposes|exp||praktisch|im Grunde genommen|in almost every way|The project is, [to all intents and purposes], finished.|virtually, effectively|
+at the behest of|exp||auf Geheiß von|auf Veranlassung von|because someone has asked or ordered it (formal)|He resigned [at the behest of] the board.|at the request of|
+in the wake of|exp||im Gefolge von|infolge; nach|after and as a result of|[In the wake of] the scandal, he resigned.|following, after|
+on the verge of|exp||kurz vor|am Rande von|very near to doing or experiencing something|She was [on the verge of] tears.|on the brink of|
+on the brink of|exp||am Rande|kurz vor dem|very close to a new or dangerous situation|The company is [on the brink of] collapse.|on the verge of|
+with a view to|exp||mit dem Ziel|in der Absicht|with the intention of|He bought the house [with a view to] renovating it.|with the aim of|
+in lieu of|exp||anstelle von|statt|instead of (formal)|We got extra days off [in lieu of] overtime pay.|instead of|
+in retrospect|exp||rückblickend||thinking now about something in the past|[In retrospect], it was a mistake.|in hindsight|
+bear the brunt of|exp||die Hauptlast tragen||to suffer the worst part of something unpleasant|The poor will [bear the brunt of] the cuts.|suffer most from|
+come to terms with|exp||sich abfinden mit|verarbeiten|to accept a sad or difficult situation|She's still [coming to terms with] her father's death.|accept|
+pay tribute to|exp||würdigen|Tribut zollen|to praise someone publicly|The president [paid tribute to] the rescue workers.|honour, praise|
+make amends|exp||Wiedergutmachung leisten|etwas wiedergutmachen|to do something to show you are sorry|He tried to [make amends] for his rudeness.|atone, compensate|
+stand to reason|exp||auf der Hand liegen|logisch sein|to be obvious or logical|It [stands to reason] that prices will rise.|be logical|
+strike a balance|exp||einen Mittelweg finden|das richtige Gleichgewicht finden|to find a fair compromise between two things|It's hard to [strike a balance] between work and family.|find a middle ground|
+take into account|exp||berücksichtigen|einkalkulieren|to consider something when making a decision|We [took into account] all the costs.|factor in, allow for|
+give rise to|exp||hervorrufen|Anlass geben zu|to cause something to happen|The decision [gave rise to] protests.|cause, provoke|
+lend credence to|exp||Glaubwürdigkeit verleihen|untermauern|to make something seem more likely to be true|The new evidence [lends credence to] his story.|support, corroborate|
+come into force|exp||in Kraft treten||to start to apply officially|The new law [comes into force] next month.|take effect|
+fall short of|exp||zurückbleiben hinter|nicht erreichen|to fail to reach a standard or expectation|The results [fell short of] our expectations.|not meet|exceed
+run the risk of|exp||Gefahr laufen|riskieren|to be in a situation where something bad could happen|You [run the risk of] losing everything.|risk|
+take issue with|exp||Anstoß nehmen an|widersprechen|to disagree strongly with something|I [take issue with] your conclusions.|dispute, challenge|
+be at odds with|exp||im Widerspruch stehen zu|uneins sein mit|to be different from or in disagreement with something|His actions [are at odds with] his words.|conflict with|
+a case in point|exp||ein typisches Beispiel|ein Paradebeispiel|a good example of what is being discussed|Many shops are closing; the bookshop is [a case in point].|example|
+by virtue of|exp||kraft|aufgrund|because of (formal)|She got the job [by virtue of] her experience.|on account of|
+in tandem with|exp||zusammen mit|parallel zu|together with; at the same time as|The two teams work [in tandem with] each other.|together with|
+on a par with|exp||auf einer Stufe mit|ebenbürtig|equal in quality or importance|Her work is [on a par with] the best in the field.|comparable to|
+to the detriment of|exp||zum Nachteil von|zu Lasten von|causing harm to something|He worked long hours [to the detriment of] his health.|to the disadvantage of|
+at the expense of|exp||auf Kosten von||causing harm to or loss of something|They increased profits [at the expense of] quality.|at the cost of|
+for the foreseeable future|exp||auf absehbare Zeit||for as long as anyone can predict|Prices will stay high [for the foreseeable future].||
+a vicious circle|exp||ein Teufelskreis||a bad situation that keeps making itself worse|Poverty and poor health form [a vicious circle].||
+the crux of the matter|exp||der springende Punkt|der Kern der Sache|the most important part of a problem|[The crux of the matter] is money.|the heart of the matter|
+as a matter of course|exp||selbstverständlich|routinemäßig|as a normal and expected part of something|Staff are trained [as a matter of course].|routinely|
+err on the side of caution|exp||lieber auf Nummer sicher gehen|vorsichtshalber|to be extra careful rather than take a risk|We [erred on the side of caution] and cancelled the trip.||
+to say the least|exp||gelinde gesagt|milde ausgedrückt|used to say that something is more extreme than you are describing|The results were disappointing, [to say the least].|to put it mildly|
+needless to say|exp||natürlich|überflüssig zu sagen|used when something is obvious|[Needless to say], he was furious.|of course, obviously|
+be that as it may|exp||wie dem auch sei|dennoch|despite that; even if that is true|[Be that as it may], we still need a decision.|nevertheless, all the same|
+in no uncertain terms|exp||unmissverständlich|deutlich|very clearly and strongly|She told him [in no uncertain terms] to leave.|clearly, bluntly|
+to a fault|exp||bis zum Exzess|übertrieben|to an excessive degree (of a good quality)|She's generous [to a fault].|excessively|
+at a premium|exp||sehr gefragt|knapp; teuer|rare and therefore valuable or expensive|Space is [at a premium] in big cities.|in short supply|
+in the throes of|exp||mitten in|im Griff von|in the middle of a difficult situation|The country is [in the throes of] a crisis.|in the midst of|
+to no avail|exp||vergeblich|ohne Erfolg|without success|We tried to help, but [to no avail].|in vain, unsuccessfully|
+in vain|exp||vergebens|umsonst|without success|They searched [in vain] for survivors.|to no avail, fruitlessly|
+at your disposal|exp||zur Verfügung||available for you to use|A car will be [at your disposal].|available|
+an acquired taste|exp||gewöhnungsbedürftig||something you only begin to like after trying it several times|Olives are [an acquired taste].||
+
+@nuance-c2 | Feine Unterschiede | Leicht verwechselbare Wörter mit präziser Bedeutung.
+complement|v|ˈkɒmplɪment|ergänzen|vervollständigen|to make something seem better or more attractive when combined with it|The wine [complements] the fish perfectly.|enhance, go with|
+compliment|v|ˈkɒmplɪment|ein Kompliment machen|loben|to say something nice about someone|He [complimented] her on her cooking.|praise, flatter|insult
+discrete|adj|dɪˈskriːt|getrennt|einzeln; eigenständig|clearly separate (not the same as "discreet")|The process has four [discrete] stages.|separate, distinct|continuous
+elicit|v|iˈlɪsɪt|hervorlocken|entlocken; auslösen|to get information or a reaction from someone|Her question [elicited] no response.|draw out, evoke|
+illicit|adj|ɪˈlɪsɪt|unerlaubt|illegal; verboten|not allowed by law or by social rules|They were involved in the [illicit] drug trade.|illegal, unlawful|legal, licit
+flaunt|v|flɔːnt|zur Schau stellen|protzen mit|to show something you are proud of in an obvious way|He loves to [flaunt] his wealth.|show off, parade|hide
+flout|v|flaʊt|missachten|sich hinwegsetzen über|to deliberately break a rule or ignore a convention|Many drivers [flout] the speed limit.|defy, disregard|obey
+prescribe|v|prɪˈskraɪb|verschreiben|vorschreiben|to say what medicine someone should take; to state officially what must be done|The doctor [prescribed] antibiotics.|order, recommend|
+proscribe|v|prəˈskraɪb|verbieten|ächten|to officially forbid something (formal)|The organisation was [proscribed] as a terrorist group.|ban, prohibit|permit
+censure|v|ˈsenʃə|tadeln|rügen; scharf kritisieren|to criticise someone officially and severely|The minister was [censured] by parliament.|condemn, reprimand|praise
+principle|n|ˈprɪnsəpl|das Prinzip|der Grundsatz|a basic rule or belief that influences behaviour|She refused on [principle].|tenet, belief|
+principal|adj|ˈprɪnsəpl|hauptsächlich|wichtigste; Haupt-|most important; main|The [principal] reason for the delay was the weather.|main, chief|minor
+stationary|adj|ˈsteɪʃənri|stehend|unbeweglich; stillstehend|not moving|The car hit a [stationary] vehicle.|motionless, static|moving
+stationery|n|ˈsteɪʃənri|die Schreibwaren|das Briefpapier|paper, pens and other materials for writing|The office spends a lot on [stationery].|writing materials|
+ingenious|adj|ɪnˈdʒiːniəs|genial|raffiniert; erfinderisch|very clever and original|What an [ingenious] solution!|clever, inventive|
+ingenuous|adj|ɪnˈdʒenjuəs|arglos|naiv; unschuldig|honest, innocent and trusting, sometimes too much|It was [ingenuous] of her to believe him.|naive, artless|disingenuous
+averse|adj|əˈvɜːs|abgeneigt||strongly disliking or opposed to something|I'm not [averse] to the occasional glass of wine.|opposed, reluctant|keen
+allude|v|əˈluːd|anspielen|andeuten|to mention something indirectly|She [alluded] to problems at home.|hint, refer|
+elude|v|iˈluːd|entgehen|sich entziehen; entkommen|to escape from someone; to fail to be achieved or understood|The answer [eludes] me.|evade, escape|
+appraise|v|əˈpreɪz|einschätzen|beurteilen; taxieren|to judge the quality or value of something|The house was [appraised] at £300,000.|assess, evaluate|
+apprise|v|əˈpraɪz|in Kenntnis setzen|informieren|to tell someone about something (formal)|I'll keep you [apprised] of any changes.|inform, notify|
+disinterested|adj|ˌdɪsˈɪntrəstɪd|unparteiisch|unvoreingenommen|not influenced by personal advantage; impartial|We need a [disinterested] observer.|impartial, neutral|biased
+uninterested|adj|ʌnˈɪntrəstɪd|desinteressiert|uninteressiert|not interested|He seemed [uninterested] in the offer.|indifferent, apathetic|interested
+enervate|v|ˈenəveɪt|entkräften|schwächen|to make someone feel tired and weak (it does not mean "energise")|The heat [enervated] us all.|weaken, exhaust|energise
+historic|adj|hɪˈstɒrɪk|historisch bedeutsam|geschichtsträchtig|important in history|It was a [historic] moment for the country.|momentous, landmark|insignificant
+historical|adj|hɪˈstɒrɪkl|historisch|geschichtlich|connected with the past or the study of history|The film is based on [historical] events.|documented|
+loath|adj|ləʊθ|unwillig|abgeneigt|unwilling to do something|She was [loath] to admit her mistake.|reluctant, unwilling|willing
+loathe|v|ləʊð|verabscheuen|hassen|to hate someone or something very much|I [loathe] getting up early.|detest, abhor|love
+judicious|adj|dʒuˈdɪʃəs|klug|umsichtig; wohlüberlegt|showing good judgement|A [judicious] use of resources is needed.|wise, prudent|unwise
+judicial|adj|dʒuˈdɪʃl|gerichtlich|richterlich; juristisch|connected with a court or judge|The [judicial] system needs reform.|juridical|
+continual|adj|kənˈtɪnjuəl|ständig|immer wiederkehrend|happening repeatedly, often in an annoying way|I'm tired of his [continual] complaints.|repeated, recurrent|occasional
+continuous|adj|kənˈtɪnjuəs|ununterbrochen|kontinuierlich; fortlaufend|happening without a break|There was [continuous] rain for three days.|unbroken, constant|intermittent
+credulous|adj|ˈkredjələs|leichtgläubig||too ready to believe things|[Credulous] tourists bought fake souvenirs.|gullible, naive|sceptical
+credible|adj|ˈkredəbl|glaubwürdig|glaubhaft|able to be believed or trusted|Is the witness [credible]?|believable, plausible|implausible
+tortuous|adj|ˈtɔːtʃuəs|gewunden|verschlungen; umständlich|full of bends; complicated and long|We drove along a [tortuous] mountain road.|winding, convoluted|straight
+torturous|adj|ˈtɔːtʃərəs|qualvoll|quälend|causing great pain or suffering|It was a [torturous] wait for the results.|agonising, painful|
+wreak|v|riːk|anrichten|verursachen|to cause a lot of damage or harm|The storm [wreaked] havoc across the region.|inflict, cause|
+regrettable|adj|rɪˈɡretəbl|bedauerlich||unfortunate and causing regret|It's [regrettable] that the talks failed.|unfortunate, deplorable|
+regretful|adj|rɪˈɡretfl|reuevoll|bedauernd|feeling sorry or sad about something you did|She gave a [regretful] smile.|sorry, remorseful|
+assure|v|əˈʃʊə|versichern|beteuern; zusichern|to tell someone that something is definitely true to remove their worry|I can [assure] you that it's safe.|reassure, promise|
+ensure|v|ɪnˈʃʊə|sicherstellen|gewährleisten|to make certain that something happens|Please [ensure] that the door is locked.|make sure, guarantee|
+deprecate|v|ˈdeprəkeɪt|missbilligen|ablehnen; herabsetzen|to express disapproval of something (formal)|The committee [deprecated] the use of violence.|disapprove of, condemn|approve
+depreciate|v|dɪˈpriːʃieɪt|an Wert verlieren|abwerten|to lose value over time|New cars [depreciate] quickly.|lose value, devalue|appreciate
+militate against|exp||entgegenwirken|sprechen gegen|to make something less likely to happen (formal)|Several factors [militate against] success.|work against|
+venial|adj|ˈviːniəl|verzeihlich|lässlich|not very serious and therefore forgivable|It was a [venial] sin.|forgivable, pardonable|unforgivable

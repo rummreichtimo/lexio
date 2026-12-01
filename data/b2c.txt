@@ -1,0 +1,188 @@
+// Lexio vocabulary – B2 (part 3)
+!level B2
+
+@discussion | Diskutieren & Argumentieren | Meinungen begründen, abwägen und widersprechen.
+claim|v|kleɪm|behaupten|beanspruchen; fordern|to say that something is true, although it has not been proved|He [claims] he has never been to Paris.|assert, allege|deny
+assume|v|əˈsjuːm|annehmen|voraussetzen; übernehmen|to think that something is true without having proof|I [assume] you've already had dinner.|suppose, presume|
+doubt|v|daʊt|bezweifeln|zweifeln|to feel uncertain about something; to think something is unlikely|I [doubt] that he'll come.|question, be sceptical of|believe
+justify|v|ˈdʒʌstɪfaɪ|rechtfertigen|begründen|to give a good reason for something|How can you [justify] spending so much money?|defend, explain|
+emphasise|v|ˈemfəsaɪz|betonen|hervorheben|to show that something is particularly important|She [emphasised] the need for more research.|stress, highlight|play down
+drawback|n|ˈdrɔːbæk|der Nachteil|die Kehrseite|a disadvantage or problem that makes something less attractive|The main [drawback] of the plan is the cost.|disadvantage, downside|advantage, benefit
+benefit|n|ˈbenɪfɪt|der Vorteil|der Nutzen; die Leistung|a helpful or good effect|The new law will bring many [benefits].|advantage, gain|drawback
+pros and cons|exp||Vor- und Nachteile|das Für und Wider|the advantages and disadvantages of something|We weighed up the [pros and cons] before deciding.|advantages and disadvantages|
+consequence|n|ˈkɒnsɪkwəns|die Folge|die Konsequenz; die Auswirkung|a result of something that has happened|The decision had serious [consequences].|result, effect|cause
+controversial|adj|ˌkɒntrəˈvɜːʃl|umstritten|kontrovers|causing a lot of disagreement|Nuclear power is a [controversial] issue.|contentious, disputed|uncontroversial
+convincing|adj|kənˈvɪnsɪŋ|überzeugend||making you believe that something is true|She gave a [convincing] argument.|persuasive, compelling|unconvincing
+objective|adj|əbˈdʒektɪv|objektiv|sachlich|based on facts and not influenced by personal feelings|Try to give an [objective] opinion.|impartial, neutral|subjective
+subjective|adj|səbˈdʒektɪv|subjektiv||based on personal feelings and opinions rather than facts|Taste in music is very [subjective].|personal|objective
+in favour of|exp||dafür|befürwortend; zugunsten von|supporting or agreeing with something|Most people are [in favour of] the new park.|for, supportive of|against
+on the other hand|exp||andererseits||used to introduce a contrasting point|The flat is small. [On the other hand], it's very cheap.|conversely|
+nevertheless|adv|ˌnevəðəˈles|trotzdem|dennoch; nichtsdestotrotz|despite what has just been said|It was raining. [Nevertheless], we went for a walk.|nonetheless, still|
+whereas|conj|ˌweərˈæz|wohingegen|während|used to compare two facts that are different|He likes coffee, [whereas] she prefers tea.|while|
+furthermore|adv|ˌfɜːðəˈmɔː|außerdem|darüber hinaus; ferner|in addition to what has been said|The house is too small. [Furthermore], it's too far from town.|moreover, in addition|
+therefore|adv|ˈðeəfɔː|deshalb|daher; folglich|for that reason|It's late, and [therefore] we should leave.|consequently, thus|
+despite|prep|dɪˈspaɪt|trotz||without being affected by something|We went out [despite] the rain.|in spite of, notwithstanding|
+regarding|prep|rɪˈɡɑːdɪŋ|bezüglich|hinsichtlich; betreffend|about; concerning|I'm writing [regarding] your application.|concerning, about|
+a matter of opinion|exp||Ansichtssache|eine Frage der Ansicht|something that people have different views about|Whether it's art or not is [a matter of opinion].||
+raise|v|reɪz|ansprechen|aufwerfen; erhöhen; großziehen|to mention a subject for people to discuss|She [raised] some important questions.|bring up, mention|
+contradict|v|ˌkɒntrəˈdɪkt|widersprechen|im Widerspruch stehen zu|to say the opposite of what someone else has said; to be very different from something|The two reports [contradict] each other.|dispute, gainsay|confirm
+compromise|n|ˈkɒmprəmaɪz|der Kompromiss||an agreement in which each side gives up something it wanted|After hours of talks, they reached a [compromise].|middle ground, deal|
+reasonable|adj|ˈriːznəbl|angemessen|vernünftig; zumutbar|fair and sensible; acceptable|That seems a [reasonable] request.|fair, acceptable|unreasonable
+valid|adj|ˈvælɪd|stichhaltig|gültig; berechtigt|based on good reasons; legally acceptable|You make a [valid] point.|sound, legitimate|invalid
+relevant|adj|ˈreləvənt|relevant|wichtig; sachdienlich|connected with what is being discussed|Please include all [relevant] information.|pertinent, applicable|irrelevant
+approach|n|əˈprəʊtʃ|der Ansatz|die Herangehensweise|a way of dealing with something|We need a new [approach] to the problem.|method, strategy|
+aspect|n|ˈæspekt|der Aspekt|die Seite; der Gesichtspunkt|one part or feature of a situation or problem|We considered every [aspect] of the plan.|feature, facet|
+assess|v|əˈses|beurteilen|bewerten; einschätzen|to judge the quality or importance of something|It's too early to [assess] the damage.|evaluate, judge|
+weigh up|pv||abwägen||to consider the advantages and disadvantages of something before deciding|She [weighed up] her options carefully.|consider, evaluate|
+reach an agreement|exp||sich einigen|eine Einigung erzielen|to agree with someone after discussion|The two sides finally [reached an agreement].|come to terms|
+admittedly|adv|ədˈmɪtɪdli|zugegebenermaßen||used when you accept that something is true, even if it weakens your argument|[Admittedly], the plan has some weaknesses.|granted|
+overall|adv|ˌəʊvərˈɔːl|insgesamt|im Großen und Ganzen|in general; considering everything|[Overall], the project was a success.|on the whole, all in all|
+to some extent|exp||bis zu einem gewissen Grad|in gewissem Maße|partly but not completely|I agree with you [to some extent].|partly, somewhat|
+tend to|exp||dazu neigen|tendieren zu; meistens|to be likely to behave in a particular way|People [tend to] eat more in winter.|be inclined to|
+inevitable|adj|ɪnˈevɪtəbl|unvermeidlich|zwangsläufig|certain to happen and impossible to avoid|Some job losses are [inevitable].|unavoidable, certain|avoidable
+debatable|adj|dɪˈbeɪtəbl|fraglich|strittig|not certain; open to discussion|Whether it was the right decision is [debatable].|questionable, arguable|indisputable
+opponent|n|əˈpəʊnənt|der Gegner|die Gegnerin|a person who disagrees with something; a rival in a game or contest|[Opponents] of the plan say it is too expensive.|critic, adversary|supporter
+back up|pv||belegen|untermauern; unterstützen|to provide evidence that something is true|Can you [back up] your claims with facts?|support, substantiate|
+refer to|pv||sich beziehen auf|verweisen auf; erwähnen|to mention or talk about someone or something|Which report are you [referring to]?|mention, allude to|
+generalise|v|ˈdʒenrəlaɪz|verallgemeinern||to say something is true in all cases when it is only true in some|It's dangerous to [generalise] about people.|oversimplify|
+persuasive|adj|pəˈsweɪsɪv|überzeugend|überredungskräftig|able to make people agree or believe something|He's a very [persuasive] speaker.|convincing, compelling|unpersuasive
+
+@describing | Beschreiben & Bewerten | Präzise Adjektive für Eindrücke, Qualität und Wirkung.
+impressive|adj|ɪmˈpresɪv|beeindruckend|eindrucksvoll|making you feel admiration|Her performance was really [impressive].|remarkable, striking|unimpressive
+remarkable|adj|rɪˈmɑːkəbl|bemerkenswert|außergewöhnlich|unusual or surprising in a way that makes people notice|She made a [remarkable] recovery.|extraordinary, notable|unremarkable
+disappointing|adj|ˌdɪsəˈpɔɪntɪŋ|enttäuschend||not as good as you hoped|The results were [disappointing].|unsatisfactory|satisfying
+dull|adj|dʌl|langweilig|trüb; stumpf|boring and not interesting|The film was so [dull] that I fell asleep.|boring, uninteresting|exciting
+tedious|adj|ˈtiːdiəs|mühsam|langweilig; ermüdend|boring and continuing for too long|Filling in forms is such a [tedious] job.|monotonous, tiresome|interesting
+thrilling|adj|ˈθrɪlɪŋ|spannend|aufregend; mitreißend|very exciting|It was a [thrilling] match.|exciting, gripping|boring
+hilarious|adj|hɪˈleəriəs|urkomisch|zum Totlachen|extremely funny|The show was absolutely [hilarious].|very funny|unfunny
+awkward|adj|ˈɔːkwəd|unangenehm|peinlich; ungeschickt; schwierig|making you feel embarrassed or uncomfortable|There was an [awkward] silence.|uncomfortable, embarrassing|
+genuine|adj|ˈdʒenjuɪn|echt|aufrichtig|real; sincere and honest|Is this a [genuine] diamond?|authentic, real|fake
+fake|adj|feɪk|gefälscht|unecht; falsch|not real, made to look like something else|He was arrested for selling [fake] watches.|counterfeit, false|genuine, real
+vivid|adj|ˈvɪvɪd|lebhaft|lebendig; leuchtend|producing very clear pictures in your mind; very bright|I have [vivid] memories of my childhood.|clear, intense|vague
+vague|adj|veɪɡ|vage|ungenau; verschwommen|not clear or detailed|He gave a [vague] answer.|unclear, imprecise|clear, precise
+obvious|adj|ˈɒbviəs|offensichtlich|klar; naheliegend|easy to see or understand|It was [obvious] that she was lying.|clear, evident|
+complex|adj|ˈkɒmpleks|komplex|vielschichtig; kompliziert|having many parts and difficult to understand|It's a very [complex] issue.|complicated, intricate|simple
+essential|adj|ɪˈsenʃl|unerlässlich|wesentlich; unbedingt notwendig|completely necessary|Water is [essential] for life.|vital, indispensable|unnecessary
+crucial|adj|ˈkruːʃl|entscheidend|ausschlaggebend|extremely important because it affects other things|This is a [crucial] moment for the company.|vital, decisive|unimportant
+minor|adj|ˈmaɪnə|geringfügig|klein; unbedeutend|not very important or serious|He suffered only [minor] injuries.|slight, small|major
+major|adj|ˈmeɪdʒə|bedeutend|groß; wichtig; Haupt-|very large or important|Traffic is a [major] problem in this city.|important, serious|minor
+enormous|adj|ɪˈnɔːməs|riesig|enorm; gewaltig|extremely large|They live in an [enormous] house.|huge, massive|tiny
+rough|adj|rʌf|grob|rau; ungefähr; hart|not exact; not smooth|Can you give me a [rough] idea of the cost?|approximate|exact, precise
+smooth|adj|smuːð|glatt|reibungslos|having an even surface; without problems|The flight was very [smooth].|even, seamless|rough
+fragile|adj|ˈfrædʒaɪl|zerbrechlich|empfindlich|easily broken or damaged|Be careful – that vase is [fragile].|delicate, breakable|sturdy
+sturdy|adj|ˈstɜːdi|robust|stabil; kräftig|strong and not easily damaged|We need a [sturdy] table for the garden.|robust, solid|flimsy, fragile
+spotless|adj|ˈspɒtləs|blitzsauber|makellos|perfectly clean|The kitchen was [spotless].|immaculate, pristine|filthy
+filthy|adj|ˈfɪlθi|dreckig|schmutzig|very dirty|Your shoes are [filthy]!|dirty, grimy|spotless, clean
+luxurious|adj|lʌɡˈʒʊəriəs|luxuriös|üppig|very comfortable and expensive|We stayed in a [luxurious] hotel.|lavish, opulent|basic
+shabby|adj|ˈʃæbi|schäbig|abgenutzt; heruntergekommen|in bad condition because it has been used a lot|He wore a [shabby] old coat.|worn, scruffy|smart
+elegant|adj|ˈelɪɡənt|elegant|geschmackvoll|attractive and stylish|She looked very [elegant] in her black dress.|stylish, graceful|inelegant
+peculiar|adj|pɪˈkjuːliə|seltsam|eigenartig; merkwürdig|strange or unusual|There's a [peculiar] smell in here.|odd, strange|normal
+odd|adj|ɒd|merkwürdig|seltsam; ungerade|strange or unusual|It's [odd] that she hasn't called.|strange, peculiar|normal
+unique|adj|juˈniːk|einzigartig|einmalig|being the only one of its kind|Every fingerprint is [unique].|one of a kind, distinctive|common
+outstanding|adj|aʊtˈstændɪŋ|herausragend|hervorragend; ausstehend|extremely good; not yet paid or done|She's an [outstanding] student.|excellent, exceptional|poor
+adequate|adj|ˈædɪkwət|angemessen|ausreichend|enough or good enough for a particular purpose|The food was [adequate] but not great.|sufficient, acceptable|inadequate
+sufficient|adj|səˈfɪʃnt|ausreichend|genügend|enough for a particular purpose|There wasn't [sufficient] evidence to convict him.|enough, adequate|insufficient
+appealing|adj|əˈpiːlɪŋ|ansprechend|reizvoll; attraktiv|attractive or interesting|The idea of a holiday is very [appealing].|attractive, tempting|unappealing
+overwhelming|adj|ˌəʊvəˈwelmɪŋ|überwältigend||very great or strong; so great that you cannot deal with it|The response has been [overwhelming].|immense, staggering|
+harsh|adj|hɑːʃ|hart|streng; rau; grell|cruel, severe or unkind|The punishment seems very [harsh].|severe, cruel|gentle, mild
+gentle|adj|ˈdʒentl|sanft|behutsam; mild|calm, kind and not violent or strong|She has a very [gentle] voice.|soft, mild|harsh, rough
+bitter|adj|ˈbɪtə|bitter|verbittert|having a strong unpleasant taste; angry and upset about something unfair|He's still [bitter] about losing his job.|resentful|sweet
+depressing|adj|dɪˈpresɪŋ|deprimierend|bedrückend|making you feel sad|The news is really [depressing].|gloomy, dispiriting|uplifting
+inspiring|adj|ɪnˈspaɪərɪŋ|inspirierend|anregend|making you want to do something or feel enthusiastic|She gave an [inspiring] speech.|motivating, stirring|uninspiring
+breathtaking|adj|ˈbreθteɪkɪŋ|atemberaubend||extremely impressive or beautiful|The view from the top is [breathtaking].|stunning, spectacular|
+dreadful|adj|ˈdredfl|schrecklich|furchtbar|very bad or unpleasant|The weather was [dreadful].|awful, terrible|wonderful
+superb|adj|suːˈpɜːb|ausgezeichnet|hervorragend; großartig|extremely good|The food was [superb].|excellent, magnificent|awful
+worthwhile|adj|ˌwɜːθˈwaɪl|lohnend|der Mühe wert|important or useful enough to be worth the time or effort|Volunteering is a very [worthwhile] experience.|rewarding, valuable|pointless
+pointless|adj|ˈpɔɪntləs|sinnlos|zwecklos|having no purpose or use|It's [pointless] arguing with him.|futile, useless|worthwhile
+
+@phrasal-b2 | Phrasal Verbs (Fortgeschritten) | Häufige Verbverbindungen für Beruf und Alltag.
+back down|pv||nachgeben|einlenken; zurückstecken|to admit you were wrong or stop demanding something|Neither side was willing to [back down].|yield, climb down|stand firm
+bring about|pv||herbeiführen|bewirken; verursachen|to cause something to happen|The internet has [brought about] huge changes.|cause, produce|
+carry out|pv||durchführen|ausführen|to do a task or piece of work|The tests were [carried out] by experts.|perform, conduct|
+come up with|pv||sich ausdenken|einfallen lassen; vorschlagen|to think of an idea, plan or answer|She [came up with] a brilliant solution.|devise, think up|
+cut down on|pv||einschränken|reduzieren; weniger nehmen|to do or use less of something|I'm trying to [cut down on] sugar.|cut back on|
+drop out|pv||abbrechen|aussteigen|to stop going to school or taking part in an activity before it is finished|He [dropped out] of university after a year.|leave, quit|
+end up|pv||landen|enden; schließlich etwas tun|to finally be in a place or situation you did not plan|We [ended up] staying until midnight.|finish up, wind up|
+fall behind|pv||in Rückstand geraten|zurückfallen|to fail to do something as quickly as necessary|I've [fallen behind] with my rent.|lag behind|keep up
+get away with|pv||ungestraft davonkommen|durchkommen mit|to do something wrong without being punished|He cheated, and he [got away with] it.|escape punishment|
+go through|pv||durchmachen|durchgehen; erleben|to experience something difficult or unpleasant|She's [going through] a difficult time.|experience, endure|
+hold on|pv||warten|festhalten; dranbleiben|to wait for a short time|[Hold on] a minute – I'll be right back.|wait, hang on|
+let down|pv||im Stich lassen|enttäuschen|to disappoint someone by not doing what you promised|I felt really [let down] when nobody came.|disappoint, fail|
+live up to|pv||gerecht werden|erfüllen (Erwartungen)|to be as good as expected|The film didn't [live up to] the hype.|meet, match|
+look into|pv||untersuchen|prüfen; sich ansehen|to examine the facts about a problem|The police are [looking into] the case.|investigate, examine|
+make out|pv||erkennen|ausmachen; entziffern|to see, hear or understand something with difficulty|I couldn't [make out] what he was saying.|discern, decipher|
+opt out|pv||sich abmelden|nicht teilnehmen; aussteigen|to choose not to take part in something|You can [opt out] of the pension scheme.|withdraw|opt in
+pass on|pv||weitergeben|übermitteln|to give something to someone else|Please [pass on] my thanks to your team.|hand on, relay|
+pull through|pv||durchkommen|überleben|to recover from a serious illness or difficult situation|Doctors say she will [pull through].|recover, survive|
+put forward|pv||vorbringen|einbringen; vorschlagen|to suggest an idea or plan for people to consider|She [put forward] a proposal for a new park.|propose, submit|withdraw
+rule out|pv||ausschließen||to decide that something is not possible or suitable|Police have not [ruled out] murder.|exclude, eliminate|
+run into|pv||zufällig treffen|stoßen auf (Probleme)|to meet someone by chance; to experience difficulties|I [ran into] an old friend at the station.|bump into, encounter|
+sort out|pv||klären|regeln; aufräumen; lösen|to deal with a problem successfully|We need to [sort out] this mess.|resolve, deal with|
+stand out|pv||herausstechen|auffallen|to be very noticeable or better than others|Her red dress really [stood out].|be noticeable|blend in
+take over|pv||übernehmen||to take control of something|A large company [took over] the business.|acquire, assume control|
+talk into|pv||überreden zu||to persuade someone to do something|He was [talked into] buying a new car.|persuade, coax|talk out of
+turn out|pv||sich herausstellen|sich erweisen|to happen in a particular way; to be discovered to be|It [turned out] that he was right all along.|prove, transpire|
+wear off|pv||nachlassen|abklingen|to gradually disappear|The effects of the painkiller are [wearing off].|fade, subside|
+bring forward|pv||vorverlegen|vorziehen|to move an event to an earlier time|The meeting has been [brought forward] to Monday.|advance|postpone, put off
+catch up on|pv||nachholen|aufholen|to do something you did not have time to do earlier|I need to [catch up on] some sleep.|make up for|
+come down with|pv||krank werden|sich etwas einfangen|to become ill with a disease|I think I'm [coming down with] a cold.|catch, contract|
+do without|pv||verzichten auf|auskommen ohne|to manage without something|I can't [do without] my morning coffee.|go without, manage without|
+get across|pv||vermitteln|rüberbringen; verständlich machen|to make people understand an idea|He found it hard to [get across] his message.|communicate, convey|
+give in|pv||kapitulieren|nachgeben; aufgeben|to finally agree to something after refusing|The government refused to [give in] to their demands.|yield, surrender|resist
+lay off|pv||entlassen|freisetzen|to stop employing workers because there is not enough work|The factory [laid off] 300 workers.|make redundant|hire
+look down on|pv||herabsehen auf|verachten|to think you are better than someone|He [looks down on] people who didn't go to university.|despise, disdain|look up to
+look up to|pv||aufsehen zu|bewundern|to admire and respect someone|I've always [looked up to] my older brother.|admire, respect|look down on
+set out|pv||sich vornehmen|aufbrechen; darlegen|to start doing something with a particular aim; to start a journey|She [set out] to become a doctor.|aim, intend|
+stick to|pv||sich halten an|bleiben bei|to continue doing or using something and not change it|Let's [stick to] the plan.|adhere to, keep to|deviate from
+take on|pv||übernehmen|einstellen; annehmen|to accept work or responsibility; to employ someone|I've [taken on] too much work.|undertake, accept|
+think over|pv||überdenken|sich überlegen|to consider something carefully|Take some time to [think over] the offer.|consider, mull over|
+come round|pv||vorbeikommen|seine Meinung ändern; zu sich kommen|to visit someone's house; to change your opinion|Why don't you [come round] for dinner?|drop by|
+hold up|pv||aufhalten|verzögern; überfallen|to delay someone or something|Sorry I'm late – I was [held up] in traffic.|delay, detain|
+pick up on|pv||bemerken|aufgreifen|to notice something that is not obvious|She [picked up on] my nervousness.|notice, detect|
+put down to|pv||zurückführen auf|zuschreiben|to think that something is caused by something else|The delay was [put down to] bad weather.|attribute to, ascribe to|
+
+@idioms-b2 | Redewendungen (B2) | Bildhafte Ausdrücke, die Muttersprachler täglich verwenden.
+a piece of cake|phr||ein Kinderspiel|kinderleicht|something that is very easy to do|The exam was [a piece of cake].|a breeze, child's play|
+break the ice|phr||das Eis brechen||to make people feel more relaxed in a social situation|He told a joke to [break the ice].||
+call it a day|phr||Feierabend machen|Schluss machen für heute|to stop working on something|We're all tired – let's [call it a day].|stop, finish|
+get the hang of|phr||den Dreh rausbekommen|kapieren, wie es geht|to learn how to do something|I'm finally [getting the hang of] this new software.|master, get used to|
+hit the nail on the head|phr||den Nagel auf den Kopf treffen||to describe exactly what is causing a situation|You've [hit the nail on the head].||
+in hot water|phr||in Schwierigkeiten|in der Klemme|in trouble|He's [in hot water] for missing the meeting.|in trouble|
+keep an eye on|phr||ein Auge haben auf|aufpassen auf|to watch someone or something carefully|Can you [keep an eye on] my bag?|watch, monitor|
+let the cat out of the bag|phr||die Katze aus dem Sack lassen|ein Geheimnis verraten|to reveal a secret by mistake|Who [let the cat out of the bag] about the party?|give the game away|
+on the same page|phr||sich einig sein|auf einer Wellenlänge sein|in agreement about something|Let's make sure we're all [on the same page].|in agreement|
+once in a blue moon|phr||alle Jubeljahre|sehr selten|very rarely|We only see each other [once in a blue moon].|rarely, hardly ever|often
+out of the blue|phr||aus heiterem Himmel|völlig unerwartet|completely unexpectedly|She called me [out of the blue].|unexpectedly, suddenly|
+sleep on it|phr||eine Nacht darüber schlafen||to wait until the next day before making a decision|Don't decide now – [sleep on it].||
+the last straw|phr||der letzte Tropfen (der das Fass zum Überlaufen bringt)|das Fass zum Überlaufen bringen|the final problem that makes a situation unbearable|When he forgot her birthday, it was [the last straw].|the final straw|
+under the weather|phr||angeschlagen|nicht ganz auf dem Damm; kränklich|feeling slightly ill|I'm feeling a bit [under the weather] today.|unwell, poorly|
+cost an arm and a leg|phr||ein Vermögen kosten|sündhaft teuer sein|to be very expensive|That car must have [cost an arm and a leg].|cost a fortune|
+a blessing in disguise|phr||ein Glück im Unglück|ein verkappter Segen|something that seems bad at first but has good results|Losing that job was [a blessing in disguise].||
+beat around the bush|phr||um den heißen Brei herumreden||to avoid talking about something directly|Stop [beating around the bush] and tell me what happened.|prevaricate|get to the point
+bite the bullet|phr||in den sauren Apfel beißen||to make yourself do something unpleasant that you have been avoiding|I finally [bit the bullet] and went to the dentist.||
+get cold feet|phr||kalte Füße bekommen|einen Rückzieher machen|to suddenly become nervous about something you planned to do|He [got cold feet] the day before the wedding.|lose your nerve|
+have a lot on your plate|phr||viel um die Ohren haben|viel zu tun haben|to have a lot of work or problems to deal with|I can't help – I [have a lot on my plate] right now.|be busy|
+jump to conclusions|phr||voreilige Schlüsse ziehen||to decide something is true too quickly without knowing the facts|Don't [jump to conclusions] – let him explain.||
+miss the boat|phr||den Anschluss verpassen|die Gelegenheit verpassen|to be too late to take an opportunity|If you don't apply now, you'll [miss the boat].|miss out|
+pull someone's leg|phr||jemanden auf den Arm nehmen|jemanden veräppeln|to tell someone something untrue as a joke|Don't worry, I'm only [pulling your leg].|tease, kid|
+ring a bell|phr||bekannt vorkommen|an etwas erinnern|to sound familiar|His name [rings a bell].|sound familiar|
+see eye to eye|phr||einer Meinung sein|übereinstimmen|to agree with someone|My father and I don't always [see eye to eye].|agree|disagree
+the ball is in your court|phr||du bist am Zug|jetzt liegt es an dir|it is your turn to take action or make a decision|I've made my offer – [the ball is in your court] now.||
+with a pinch of salt|phr||mit Vorsicht genießen|nicht für bare Münze nehmen|without completely believing something|Take everything he says [with a pinch of salt].||
+up in the air|phr||noch offen|ungewiss; in der Schwebe|not yet decided|Our holiday plans are still [up in the air].|uncertain, undecided|settled
+when pigs fly|phr||wenn Schweine fliegen können|am Sankt-Nimmerleins-Tag|used to say that something will never happen|"He'll tidy his room?" "Yes, [when pigs fly]."|never|
+better late than never|phr||besser spät als nie||it is better to do something late than not at all|You finally finished it – [better late than never]!||
+hit the road|phr||sich auf den Weg machen|aufbrechen; losfahren|to leave or start a journey|It's getting late – we should [hit the road].|set off, leave|
+in the long run|phr||auf lange Sicht|langfristig|over a long period of time; eventually|Exercise will save you money [in the long run].|eventually, ultimately|in the short term
+keep your fingers crossed|phr||die Daumen drücken||to hope that something will happen as you want|[Keep your fingers crossed] for my exam!|hope for the best|
+learn the ropes|phr||sich einarbeiten|lernen, wie der Hase läuft|to learn how to do a job|It took me a month to [learn the ropes].|get the hang of|
+make ends meet|phr||über die Runden kommen|mit dem Geld auskommen|to have just enough money to pay for what you need|They're struggling to [make ends meet].|get by, scrape by|
+on the tip of my tongue|phr||liegt mir auf der Zunge||almost able to remember a word or name|Her name is [on the tip of my tongue].||
+a drop in the ocean|phr||ein Tropfen auf den heißen Stein||a very small amount compared with what is needed|The donation is just [a drop in the ocean].||
+face the music|phr||die Konsequenzen tragen|dafür geradestehen|to accept criticism or punishment for something you have done|Sooner or later, he'll have to [face the music].||
+the benefit of the doubt|phr||der Vertrauensvorschuss|im Zweifel für jemanden entscheiden|accepting that someone is telling the truth although you are not sure|I'll give him [the benefit of the doubt] this time.||
+steal the show|phr||allen die Schau stehlen||to get the most attention at an event|The youngest dancer [stole the show].|upstage|
+the tip of the iceberg|phr||die Spitze des Eisbergs||a small, noticeable part of a much larger problem|These complaints are just [the tip of the iceberg].||
+a far cry from|phr||weit entfernt von|ganz anders als|very different from|The hotel was [a far cry from] what we had expected.|very different from|
+no-brainer|exp|ˌnəʊ ˈbreɪnə|eine klare Sache|eine einfache Entscheidung|a decision that is very easy to make|Accepting the offer was a [no-brainer].|easy decision|
+against the clock|phr||gegen die Zeit|unter Zeitdruck|as fast as possible because there is little time|We were working [against the clock] to finish.|under time pressure|

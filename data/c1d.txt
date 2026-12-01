@@ -1,0 +1,143 @@
+// Lexio vocabulary – C1 (part 4)
+!level C1
+
+@law-ethics | Recht & Ethik | Gerechtigkeit, Verantwortung und moralische Fragen.
+ethical|adj|ˈeθɪkl|ethisch|moralisch vertretbar|connected with beliefs about what is morally right|Is it [ethical] to test drugs on animals?|moral, principled|unethical
+conscience|n|ˈkɒnʃəns|das Gewissen||the part of your mind that tells you whether your actions are right or wrong|I have a clear [conscience].|morals, scruples|
+legitimate|adj|lɪˈdʒɪtɪmət|legitim|rechtmäßig; berechtigt|allowed by law; reasonable and acceptable|That's a [legitimate] concern.|valid, lawful|illegitimate
+unlawful|adj|ʌnˈlɔːfl|rechtswidrig|ungesetzlich|not allowed by law|He was arrested for [unlawful] entry.|illegal, illicit|lawful
+enforce|v|ɪnˈfɔːs|durchsetzen|vollstrecken|to make sure a law or rule is obeyed|The police are there to [enforce] the law.|impose, apply|
+loophole|n|ˈluːphəʊl|das Schlupfloch|die Gesetzeslücke|a small mistake in a law that allows people to avoid it|They used a [loophole] to avoid paying tax.|gap, escape clause|
+safeguard|n|ˈseɪfɡɑːd|die Schutzmaßnahme|der Schutz; die Sicherung|a rule or action that protects against harm|There are [safeguards] to protect your data.|protection, precaution|
+surveillance|n|sɜːˈveɪləns|die Überwachung||the careful watching of a person or place, especially by the police|The suspect was kept under [surveillance].|monitoring, observation|
+civil liberties|n|ˌsɪvl ˈlɪbətiz|die Bürgerrechte|die bürgerlichen Freiheiten|the basic rights of a person to freedom of speech, action, etc.|Critics say the law threatens [civil liberties].|human rights|
+euthanasia|n|ˌjuːθəˈneɪziə|die Sterbehilfe|die Euthanasie|the practice of ending a life painlessly to stop suffering|[Euthanasia] is legal in some countries.|assisted dying|
+consent|n|kənˈsent|die Zustimmung|die Einwilligung|permission to do something|You need your parents' [consent].|permission, agreement|
+exploitation|n|ˌeksplɔɪˈteɪʃn|die Ausbeutung|die Ausnutzung|the unfair treatment of someone for your own advantage|The report exposes the [exploitation] of child workers.|abuse, misuse|
+whistle-blower|n|ˈwɪsl bləʊə|der Whistleblower|der Hinweisgeber|a person who tells the public about illegal activity in an organisation|The [whistle-blower] revealed the fraud.|informant|
+impartial|adj|ɪmˈpɑːʃl|unvoreingenommen|unparteiisch; neutral|not supporting any side|Judges must be [impartial].|neutral, unbiased|biased
+justice|n|ˈdʒʌstɪs|die Gerechtigkeit|die Justiz|fair treatment; the legal system|They are fighting for [justice].|fairness, equity|injustice
+injustice|n|ɪnˈdʒʌstɪs|die Ungerechtigkeit|das Unrecht|a situation in which people are treated unfairly|She spoke out against social [injustice].|unfairness, inequity|justice
+compensation|n|ˌkɒmpenˈseɪʃn|die Entschädigung|der Schadensersatz; der Ausgleich|money paid to someone because they have suffered loss or injury|She received [compensation] for her injuries.|damages, reimbursement|
+damages|n|ˈdæmɪdʒɪz|der Schadensersatz|das Schmerzensgeld|money a court orders someone to pay for harm they have caused|He was awarded £10,000 in [damages].|compensation|
+sue|v|suː|verklagen||to take legal action against someone|She [sued] the company for unfair dismissal.|take to court|
+settle|v|ˈsetl|beilegen|sich einigen; begleichen|to end an argument or legal case by agreement|They [settled] the dispute out of court.|resolve, agree|
+dispute|n|dɪˈspjuːt|der Streit|die Auseinandersetzung; der Konflikt|a serious disagreement|There's a [dispute] over who owns the land.|disagreement, conflict|agreement
+ruling|n|ˈruːlɪŋ|die Entscheidung|das Urteil|an official decision, especially by a court|The court's [ruling] was final.|verdict, judgement|
+overturn|v|ˌəʊvəˈtɜːn|aufheben|umstoßen; umkippen|to officially change a decision so that it becomes the opposite|The appeal court [overturned] the verdict.|reverse, quash|uphold
+custody|n|ˈkʌstədi|das Sorgerecht|die Haft; der Gewahrsam|the legal right to look after a child; being kept in prison|She was given [custody] of the children.|guardianship, detention|
+bail|n|beɪl|die Kaution|die Freilassung gegen Kaution|money paid so that a person can leave prison until their trial|He was released on [bail].|surety|
+rehabilitation|n|ˌriːəˌbɪlɪˈteɪʃn|die Resozialisierung|die Rehabilitation|the process of helping someone return to normal life after prison or illness|Prisons should focus on [rehabilitation].|reintegration|
+offender|n|əˈfendə|der Straftäter|die Täterin|a person who has committed a crime|Young [offenders] are sent to special centres.|criminal, culprit|
+culprit|n|ˈkʌlprɪt|der Schuldige|der Übeltäter|a person who has done something wrong|Police are still looking for the [culprit].|offender, wrongdoer|
+condemn|v|kənˈdem|verurteilen|verdammen|to express very strong disapproval of something|World leaders [condemned] the attack.|denounce, criticise|praise
+taboo|n|təˈbuː|das Tabu||a subject or action that is avoided because it is considered offensive|Death is still a [taboo] in many cultures.|prohibition|
+controversy|n|ˈkɒntrəvɜːsi|die Kontroverse|die Auseinandersetzung|public disagreement about something important|The decision caused a lot of [controversy].|debate, dispute|
+stance|n|stɑːns|die Haltung|der Standpunkt|an attitude or opinion about something|What's the party's [stance] on immigration?|position, standpoint|
+principled|adj|ˈprɪnsəpld|prinzipientreu|grundsatztreu|having strong beliefs about what is right|She took a [principled] stand against the war.|ethical, moral|unprincipled
+unscrupulous|adj|ʌnˈskruːpjələs|skrupellos|gewissenlos|behaving dishonestly without caring about others|[Unscrupulous] landlords charge very high rents.|dishonest, ruthless|scrupulous
+ruthless|adj|ˈruːθləs|gnadenlos|rücksichtslos; skrupellos|wanting success so much that you do not care if you hurt others|He's a [ruthless] businessman.|merciless, unscrupulous|merciful
+corrupt|adj|kəˈrʌpt|korrupt|bestechlich|using power dishonestly for personal gain|[Corrupt] officials took millions in bribes.|dishonest, venal|honest
+bribery|n|ˈbraɪbəri|die Bestechung||the crime of giving or taking bribes|He was found guilty of [bribery].|corruption|
+embezzle|v|ɪmˈbezl|veruntreuen|unterschlagen|to secretly steal money that you are responsible for|The manager [embezzled] company funds.|misappropriate|
+coerce|v|kəʊˈɜːs|nötigen|zwingen|to force someone to do something by threatening them|He was [coerced] into signing the confession.|force, pressure|
+harass|v|ˈhærəs|belästigen|schikanieren|to annoy or upset someone repeatedly|She was [harassed] by a colleague.|pester, intimidate|
+intimidate|v|ɪnˈtɪmɪdeɪt|einschüchtern||to frighten someone so that they do what you want|The witness was [intimidated] into silence.|threaten, bully|
+libel|n|ˈlaɪbl|die Verleumdung|die üble Nachrede|a written statement that unfairly damages someone's reputation|He sued the newspaper for [libel].|defamation, slander|
+testify|v|ˈtestɪfaɪ|aussagen|bezeugen|to give evidence in a court|She agreed to [testify] against her former boss.|give evidence|
+plead|v|pliːd|plädieren|sich bekennen; flehen|to say in court whether you are guilty or not; to beg|He [pleaded] guilty to theft.|beg, appeal|
+cross-examine|v|ˌkrɒs ɪɡˈzæmɪn|ins Kreuzverhör nehmen||to question a witness in court to test their answers|The lawyer [cross-examined] the witness.|interrogate, question|
+
+@science-tech-c1 | Wissenschaft & Technologie | Forschung, Digitalisierung und technischer Fortschritt.
+automation|n|ˌɔːtəˈmeɪʃn|die Automatisierung||the use of machines to do work instead of people|[Automation] has replaced many factory jobs.|mechanisation|
+biotechnology|n|ˌbaɪəʊtekˈnɒlədʒi|die Biotechnologie||the use of living cells in industry and science|[Biotechnology] is transforming medicine.||
+cloning|n|ˈkləʊnɪŋ|das Klonen||the process of producing an exact genetic copy of an animal or plant|The [cloning] of humans is banned.|replication|
+cybersecurity|n|ˌsaɪbəsɪˈkjʊərəti|die Cybersicherheit|die IT-Sicherheit|the protection of computer systems against attacks|Banks spend billions on [cybersecurity].|IT security|
+breach|n|briːtʃ|der Verstoß|das Leck; der Bruch|an act of breaking a law or agreement; a gap in a defence|There was a serious data [breach].|violation, infringement|
+vulnerability|n|ˌvʌlnərəˈbɪləti|die Schwachstelle|die Verwundbarkeit|a weakness that can be attacked or exploited|Hackers exploited a [vulnerability] in the software.|weakness, flaw|
+prototype|n|ˈprəʊtətaɪp|der Prototyp|das Muster|the first model of something from which others are developed|Engineers tested the [prototype] last week.|model, pilot|
+patent|n|ˈpætnt|das Patent||an official right to be the only one to make or sell an invention|The company holds the [patent] for the design.|licence|
+compatible|adj|kəmˈpætəbl|kompatibel|vereinbar|able to be used together; able to exist together|This software isn't [compatible] with my computer.|consistent, suitable|incompatible
+interface|n|ˈɪntəfeɪs|die Schnittstelle|die Benutzeroberfläche|the way a user communicates with a computer; a point where two systems meet|The app has a simple [interface].|connection, front end|
+bandwidth|n|ˈbændwɪdθ|die Bandbreite|die Kapazität|the amount of data that can be sent through a connection; capacity to deal with things|Video calls use a lot of [bandwidth].|capacity|
+glitch|n|ɡlɪtʃ|die Störung|der Fehler; die Panne|a small problem that stops something working properly|A technical [glitch] delayed the launch.|bug, malfunction|
+bug|n|bʌɡ|der Programmfehler|der Fehler; die Wanze|a fault in a computer program|The latest update fixes several [bugs].|glitch, error|
+virtual reality|n|ˌvɜːtʃuəl riˈæləti|die virtuelle Realität||images and sounds produced by a computer that seem real|[Virtual reality] is used to train pilots.||
+nuclear|adj|ˈnjuːkliə|nuklear|Atom-; Kern-|using the energy released when atoms are split|Germany has closed its [nuclear] power stations.|atomic|
+radiation|n|ˌreɪdiˈeɪʃn|die Strahlung||energy that comes from a nuclear reaction or the sun, which can be dangerous|Workers were exposed to high levels of [radiation].|emission|
+genome|n|ˈdʒiːnəʊm|das Genom|das Erbgut|the complete set of genes in a cell or living thing|Scientists have mapped the human [genome].||
+mutation|n|mjuːˈteɪʃn|die Mutation|die Veränderung|a change in the genetic structure of a living thing|A [mutation] in the virus made it more dangerous.|alteration, variation|
+synthetic|adj|sɪnˈθetɪk|synthetisch|Kunst-|made by chemical processes; not natural|The jacket is made of [synthetic] fibres.|artificial, man-made|natural
+artificial|adj|ˌɑːtɪˈfɪʃl|künstlich|unnatürlich|made by people, not natural|The drink contains no [artificial] colours.|synthetic, man-made|natural
+emit|v|iˈmɪt|ausstoßen|abgeben; ausstrahlen|to send out gas, light, heat or sound|Cars [emit] harmful gases.|discharge, release|absorb
+dispose of|pv||entsorgen|beseitigen|to get rid of something|How should we [dispose of] old batteries?|get rid of, discard|
+harness|v|ˈhɑːnəs|nutzbar machen|anspannen|to control and use the power of something|We need to [harness] the power of the sun.|exploit, utilise|
+telescope|n|ˈtelɪskəʊp|das Teleskop|das Fernrohr|an instrument that makes distant objects look nearer|The planet can be seen through a [telescope].||
+galaxy|n|ˈɡæləksi|die Galaxie|das Sternsystem|a very large group of stars|Our solar system is part of the Milky Way [galaxy].||
+spacecraft|n|ˈspeɪskrɑːft|das Raumschiff|das Raumfahrzeug|a vehicle that travels in space|The [spacecraft] landed safely on Mars.|spaceship|
+satellite|n|ˈsætəlaɪt|der Satellit||an electronic device sent into space to travel around the earth|The match was shown live via [satellite].||
+drone|n|drəʊn|die Drohne||an aircraft without a pilot, controlled from the ground|Police used a [drone] to search the area.||
+robotics|n|rəʊˈbɒtɪks|die Robotik||the science of designing and using robots|She's studying [robotics] at university.||
+machine learning|n|məˌʃiːn ˈlɜːnɪŋ|das maschinelle Lernen||a type of artificial intelligence in which computers learn from data|[Machine learning] helps doctors detect cancer.||
+database|n|ˈdeɪtəbeɪs|die Datenbank||a large amount of information stored in a computer system|The police checked his name against their [database].||
+digitise|v|ˈdɪdʒɪtaɪz|digitalisieren||to change documents or pictures into digital form|The library is [digitising] its old books.|scan, computerise|
+state-of-the-art|adj|ˌsteɪt əv ði ˈɑːt|auf dem neuesten Stand der Technik|hochmodern|using the newest ideas and most modern technology|The hospital has [state-of-the-art] equipment.|cutting-edge, advanced|outdated
+replicate|v|ˈreplɪkeɪt|wiederholen|nachbilden; reproduzieren|to do or make something again in exactly the same way|Other scientists failed to [replicate] the results.|reproduce, duplicate|
+calibrate|v|ˈkælɪbreɪt|kalibrieren|eichen|to adjust a measuring instrument so that it is accurate|The scales need to be [calibrated] regularly.|adjust, set|
+decipher|v|dɪˈsaɪfə|entziffern|entschlüsseln|to discover the meaning of something difficult to read or understand|Can you [decipher] his handwriting?|decode, make out|
+feasibility|n|ˌfiːzəˈbɪləti|die Machbarkeit|die Durchführbarkeit|how possible and practical something is|We're doing a [feasibility] study.|viability, practicality|
+malware|n|ˈmælweə|die Schadsoftware|die Malware|software designed to damage computers|The [malware] stole users' passwords.|virus|
+open-source|adj|ˌəʊpən ˈsɔːs|quelloffen|Open-Source-|with code that anyone can use and change for free|Linux is an [open-source] operating system.||proprietary
+wearable|adj|ˈweərəbl|am Körper tragbar|tragbar|designed to be worn on the body (of technology)|[Wearable] devices track your heart rate.||
+infrastructure|n|ˈɪnfrəstrʌktʃə|die Infrastruktur||the basic systems a country needs, such as roads and power supplies|The country needs to invest in its [infrastructure].|facilities|
+grid|n|ɡrɪd|das Stromnetz|das Netz; das Gitter|a network of cables that carries electricity across an area|Solar farms feed power into the national [grid].|network|
+efficiency|n|ɪˈfɪʃnsi|die Effizienz|die Leistungsfähigkeit; der Wirkungsgrad|the quality of doing something well without wasting time or energy|The new engine improves fuel [efficiency].|effectiveness, productivity|
+precision|n|prɪˈsɪʒn|die Präzision|die Genauigkeit|the quality of being exact and accurate|The machine works with great [precision].|accuracy, exactness|
+trial and error|exp||Versuch und Irrtum|durch Ausprobieren|trying different methods until you find one that works|We found the solution by [trial and error].||
+
+@arts-media-c1 | Kunst, Kultur & Medien | Über Filme, Kunst, Musik und Journalismus sprechen.
+masterpiece|n|ˈmɑːstəpiːs|das Meisterwerk||a work of art of very great quality|The painting is considered a [masterpiece].|classic, magnum opus|
+portrayal|n|pɔːˈtreɪəl|die Darstellung|die Schilderung|the way someone or something is shown in a film, book, etc.|Her [portrayal] of the queen won an award.|depiction, representation|
+depict|v|dɪˈpɪkt|darstellen|abbilden; schildern|to show or describe someone or something in a picture or story|The painting [depicts] a battle scene.|portray, represent|
+adaptation|n|ˌædæpˈteɪʃn|die Verfilmung|die Adaption; die Anpassung|a film or play based on a book; the process of changing|The film is an [adaptation] of a famous novel.|version|
+acclaimed|adj|əˈkleɪmd|gefeiert|hochgelobt|praised by many people|She's an internationally [acclaimed] artist.|celebrated, praised|
+provocative|adj|prəˈvɒkətɪv|provokant|provozierend; aufreizend|intended to make people angry or start a discussion|The exhibition is deliberately [provocative].|challenging, inflammatory|
+avant-garde|adj|ˌævɒ̃ ˈɡɑːd|avantgardistisch||very new and experimental in art, music or literature|She's known for her [avant-garde] designs.|experimental, innovative|conventional
+mainstream|adj|ˈmeɪnstriːm|massentauglich|gängig; Mainstream-|considered normal and accepted by most people|The band never achieved [mainstream] success.|conventional, popular|alternative
+niche|adj|niːʃ|Nischen-|speziell|appealing to a small, specialised group|They publish [niche] magazines for collectors.|specialist|mainstream
+aesthetic|adj|iːsˈθetɪk|ästhetisch||connected with beauty and art|The building has great [aesthetic] appeal.|artistic, visual|
+composition|n|ˌkɒmpəˈzɪʃn|die Komposition|die Zusammensetzung; der Aufbau|a piece of music or art; the way something is arranged|The photo has a beautiful [composition].|arrangement, piece|
+rendition|n|renˈdɪʃn|die Interpretation|die Darbietung; die Wiedergabe|a performance of a song or piece of music|She gave a moving [rendition] of the song.|performance, interpretation|
+tabloid|n|ˈtæblɔɪd|das Boulevardblatt|die Boulevardzeitung|a newspaper with small pages, many pictures and sensational stories|The [tabloids] are full of celebrity gossip.|gutter press|broadsheet
+broadsheet|n|ˈbrɔːdʃiːt|die Qualitätszeitung|die seriöse Zeitung|a serious newspaper printed on large pages|The story was covered by all the [broadsheets].|quality paper|tabloid
+sensationalism|n|senˈseɪʃənəlɪzəm|die Sensationsgier|die Effekthascherei|presenting news in a way intended to shock or excite people|The media were accused of [sensationalism].|hype|
+clickbait|n|ˈklɪkbeɪt|der Klickköder|reißerische Inhalte|content designed to make people click on a link|The headline is pure [clickbait].||
+echo chamber|n|ˈekəʊ tʃeɪmbə|die Echokammer|die Filterblase|a situation in which people only hear opinions like their own|Social media can become an [echo chamber].|filter bubble|
+paparazzi|n|ˌpæpəˈrætsi|die Paparazzi|die Sensationsfotografen|photographers who follow famous people to take pictures|The actress was chased by [paparazzi].||
+publicity|n|pʌbˈlɪsəti|die öffentliche Aufmerksamkeit|die Publicity; die Werbung|the attention given to someone or something by the media|The scandal brought a lot of bad [publicity].|attention, promotion|
+spin|n|spɪn|die Schönfärberei|die geschönte Darstellung|a way of presenting information to make people see it positively|The government put a positive [spin] on the figures.|slant|
+anonymous|adj|əˈnɒnɪməs|anonym|namenlos|with a name that is not known or not made public|The donation came from an [anonymous] source.|unnamed, unidentified|named
+eyewitness|n|ˈaɪwɪtnəs|der Augenzeuge|die Augenzeugin|a person who saw something happen|[Eyewitnesses] described a loud explosion.|witness|
+exclusive|n|ɪkˈskluːsɪv|der Exklusivbericht|die Exklusivmeldung|a news story printed by only one newspaper|The paper ran an [exclusive] on the scandal.|scoop|
+scoop|n|skuːp|der Knüller|die Exklusivstory|an important news story published before anyone else|The reporter got the [scoop] of the year.|exclusive|
+press release|n|ˈpres rɪˌliːs|die Pressemitteilung||an official statement given to journalists|The company issued a [press release].|statement|
+circulation|n|ˌsɜːkjəˈleɪʃn|die Auflage|der Kreislauf; die Verbreitung|the number of copies of a newspaper sold; the movement of blood around the body|The magazine has a [circulation] of 50,000.|readership|
+commentator|n|ˈkɒmənteɪtə|der Kommentator|der Sprecher|a person who describes or discusses events on TV or radio|The football [commentator] got very excited.|pundit, analyst|
+pundit|n|ˈpʌndɪt|der Experte|der Medienexperte|a person who often gives opinions about a subject in the media|Political [pundits] predicted a close result.|expert, commentator|
+documentary|n|ˌdɒkjuˈmentri|die Dokumentation|der Dokumentarfilm|a film or programme giving facts about something|We watched a [documentary] about whales.||
+soundtrack|n|ˈsaʊndtræk|der Soundtrack|die Filmmusik|the music used in a film|The film's [soundtrack] won an Oscar.|score|
+screenplay|n|ˈskriːnpleɪ|das Drehbuch||the written text of a film|She wrote the [screenplay] for the movie.|script|
+blockbuster|n|ˈblɒkbʌstə|der Kassenschlager|der Blockbuster|a book or film that is very successful|The film was a summer [blockbuster].|hit, smash|flop
+flop|n|flɒp|der Flop|der Reinfall|a film, play or product that is not successful|The musical was a complete [flop].|failure, disaster|hit, success
+debut|n|ˈdeɪbjuː|das Debüt|der erste Auftritt|the first public appearance of an artist or performer|Her [debut] album sold millions.|first appearance, premiere|
+virtuoso|n|ˌvɜːtʃuˈəʊsəʊ|der Virtuose|die Virtuosin|a person who is extremely skilful at playing music|He's a piano [virtuoso].|maestro, master|
+repertoire|n|ˈrepətwɑː|das Repertoire||all the pieces a performer can play or sing|The orchestra has a wide [repertoire].|range, collection|
+curator|n|kjʊəˈreɪtə|der Kurator|die Kuratorin|a person in charge of a museum or exhibition|The [curator] explained the history of the paintings.|keeper|
+installation|n|ˌɪnstəˈleɪʃn|die Installation|die Einrichtung|a piece of modern art made of objects arranged in a space; the act of installing something|The gallery's new [installation] uses light and sound.||
+renaissance|n|rɪˈneɪsns|das Wiederaufleben|die Renaissance; die Wiedergeburt|a new interest in something that had been forgotten|Vinyl records are enjoying a [renaissance].|revival, resurgence|
+resonate|v|ˈrezəneɪt|Anklang finden|nachklingen; mitschwingen|to have a special meaning or importance for someone|Her words [resonated] with the audience.|strike a chord|
+cult|adj|kʌlt|Kult-||very popular with a particular group of people|It became a [cult] film in the 1980s.|underground|
+highbrow|adj|ˈhaɪbraʊ|anspruchsvoll|intellektuell; hochgeistig|intended for intelligent, well-educated people|She prefers [highbrow] literature.|intellectual, cultured|lowbrow
+lowbrow|adj|ˈləʊbraʊ|anspruchslos|seicht; trivial|not intellectual; intended for a wide, uneducated audience|The show is pure [lowbrow] entertainment.|unsophisticated|highbrow
+escapism|n|ɪˈskeɪpɪzəm|der Eskapismus|die Realitätsflucht|activities that help you forget about real life|Fantasy novels offer a form of [escapism].|distraction, fantasy|
+binge-watch|v|ˈbɪndʒ wɒtʃ|bingewatchen|Serien am Stück schauen|to watch many episodes of a TV series one after another|We [binge-watched] the whole series in a weekend.||

@@ -1,0 +1,189 @@
+// Lexio vocabulary – B2 (part 1)
+!level B2
+
+@work-career | Beruf & Karriere | Bewerbung, Arbeitsalltag und berufliche Entwicklung.
+workload|n|ˈwɜːkləʊd|das Arbeitspensum|die Arbeitsbelastung|the amount of work a person or organisation has to do|My [workload] has doubled since my colleague left.|burden, work|
+negotiate|v|nɪˈɡəʊʃieɪt|verhandeln|aushandeln|to discuss something formally in order to reach an agreement|She managed to [negotiate] a higher salary.|bargain, broker|
+recruit|v|rɪˈkruːt|anwerben|einstellen; rekrutieren|to find new people to work for a company or join an organisation|We're [recruiting] three new engineers this year.|enlist, take on|
+dismiss|v|dɪsˈmɪs|entlassen|abtun; abweisen|to officially remove someone from their job; to refuse to consider an idea|He was [dismissed] for misconduct.|fire, sack|hire, employ
+redundant|adj|rɪˈdʌndənt|überflüssig|betriebsbedingt entlassen; überzählig|no longer needed, especially having lost your job because your employer no longer needs you|Over 200 workers were made [redundant].|superfluous, laid off|
+perk|n|pɜːk|die Zusatzleistung|der Vorteil; das Extra|an extra benefit you get from your job in addition to your salary|A company car is one of the [perks] of the job.|benefit, bonus|
+entrepreneur|n|ˌɒntrəprəˈnɜː|der Unternehmer|die Unternehmerin; der Gründer|a person who starts their own business, often taking financial risks|She's a successful [entrepreneur] who founded three start-ups.|business owner, founder|
+freelance|adj|ˈfriːlɑːns|freiberuflich|selbstständig|working for several companies rather than being employed by one|He works as a [freelance] photographer.|independent|employed
+commute|v|kəˈmjuːt|pendeln||to travel regularly between your home and your place of work|I [commute] to London every day by train.|travel|
+overtime|n|ˈəʊvətaɪm|die Überstunden||time spent working after your usual working hours|I did ten hours of [overtime] last week.|extra hours|
+appraisal|n|əˈpreɪzl|die Leistungsbeurteilung|die Bewertung; das Mitarbeitergespräch|a meeting in which a manager judges how well an employee has worked|I have my annual [appraisal] next week.|evaluation, assessment|
+apprenticeship|n|əˈprentɪʃɪp|die Lehre|die Ausbildung; die Lehrzeit|a period of training in which a young person learns a skilled job|He's doing an [apprenticeship] as an electrician.|traineeship|
+vacancy|n|ˈveɪkənsi|die freie Stelle|die offene Stelle; das freie Zimmer|a job that is available for someone to do|We have a [vacancy] for a sales assistant.|opening, position|
+deputy|n|ˈdepjuti|der Stellvertreter|die Stellvertreterin|a person whose job is second in importance to the head of an organisation|The [deputy] manager will chair the meeting.|second-in-command|
+delegate|v|ˈdelɪɡeɪt|delegieren|übertragen|to give part of your work or responsibilities to someone else|A good manager knows how to [delegate].|assign, entrust|
+supervise|v|ˈsuːpəvaɪz|beaufsichtigen|überwachen; betreuen|to be in charge of people or an activity and make sure things are done correctly|She [supervises] a team of twelve.|oversee, manage|
+punctual|adj|ˈpʌŋktʃuəl|pünktlich||arriving or doing something at the expected time|He's always [punctual] for meetings.|on time, prompt|late, unpunctual
+efficient|adj|ɪˈfɪʃnt|effizient|leistungsfähig; wirtschaftlich|working well without wasting time or energy|The new system is much more [efficient].|effective, streamlined|inefficient
+productive|adj|prəˈdʌktɪv|produktiv|ergiebig|achieving a lot; producing good results|We had a very [productive] meeting.|fruitful, constructive|unproductive
+burnout|n|ˈbɜːnaʊt|das Burn-out|die völlige Erschöpfung|extreme tiredness caused by working too hard for too long|Long hours without breaks can lead to [burnout].|exhaustion|
+job security|n|ˈdʒɒb sɪˌkjʊərəti|die Arbeitsplatzsicherheit||the likelihood that you will keep your job|Many people value [job security] over a high salary.||
+maternity leave|n|məˈtɜːnəti liːv|der Mutterschaftsurlaub|der Mutterschutz; die Elternzeit|a period when a mother takes time off work after having a baby|She's on [maternity leave] until March.||
+pension|n|ˈpenʃn|die Rente|die Pension; die Altersvorsorge|money paid regularly to someone who has stopped working because of their age|He lives on a small state [pension].|retirement income|
+contract|n|ˈkɒntrækt|der Vertrag|der Arbeitsvertrag|a legal written agreement between people or companies|She signed a two-year [contract].|agreement, deal|
+probation|n|prəˈbeɪʃn|die Probezeit|die Bewährung|a period at the start of a job when an employer checks that you are suitable; a period of supervised freedom for an offender|New staff are on [probation] for six months.|trial period|
+hire|v|ˈhaɪə|einstellen|mieten; anheuern|to employ someone; to pay to use something for a short time|We [hired] two new designers last month.|employ, take on|fire
+workforce|n|ˈwɜːkfɔːs|die Belegschaft|die Arbeitskräfte|all the people who work for a company or in a country|Women make up half of the [workforce].|labour force|
+teamwork|n|ˈtiːmwɜːk|die Teamarbeit|die Zusammenarbeit|the ability of a group to work well together|The project succeeded thanks to great [teamwork].|cooperation, collaboration|
+initiative|n|ɪˈnɪʃətɪv|die Eigeninitiative|die Initiative|the ability to decide what to do and act without being told|She showed real [initiative] in solving the problem.|enterprise, drive|
+feedback|n|ˈfiːdbæk|die Rückmeldung|das Feedback|advice or criticism about how well someone has done something|My boss gave me positive [feedback] on the report.|response, comments|
+meet a deadline|exp||eine Frist einhalten|einen Termin einhalten|to finish something by the time it was due|We worked all weekend to [meet the deadline].||miss a deadline
+in charge of|exp||verantwortlich für|zuständig für|having control of or responsibility for something|Who's [in charge of] the marketing campaign?|responsible for|
+qualified|adj|ˈkwɒlɪfaɪd|qualifiziert|ausgebildet; geeignet|having passed exams or having the skills needed for a job|She's a fully [qualified] nurse.|certified, trained|unqualified
+skilled|adj|skɪld|fachkundig|geschickt; gelernt; Fach-|having the training and experience to do a job well|There's a shortage of [skilled] workers.|expert, experienced|unskilled
+workplace|n|ˈwɜːkpleɪs|der Arbeitsplatz||the place where people work|Bullying in the [workplace] is a serious problem.|work, office|
+boost|v|buːst|steigern|ankurbeln; stärken|to increase or improve something|The bonus scheme [boosted] productivity.|increase, raise|reduce
+resignation|n|ˌrezɪɡˈneɪʃn|die Kündigung|der Rücktritt|the act of officially leaving your job|She handed in her [resignation] yesterday.|notice, departure|
+notice|n|ˈnəʊtɪs|die Kündigungsfrist|die Kündigung; die Ankündigung; der Aushang|official warning that you will leave your job or end an agreement|I have to give a month's [notice].|warning|
+network|v|ˈnetwɜːk|Kontakte knüpfen|netzwerken|to meet and talk to people who might be useful for your career|Conferences are a great place to [network].|make contacts|
+self-employed|adj|ˌself ɪmˈplɔɪd|selbstständig||working for yourself rather than for an employer|My mother has been [self-employed] for years.|freelance, independent|employed
+headquarters|n|ˌhedˈkwɔːtəz|der Hauptsitz|die Zentrale|the main office of an organisation|The company's [headquarters] are in Munich.|head office, base|branch
+branch|n|brɑːntʃ|die Filiale|die Zweigstelle; der Ast|a local office or shop belonging to a larger organisation|The bank is closing several [branches].|office, outlet|headquarters
+sack|v|sæk|feuern|rausschmeißen; entlassen|to dismiss someone from their job (informal)|He was [sacked] for being late too often.|fire, dismiss|
+flexible|adj|ˈfleksəbl|flexibel|anpassungsfähig|able to change or be changed easily to suit different situations|I have [flexible] working hours.|adaptable, adjustable|rigid
+challenge|n|ˈtʃælɪndʒ|die Herausforderung||something new and difficult that requires great effort|Starting my own business was a real [challenge].|test, trial|
+cooperate|v|kəʊˈɒpəreɪt|zusammenarbeiten|kooperieren|to work together with someone to achieve a shared aim|The two departments [cooperated] on the project.|collaborate, team up|compete
+
+@money | Geld & Wirtschaft | Finanzen, Konsum und Wirtschaftsnachrichten.
+debt|n|det|die Schulden|die Schuld|money that you owe to someone|He's struggling to pay off his [debts].|liability, arrears|
+loan|n|ləʊn|der Kredit|das Darlehen|money that you borrow from a bank and pay back with interest|We took out a [loan] to buy the house.|credit, advance|
+mortgage|n|ˈmɔːɡɪdʒ|die Hypothek|das Baudarlehen|a loan to buy a house or flat|They'll pay off their [mortgage] in twenty years.|home loan|
+interest|n|ˈɪntrəst|die Zinsen|der Zins; das Interesse|money you pay for borrowing money, or receive for saving it|The bank charges 5% [interest] on the loan.|charge, yield|
+savings|n|ˈseɪvɪŋz|die Ersparnisse||money that you have saved, especially in a bank|She spent all her [savings] on a trip around the world.|nest egg, reserves|
+income|n|ˈɪnkʌm|das Einkommen|die Einkünfte|money received regularly for work or from investments|Their household [income] has fallen.|earnings|expenditure
+expenses|n|ɪkˈspensɪz|die Ausgaben|die Spesen; die Kosten|money spent on something, often paid back by an employer|The company pays all my travel [expenses].|costs, outgoings|income
+inflation|n|ɪnˈfleɪʃn|die Inflation|die Teuerung|a general increase in prices over time|[Inflation] has reached its highest level in decades.|price rises|deflation
+recession|n|rɪˈseʃn|die Rezession|der Konjunkturrückgang|a period when a country's economy is doing badly|Many businesses closed during the [recession].|downturn, slump|boom
+invest|v|ɪnˈvest|investieren|anlegen|to put money into something in order to make a profit|She [invested] her savings in property.|put money into|
+profit|n|ˈprɒfɪt|der Gewinn|der Profit|money that you make when you sell something for more than it cost|The company made a [profit] of £2 million.|earnings, gain|loss
+loss|n|lɒs|der Verlust||money lost by a business; the fact of no longer having something|The airline reported a [loss] for the third year running.|deficit|profit
+revenue|n|ˈrevənjuː|der Umsatz|die Einnahmen; die Erlöse|the income that a company or government receives|Advertising [revenue] rose by 10%.|turnover, takings|
+consumer|n|kənˈsjuːmə|der Verbraucher|der Konsument|a person who buys goods or services for their own use|[Consumers] are spending less on luxury goods.|customer, buyer|producer
+purchase|n|ˈpɜːtʃəs|der Kauf|die Anschaffung; der Erwerb|the act of buying something; something bought|Keep your receipt as proof of [purchase].|acquisition|sale
+currency|n|ˈkʌrənsi|die Währung||the system of money used in a country|The euro is the [currency] of many European countries.|money|
+exchange rate|n|ɪksˈtʃeɪndʒ reɪt|der Wechselkurs|der Umrechnungskurs|the value of one currency compared with another|The [exchange rate] is not in our favour at the moment.||
+bankrupt|adj|ˈbæŋkrʌpt|bankrott|zahlungsunfähig; insolvent|unable to pay your debts|The company went [bankrupt] last year.|insolvent|solvent
+economical|adj|ˌiːkəˈnɒmɪkl|sparsam|wirtschaftlich (im Verbrauch)|using money, fuel or time without waste|This car is very [economical] to run.|thrifty, frugal|wasteful
+economic|adj|ˌiːkəˈnɒmɪk|wirtschaftlich|ökonomisch; Wirtschafts-|relating to trade, industry and money|The country is facing serious [economic] problems.|financial, fiscal|
+wealthy|adj|ˈwelθi|wohlhabend|reich|having a lot of money or possessions|They live in a [wealthy] part of town.|rich, affluent|poor
+poverty|n|ˈpɒvəti|die Armut||the state of being extremely poor|Millions of people still live in [poverty].|hardship, deprivation|wealth
+charity|n|ˈtʃærəti|die Wohltätigkeitsorganisation|die Wohltätigkeit; das Hilfswerk|an organisation that collects money to help people in need|She works for a [charity] that helps homeless people.|aid organisation, foundation|
+donate|v|dəʊˈneɪt|spenden||to give money or goods to help a person or organisation|He [donated] £500 to the hospital.|contribute, give|
+fee|n|fiː|die Gebühr|das Honorar|an amount of money paid for a service|University [fees] have risen sharply.|charge, cost|
+discount|n|ˈdɪskaʊnt|der Rabatt|der Preisnachlass|a reduction in the usual price|Students get a 10% [discount].|reduction, markdown|surcharge
+overdraft|n|ˈəʊvədrɑːft|die Kontoüberziehung|der Dispokredit|an amount of money you owe your bank after spending more than you have in your account|I've got an [overdraft] of £300.||
+withdraw|v|wɪðˈdrɔː|abheben|zurückziehen|to take money out of a bank account; to take back or remove something|I [withdrew] €200 from the cash machine.|take out|deposit
+transaction|n|trænˈzækʃn|die Transaktion|der Geschäftsvorgang; die Buchung|a piece of business, such as a payment, done between people|Each [transaction] costs 50 cents.|deal, operation|
+shareholder|n|ˈʃeəhəʊldə|der Aktionär|der Anteilseigner|a person who owns shares in a company|The [shareholders] voted against the merger.|investor, stockholder|
+stock market|n|ˈstɒk mɑːkɪt|die Börse|der Aktienmarkt|the business of buying and selling shares in companies|Prices on the [stock market] fell sharply.|stock exchange|
+boom|n|buːm|der Aufschwung|der Boom; die Hochkonjunktur|a period of rapid economic growth|There was a property [boom] in the 2000s.|upturn, expansion|recession, slump
+growth|n|ɡrəʊθ|das Wachstum||an increase in size, amount or importance|The economy has shown strong [growth].|expansion, increase|decline
+compete|v|kəmˈpiːt|konkurrieren|wetteifern; antreten|to try to be more successful than others|Small shops can't [compete] with the big supermarkets.|contend, vie|cooperate
+competition|n|ˌkɒmpəˈtɪʃn|die Konkurrenz|der Wettbewerb|a situation in which businesses or people try to be more successful than each other|There's fierce [competition] between the two companies.|rivalry|cooperation
+brand|n|brænd|die Marke||a product made by a particular company with its own name|Which [brand] of coffee do you prefer?|make, label|
+advertise|v|ˈædvətaɪz|werben|Werbung machen; inserieren|to tell people about a product or service to persuade them to buy it|They [advertise] their products on social media.|promote, publicise|
+demand|n|dɪˈmɑːnd|die Nachfrage|die Forderung|the desire or need of customers for goods or services|There's a growing [demand] for electric cars.|call, need|
+cost of living|n|ˌkɒst əv ˈlɪvɪŋ|die Lebenshaltungskosten||the amount of money people need to pay for basic things such as food and housing|The [cost of living] in London is very high.||
+broke|adj|brəʊk|pleite|blank; abgebrannt|having no money (informal)|I can't come out tonight – I'm [broke].|penniless, skint|well off
+splash out|pv||sich etwas gönnen|viel Geld ausgeben|to spend a lot of money on something enjoyable|We [splashed out] on a really expensive dinner.|treat yourself, indulge|economise
+tip|n|tɪp|das Trinkgeld|der Tipp; die Spitze|a small amount of extra money you give to a waiter, driver, etc.|We left a generous [tip].|gratuity|
+instalment|n|ɪnˈstɔːlmənt|die Rate|die Teilzahlung; die Folge|one of several regular payments made over time|You can pay in twelve monthly [instalments].|payment|
+value for money|exp||preiswert|gutes Preis-Leistungs-Verhältnis|good quality or a good amount for the price paid|The set menu is excellent [value for money].||
+tax return|n|ˈtæks rɪˌtɜːn|die Steuererklärung||an official form on which you give details of your income so your tax can be calculated|I still haven't filed my [tax return].||
+afford to lose|exp||verkraften können|sich leisten können zu verlieren|to be able to lose something without serious problems|Only invest money you can [afford to lose].||
+waste of money|exp||die Geldverschwendung|rausgeschmissenes Geld|something that is not worth what it costs|That gym membership was a complete [waste of money].||
+
+@media-tech | Medien & Technologie | Nachrichten, Internet und digitale Geräte.
+broadcast|v|ˈbrɔːdkɑːst|senden|übertragen; ausstrahlen|to send out a programme on television or radio|The match will be [broadcast] live.|air, transmit|
+headline|n|ˈhedlaɪn|die Schlagzeile|die Überschrift|the title of a newspaper story, printed in large letters|The scandal made the [headlines] around the world.|title, heading|
+editor|n|ˈedɪtə|der Redakteur|der Herausgeber; die Redakteurin|a person in charge of a newspaper or magazine, or who prepares texts for publication|She's the [editor] of a fashion magazine.|publisher|
+press|n|pres|die Presse||newspapers and magazines and the journalists who work for them|The minister refused to talk to the [press].|media, newspapers|
+coverage|n|ˈkʌvərɪdʒ|die Berichterstattung|die Abdeckung|the reporting of news and sport in newspapers, on TV, etc.|The election received a lot of media [coverage].|reporting, reportage|
+biased|adj|ˈbaɪəst|voreingenommen|parteiisch; einseitig|unfairly preferring one person or group over another|The report was clearly [biased] against the government.|partial, prejudiced|impartial, neutral
+viral|adj|ˈvaɪrəl|viral||spreading quickly and widely on the internet|The video went [viral] overnight.||
+subscribe|v|səbˈskraɪb|abonnieren||to pay regularly to receive a magazine, service, etc.|I [subscribe] to two streaming services.|sign up|unsubscribe
+device|n|dɪˈvaɪs|das Gerät|die Vorrichtung|a piece of equipment designed for a particular purpose|Please switch off all electronic [devices].|gadget, appliance|
+gadget|n|ˈɡædʒɪt|das technische Spielzeug|das Gerät; die Spielerei|a small, clever piece of equipment|He loves buying the latest [gadgets].|device, gizmo|
+update|v|ˌʌpˈdeɪt|aktualisieren|auf den neuesten Stand bringen|to make something more modern or add the latest information to it|You need to [update] your software.|upgrade, refresh|
+hack|v|hæk|hacken|sich unbefugt Zugang verschaffen|to get into someone else's computer system without permission|Their website was [hacked] last night.|break into|
+privacy|n|ˈprɪvəsi|die Privatsphäre|der Datenschutz|the state of being free from public attention or from others knowing your personal information|Social media raises serious [privacy] concerns.|confidentiality, seclusion|
+data|n|ˈdeɪtə|die Daten||facts or information, especially when stored on a computer|The app collects [data] about its users.|information, figures|
+storage|n|ˈstɔːrɪdʒ|der Speicherplatz|die Lagerung|the space available for keeping files on a computer or device; keeping things for later use|My phone has run out of [storage].|memory, capacity|
+attachment|n|əˈtætʃmənt|der Anhang|die Anlage; die Zuneigung|a file sent together with an email|Please see the [attachment] for details.|enclosure|
+user-friendly|adj|ˌjuːzə ˈfrendli|benutzerfreundlich||easy to use or understand|The new app is very [user-friendly].|intuitive, easy to use|complicated
+cutting-edge|adj|ˌkʌtɪŋ ˈedʒ|hochmodern|auf dem neuesten Stand; innovativ|the most modern and advanced|The lab uses [cutting-edge] technology.|state-of-the-art, advanced|outdated
+outdated|adj|ˌaʊtˈdeɪtɪd|veraltet|überholt|no longer useful or modern|This information is completely [outdated].|old-fashioned, out of date|up to date, modern
+innovation|n|ˌɪnəˈveɪʃn|die Innovation|die Neuerung|a new idea, method or invention|The company is known for its [innovation].|novelty, invention|
+artificial intelligence|n|ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns|die künstliche Intelligenz||the ability of computers to do tasks that normally need human intelligence|[Artificial intelligence] is changing many industries.|machine intelligence|
+algorithm|n|ˈælɡərɪðəm|der Algorithmus||a set of rules a computer follows to solve a problem|The [algorithm] decides which posts you see.|procedure, formula|
+browse|v|braʊz|surfen|stöbern; durchsehen|to look at information on the internet; to look around a shop casually|I spent the evening [browsing] the web.|surf, look around|
+log in|pv||sich anmelden|sich einloggen|to enter your details to start using a computer system or website|You need to [log in] to see your account.|sign in|log out
+screen time|n|ˈskriːn taɪm|die Bildschirmzeit||the time spent using a phone, computer or TV|Parents worry about their children's [screen time].||
+influencer|n|ˈɪnfluənsə|der Influencer|die Influencerin|a person who uses social media to affect what their followers buy or think|The brand paid an [influencer] to promote its shoes.||
+fake news|n|ˌfeɪk ˈnjuːz|die Falschmeldungen|die Fake News|false stories that look like real news, often spread online|It's important to be able to recognise [fake news].|misinformation, disinformation|
+misleading|adj|ˌmɪsˈliːdɪŋ|irreführend||giving the wrong idea or impression|The advert was [misleading] about the price.|deceptive|accurate
+audience|n|ˈɔːdiəns|das Publikum|die Zuschauer; die Zuhörer|the people watching or listening to a performance, film or programme|The show attracts a huge [audience].|viewers, spectators|
+publish|v|ˈpʌblɪʃ|veröffentlichen|herausgeben|to produce a book, magazine, etc. and make it available to the public|Her first novel was [published] in 2019.|issue, release|
+cyberbullying|n|ˈsaɪbəbʊliɪŋ|das Cybermobbing||using the internet to hurt or frighten someone|Many teenagers have experienced [cyberbullying].||
+encrypt|v|ɪnˈkrɪpt|verschlüsseln||to change information into a code so that others cannot read it|All messages are [encrypted] for security.|encode|decrypt
+backup|n|ˈbækʌp|die Sicherungskopie|das Backup|a copy of computer files kept in case the original is lost|Always make a [backup] of your work.|copy|
+malfunction|v|ˌmælˈfʌŋkʃn|nicht richtig funktionieren|eine Fehlfunktion haben|to fail to work correctly|The alarm [malfunctioned] and went off at 3 a.m.|fail, go wrong|
+wireless|adj|ˈwaɪələs|kabellos|drahtlos|without wires|We have [wireless] internet throughout the hotel.|cordless|wired
+addicted|adj|əˈdɪktɪd|süchtig|abhängig|unable to stop doing or using something|He's completely [addicted] to his phone.|hooked, dependent|
+breaking news|n|ˌbreɪkɪŋ ˈnjuːz|die Eilmeldung|die aktuellen Nachrichten|news about an event that is happening now|We interrupt this programme for some [breaking news].||
+column|n|ˈkɒləm|die Kolumne|die Spalte; die Säule|a regular article in a newspaper or magazine by the same writer|She writes a weekly [column] for The Guardian.|article, feature|
+caption|n|ˈkæpʃn|die Bildunterschrift|die Beschriftung; der Untertitel|words printed under a picture to explain it|The [caption] under the photo was wrong.|legend, subtitle|
+censorship|n|ˈsensəʃɪp|die Zensur||the practice of removing parts of books, films, news, etc. considered harmful or offensive|The government was accused of [censorship].|suppression|freedom of speech
+streaming|n|ˈstriːmɪŋ|das Streaming||watching or listening to content directly from the internet without downloading it|[Streaming] has changed the music industry.||
+install|v|ɪnˈstɔːl|installieren|einbauen; einrichten|to put a piece of equipment or software in place so it is ready to use|Have you [installed] the latest update?|set up, put in|uninstall
+crash|v|kræʃ|abstürzen|zusammenstoßen|to suddenly stop working (of a computer); to hit something violently|My laptop [crashed] and I lost everything.|freeze, fail|
+editorial|n|ˌedɪˈtɔːriəl|der Leitartikel||an article in a newspaper giving the editor's opinion on a subject|Today's [editorial] criticises the new tax.|leader, opinion piece|
+
+@science | Wissenschaft & Forschung | Experimente, Ergebnisse und wissenschaftliches Arbeiten.
+research|n|rɪˈsɜːtʃ|die Forschung|die Recherche|detailed study of a subject in order to discover new facts|She's doing [research] into the causes of cancer.|investigation, study|
+laboratory|n|ləˈbɒrətri|das Labor|das Laboratorium|a room or building used for scientific experiments|The samples were sent to a [laboratory] for testing.|lab|
+evidence|n|ˈevɪdəns|der Beweis|die Beweise; die Belege|facts or signs that show something is true|There is no scientific [evidence] for this claim.|proof, support|
+discovery|n|dɪˈskʌvəri|die Entdeckung||the act of finding something for the first time|The [discovery] of penicillin changed medicine.|finding|
+breakthrough|n|ˈbreɪkθruː|der Durchbruch||an important discovery or development|Scientists have made a major [breakthrough] in cancer research.|advance|setback
+analyse|v|ˈænəlaɪz|analysieren|untersuchen; auswerten|to examine something in detail in order to understand it|We need to [analyse] the results carefully.|examine, evaluate|
+sample|n|ˈsɑːmpl|die Probe|die Stichprobe; das Muster|a small amount of something used to test or represent the whole|The doctor took a blood [sample].|specimen|
+measure|v|ˈmeʒə|messen|abmessen|to find the size, weight or amount of something|We [measured] the temperature every hour.|gauge, quantify|
+accurate|adj|ˈækjərət|genau|exakt; zutreffend|correct and exact in every detail|The figures are not completely [accurate].|precise, exact|inaccurate
+survey|n|ˈsɜːveɪ|die Umfrage|die Erhebung; die Untersuchung|a set of questions asked to a group of people to find out their opinions|A recent [survey] found that most people want more parks.|poll, questionnaire|
+conclusion|n|kənˈkluːʒn|die Schlussfolgerung|der Schluss; das Fazit|a decision or opinion reached after considering the facts|What [conclusion] did you come to?|deduction, inference|
+species|n|ˈspiːʃiːz|die Art|die Spezies|a group of animals or plants of the same kind that can breed together|Many [species] of birds are under threat.|kind, type|
+gene|n|dʒiːn|das Gen||a part of a cell that controls characteristics passed from parents to children|Eye colour is determined by your [genes].||
+cell|n|sel|die Zelle||the smallest unit of a living thing|The human body contains trillions of [cells].||
+molecule|n|ˈmɒlɪkjuːl|das Molekül||the smallest unit of a chemical substance, made of atoms|A water [molecule] consists of two hydrogen atoms and one oxygen atom.||
+substance|n|ˈsʌbstəns|die Substanz|der Stoff|a type of solid, liquid or gas with particular qualities|The police found an illegal [substance] in his car.|material, matter|
+phenomenon|n|fəˈnɒmɪnən|das Phänomen|die Erscheinung|a fact or event that can be observed, especially an unusual one|Global warming is a well-documented [phenomenon].|occurrence, event|
+observe|v|əbˈzɜːv|beobachten|bemerken; einhalten|to watch something carefully to learn more about it|Scientists [observed] the animals in their natural habitat.|watch, monitor|
+vaccine|n|ˈvæksiːn|der Impfstoff||a substance given to people to protect them against a disease|A new [vaccine] is being tested.|immunisation, jab|
+statistics|n|stəˈtɪstɪks|die Statistik|die statistischen Daten|numbers collected to show information about something|[Statistics] show that crime has fallen.|figures, data|
+average|adj|ˈævərɪdʒ|durchschnittlich|Durchschnitts-|calculated by adding numbers together and dividing by how many there are; typical|The [average] age of the participants was 34.|mean, typical|
+significant|adj|sɪɡˈnɪfɪkənt|bedeutend|erheblich; signifikant|large or important enough to have an effect or be noticed|There has been a [significant] increase in sales.|considerable, notable|insignificant
+conduct|v|kənˈdʌkt|durchführen|leiten; dirigieren|to organise and carry out an activity|The study was [conducted] over five years.|carry out, perform|
+prove|v|pruːv|beweisen|nachweisen|to show that something is true by giving facts or evidence|Can you [prove] that you were at home?|demonstrate, establish|disprove
+confirm|v|kənˈfɜːm|bestätigen||to show or say that something is true or certain|Tests [confirmed] that the water was safe.|verify, corroborate|refute
+predict|v|prɪˈdɪkt|vorhersagen|voraussagen|to say what will happen in the future|Experts [predict] that prices will rise.|forecast, foresee|
+factor|n|ˈfæktə|der Faktor|der Umstand|one of several things that influence a result|Stress is a major [factor] in heart disease.|element, influence|
+trial|n|ˈtraɪəl|die Studie|der Versuch; der Prozess|a test of how well a new drug or product works; a legal process in court|The drug is now in clinical [trials].|test, experiment|
+microscope|n|ˈmaɪkrəskəʊp|das Mikroskop||an instrument that makes very small objects look bigger|We looked at the cells under a [microscope].||
+atmosphere|n|ˈætməsfɪə|die Atmosphäre|die Stimmung|the layer of gases around the earth; the mood of a place|The [atmosphere] protects us from the sun's harmful rays.|air, ambience|
+gravity|n|ˈɡrævəti|die Schwerkraft|der Ernst|the force that pulls objects towards the earth|Isaac Newton described the laws of [gravity].||
+orbit|v|ˈɔːbɪt|umkreisen||to move in a curved path around a planet or star|The moon [orbits] the earth.|circle, revolve around|
+solar|adj|ˈsəʊlə|Sonnen-|solar|relating to the sun or powered by its energy|We've installed [solar] panels on the roof.||
+outcome|n|ˈaʊtkʌm|das Ergebnis|der Ausgang|the result of an action or process|The [outcome] of the experiment surprised everyone.|result, consequence|
+procedure|n|prəˈsiːdʒə|das Verfahren|die Vorgehensweise|a set of actions done in a particular order|Follow the safety [procedure] carefully.|process, method|
+identify|v|aɪˈdentɪfaɪ|identifizieren|erkennen; feststellen|to recognise someone or something and say who or what they are|Researchers have [identified] the gene responsible.|recognise, pinpoint|
+random|adj|ˈrændəm|zufällig|willkürlich|happening or chosen without a pattern or plan|Participants were selected at [random].|arbitrary, haphazard|systematic
+experiment|v|ɪkˈsperɪment|experimentieren|ausprobieren|to try something new to see what effect it has|The chef likes to [experiment] with unusual flavours.|test, try out|
+data analysis|n|ˈdeɪtə əˌnæləsɪs|die Datenanalyse|die Datenauswertung|the process of examining data to find useful information|[Data analysis] showed a clear pattern.||
+bacteria|n|bækˈtɪəriə|die Bakterien||very small living things, some of which cause disease|Wash your hands to remove [bacteria].|germs, microbes|
+evolve|v|iˈvɒlv|sich entwickeln|evolvieren|to develop gradually over a long time|Humans [evolved] from earlier primates.|develop, progress|
+extinct|adj|ɪkˈstɪŋkt|ausgestorben|erloschen|no longer existing|Dinosaurs became [extinct] millions of years ago.|died out, vanished|living, extant

@@ -1,0 +1,139 @@
+// Lexio vocabulary – C2 (part 1)
+!level C2
+
+@sophisticated | Gehobene Ausdrucksweise | Elegante Adjektive für anspruchsvolle Texte und Gespräche.
+ubiquitous|adj|juːˈbɪkwɪtəs|allgegenwärtig||seeming to be everywhere at the same time|Smartphones have become [ubiquitous].|omnipresent, pervasive|rare
+quintessential|adj|ˌkwɪntɪˈsenʃl|typisch|der Inbegriff von; klassisch|being the most typical example of something|It was the [quintessential] English village.|archetypal, classic|atypical
+ephemeral|adj|ɪˈfemərəl|vergänglich|kurzlebig; flüchtig|lasting for a very short time|Fame in the age of social media is [ephemeral].|fleeting, transient|enduring, permanent
+pervasive|adj|pəˈveɪsɪv|durchdringend|allgegenwärtig; tiefgreifend|existing in every part of something|There's a [pervasive] sense of fear in the city.|widespread, ubiquitous|
+salient|adj|ˈseɪliənt|hervorstechend|wesentlich; markant|most noticeable or important|She summarised the [salient] points of the report.|key, prominent|minor
+esoteric|adj|ˌesəˈterɪk|esoterisch|nur Eingeweihten verständlich|understood only by a small number of people with special knowledge|The lecture was too [esoteric] for most students.|obscure, arcane|mainstream
+erudite|adj|ˈerudaɪt|gelehrt|belesen; gebildet|having or showing great knowledge|He's an [erudite] scholar of Greek history.|learned, scholarly|ignorant
+eclectic|adj|ɪˈklektɪk|eklektisch|bunt gemischt; vielseitig|including a wide variety of styles or ideas|She has an [eclectic] taste in music.|diverse, varied|uniform
+incongruous|adj|ɪnˈkɒŋɡruəs|unpassend|deplatziert; unstimmig|strange because not suited to the surroundings|The modern building looks [incongruous] in the old town.|out of place, inappropriate|fitting
+innocuous|adj|ɪˈnɒkjuəs|harmlos|unverfänglich|not harmful or offensive|It was an [innocuous] remark, but she took offence.|harmless, inoffensive|harmful
+insidious|adj|ɪnˈsɪdiəs|heimtückisch|schleichend|spreading gradually and secretly with harmful effects|Stress can have an [insidious] effect on health.|stealthy, treacherous|
+ostensible|adj|ɒˈstensəbl|vorgeblich|angeblich; scheinbar|seeming or stated to be true, but possibly not|The [ostensible] reason for the trip was business.|apparent, professed|real, genuine
+gratuitous|adj|ɡrəˈtjuːɪtəs|grundlos|unnötig; überflüssig|done without a good reason, often in an offensive way|The film contains [gratuitous] violence.|unwarranted, needless|justified
+indelible|adj|ɪnˈdeləbl|unauslöschlich|unvergesslich|impossible to remove or forget|The trip left an [indelible] impression on me.|lasting, permanent|fleeting
+inexorable|adj|ɪnˈeksərəbl|unaufhaltsam|unerbittlich|impossible to stop or prevent|The [inexorable] rise of prices worries everyone.|relentless, unstoppable|
+intrinsic|adj|ɪnˈtrɪnsɪk|wesentlich|innewohnend; intrinsisch|belonging to the basic nature of something|Music has an [intrinsic] value.|inherent, fundamental|extrinsic
+irrevocable|adj|ɪˈrevəkəbl|unwiderruflich|endgültig|impossible to change or undo|The decision is [irrevocable].|irreversible, final|reversible
+nebulous|adj|ˈnebjələs|nebulös|vage; verschwommen|not clear or definite|The plan is still rather [nebulous].|vague, hazy|clear, precise
+nonchalant|adj|ˈnɒnʃələnt|lässig|gleichgültig; unbekümmert|calm and relaxed, as if not worried or interested|She gave a [nonchalant] shrug.|casual, unconcerned|anxious
+palpable|adj|ˈpælpəbl|spürbar|greifbar; deutlich|so strong that it can almost be felt|The tension in the room was [palpable].|tangible, perceptible|imperceptible
+pertinent|adj|ˈpɜːtɪnənt|zutreffend|relevant; sachdienlich|directly related to the subject being discussed|She asked some very [pertinent] questions.|relevant, apposite|irrelevant
+precarious|adj|prɪˈkeəriəs|prekär|unsicher; heikel|not safe or certain; likely to fall or fail|They are in a [precarious] financial situation.|unstable, risky|secure
+prolific|adj|prəˈlɪfɪk|produktiv|fruchtbar; ergiebig|producing a large number of works or results|He's a [prolific] author with over 50 novels.|productive, fertile|unproductive
+quaint|adj|kweɪnt|malerisch|urig; altmodisch|attractive in an old-fashioned way|We stayed in a [quaint] little village.|charming, picturesque|modern
+spurious|adj|ˈspjʊəriəs|fadenscheinig|unecht; falsch|false and not based on facts or reason|He made [spurious] claims about his qualifications.|bogus, false|genuine
+superfluous|adj|ˌsuːˈpɜːfluəs|überflüssig|unnötig|more than is needed or wanted|Cut out any [superfluous] words.|unnecessary, redundant|essential
+tenuous|adj|ˈtenjuəs|dürftig|schwach; vage|very weak or uncertain|The link between the two events is [tenuous].|flimsy, slight|strong
+unequivocal|adj|ˌʌnɪˈkwɪvəkl|unmissverständlich|eindeutig|totally clear and without any doubt|Her answer was an [unequivocal] no.|unambiguous, clear|ambiguous
+untenable|adj|ʌnˈtenəbl|unhaltbar||impossible to defend against criticism|His position became [untenable] after the scandal.|indefensible, unsustainable|defensible
+venerable|adj|ˈvenərəbl|ehrwürdig|altehrwürdig|respected because of great age, experience or wisdom|The [venerable] institution celebrated its 500th anniversary.|respected, revered|
+whimsical|adj|ˈwɪmzɪkl|verspielt|skurril; launenhaft|unusual and playful in an amusing way|The book has a [whimsical] sense of humour.|playful, fanciful|serious
+zealous|adj|ˈzeləs|eifrig|übereifrig; leidenschaftlich|showing great energy and enthusiasm for a belief or cause|He's a [zealous] supporter of the party.|fervent, passionate|apathetic
+cogent|adj|ˈkəʊdʒənt|überzeugend|stichhaltig; zwingend|clear, logical and convincing|She made a [cogent] case for reform.|compelling, persuasive|weak
+copious|adj|ˈkəʊpiəs|reichlich|ausgiebig; zahlreich|in large amounts|She took [copious] notes during the lecture.|abundant, plentiful|meagre
+desultory|adj|ˈdesəltri|planlos|halbherzig; flüchtig|without a clear plan or enthusiasm|They made [desultory] attempts at conversation.|half-hearted, aimless|focused
+egregious|adj|ɪˈɡriːdʒiəs|ungeheuerlich|eklatant; himmelschreiend|extremely bad in a way that is very noticeable|It was an [egregious] error of judgement.|flagrant, outrageous|minor
+fortuitous|adj|fɔːˈtjuːɪtəs|zufällig|glücklich|happening by chance, often in a lucky way|Their meeting was entirely [fortuitous].|lucky, serendipitous|planned
+idiosyncratic|adj|ˌɪdiəsɪŋˈkrætɪk|eigentümlich|eigenwillig; individuell|unusual and typical of a particular person|He has an [idiosyncratic] style of writing.|quirky, distinctive|conventional
+laconic|adj|ləˈkɒnɪk|lakonisch|wortkarg; knapp|using very few words|His [laconic] reply surprised everyone.|terse, succinct|verbose
+mundane|adj|mʌnˈdeɪn|banal|alltäglich; profan|very ordinary and therefore not interesting|I spent the day doing [mundane] tasks.|humdrum, dull|exciting
+opulent|adj|ˈɒpjələnt|opulent|prunkvoll; üppig|expensive and luxurious|They live in an [opulent] villa.|lavish, luxurious|modest
+pristine|adj|ˈprɪstiːn|makellos|unberührt; tadellos|in perfect condition; not changed or spoiled|The car is in [pristine] condition.|immaculate, unspoilt|damaged
+rampant|adj|ˈræmpənt|grassierend|zügellos; überhandnehmend|spreading or increasing quickly and in an uncontrolled way|Corruption is [rampant] in the industry.|uncontrolled, rife|
+serendipitous|adj|ˌserənˈdɪpɪtəs|glücklich zufällig|durch glücklichen Zufall|happening by chance in a lucky way|Their [serendipitous] meeting changed both their lives.|fortuitous, lucky|
+
+@character-c2 | Menschen treffend beschreiben | Feinsinnige Charakter- und Verhaltensbeschreibungen.
+affable|adj|ˈæfəbl|umgänglich|freundlich; leutselig|friendly and easy to talk to|He's an [affable] man who gets on with everyone.|amiable, genial|unfriendly
+astute|adj|əˈstjuːt|scharfsinnig|clever; gewieft|clever at understanding situations and using them to your advantage|She's an [astute] businesswoman.|shrewd, perceptive|foolish
+shrewd|adj|ʃruːd|klug|schlau; gerissen|good at judging people or situations|He made some [shrewd] investments.|astute, canny|naive
+belligerent|adj|bəˈlɪdʒərənt|streitlustig|kriegerisch; aggressiv|unfriendly and wanting to fight or argue|He became [belligerent] after a few drinks.|aggressive, combative|peaceable
+benevolent|adj|bəˈnevələnt|wohlwollend|gütig; wohltätig|kind and helpful|A [benevolent] stranger paid for our meal.|kind, charitable|malevolent
+malevolent|adj|məˈlevələnt|böswillig|übelwollend|wanting to harm others|He gave her a [malevolent] look.|malicious, hostile|benevolent
+cantankerous|adj|kænˈtæŋkərəs|streitsüchtig|zänkisch|bad-tempered and always complaining|My [cantankerous] neighbour complains about everything.|grumpy, irascible|good-natured
+diffident|adj|ˈdɪfɪdənt|zaghaft|schüchtern; unsicher|shy and lacking confidence|He was a [diffident] young man.|shy, timid|confident
+disingenuous|adj|ˌdɪsɪnˈdʒenjuəs|unaufrichtig|scheinheilig|pretending to know less than you do, or not being sincere|It would be [disingenuous] to claim we didn't know.|insincere, dishonest|candid
+fastidious|adj|fæˈstɪdiəs|pingelig|anspruchsvoll; heikel|very careful about details and wanting everything to be correct and clean|He's [fastidious] about his appearance.|fussy, meticulous|careless
+fickle|adj|ˈfɪkl|wankelmütig|launisch; unbeständig|changing your opinions or feelings often|Fashion is notoriously [fickle].|capricious, changeable|loyal, constant
+garrulous|adj|ˈɡærələs|geschwätzig|redselig|talking a lot about unimportant things|Our [garrulous] guide talked non-stop.|talkative, chatty|taciturn
+gregarious|adj|ɡrɪˈɡeəriəs|gesellig|kontaktfreudig|enjoying being with other people|She's a [gregarious] person who loves parties.|sociable, outgoing|unsociable
+haughty|adj|ˈhɔːti|hochmütig|überheblich; arrogant|unfriendly and behaving as if you are better than others|She gave him a [haughty] look.|arrogant, disdainful|humble
+impetuous|adj|ɪmˈpetʃuəs|ungestüm|übereilt; impulsiv|acting quickly without thinking carefully|It was an [impetuous] decision.|rash, impulsive|cautious
+indefatigable|adj|ˌɪndɪˈfætɪɡəbl|unermüdlich||never getting tired or giving up|She's an [indefatigable] campaigner for human rights.|tireless, untiring|
+intransigent|adj|ɪnˈtrænzɪdʒənt|unnachgiebig|kompromisslos|refusing to change your opinion|Both sides remained [intransigent].|uncompromising, inflexible|flexible
+irascible|adj|ɪˈræsəbl|jähzornig|reizbar; aufbrausend|easily made angry|The [irascible] old man shouted at the children.|irritable, short-tempered|placid
+magnanimous|adj|mæɡˈnænɪməs|großmütig|großherzig|generous and kind, especially towards a rival|She was [magnanimous] in victory.|generous, gracious|petty
+mercurial|adj|mɜːˈkjʊəriəl|sprunghaft|launenhaft; unberechenbar|changing mood suddenly and often|He's a brilliant but [mercurial] player.|volatile, temperamental|stable
+obstinate|adj|ˈɒbstɪnət|starrsinnig|hartnäckig; stur|refusing to change your opinion or behaviour|He's too [obstinate] to admit he's wrong.|stubborn, pig-headed|compliant
+ostentatious|adj|ˌɒstenˈteɪʃəs|protzig|prahlerisch|trying to impress people with wealth or importance|He wears an [ostentatious] gold watch.|showy, flashy|understated
+petulant|adj|ˈpetʃələnt|bockig|launisch; gereizt|behaving in an unreasonable, childish way because you cannot have what you want|He gave a [petulant] reply.|sulky, peevish|
+placid|adj|ˈplæsɪd|gelassen|ruhig; sanftmütig|calm and not easily excited or annoyed|She's a [placid] baby who rarely cries.|calm, tranquil|excitable
+pompous|adj|ˈpɒmpəs|aufgeblasen|wichtigtuerisch; schwülstig|too serious and showing that you think you are very important|He's a [pompous] old bore.|self-important, pretentious|modest
+prudent|adj|ˈpruːdnt|umsichtig|klug; besonnen|sensible and careful when making decisions|It would be [prudent] to save some money.|wise, cautious|reckless
+reckless|adj|ˈrekləs|leichtsinnig|rücksichtslos; tollkühn|not caring about danger or the effects of your actions|He was fined for [reckless] driving.|careless, rash|careful, prudent
+reticent|adj|ˈretɪsnt|verschwiegen|zurückhaltend; schweigsam|unwilling to talk about your feelings or private matters|She's [reticent] about her past.|reserved, taciturn|forthcoming
+scrupulous|adj|ˈskruːpjələs|gewissenhaft|sorgfältig; skrupulös|very careful and honest; paying great attention to detail|He's [scrupulous] in his business dealings.|meticulous, conscientious|unscrupulous
+sycophantic|adj|ˌsɪkəˈfæntɪk|kriecherisch|schmeichlerisch|praising important people too much in order to gain an advantage|The minister was surrounded by [sycophantic] advisers.|obsequious, servile|
+obsequious|adj|əbˈsiːkwiəs|unterwürfig|servil|too eager to please or obey someone|The waiter was annoyingly [obsequious].|servile, sycophantic|domineering
+taciturn|adj|ˈtæsɪtɜːn|schweigsam|wortkarg|tending to say very little|He was a [taciturn] man who rarely smiled.|reticent, uncommunicative|garrulous
+venal|adj|ˈviːnl|käuflich|bestechlich|willing to act dishonestly for money|[Venal] officials accepted bribes.|corrupt, bribable|incorruptible
+vivacious|adj|vɪˈveɪʃəs|temperamentvoll|lebhaft; lebenslustig|lively and attractive|She's a [vivacious] young woman.|lively, spirited|dull
+wily|adj|ˈwaɪli|listig|gerissen; schlau|clever at getting what you want, especially by tricking people|He's a [wily] old politician.|cunning, crafty|naive
+abrasive|adj|əˈbreɪsɪv|schroff|ruppig|rude and unkind in a way that upsets people|His [abrasive] manner annoys his colleagues.|harsh, curt|gentle
+genial|adj|ˈdʒiːniəl|herzlich|freundlich; liebenswürdig|friendly and cheerful|Our host was [genial] and welcoming.|affable, warm|unfriendly
+callow|adj|ˈkæləʊ|unerfahren|grün hinter den Ohren|young and lacking experience|He was a [callow] youth of eighteen.|inexperienced, immature|experienced
+sanguine|adj|ˈsæŋɡwɪn|optimistisch|zuversichtlich|cheerful and hopeful about the future|She's [sanguine] about the company's prospects.|optimistic, upbeat|pessimistic
+staunch|adj|stɔːntʃ|standhaft|überzeugt; treu|very loyal in supporting a person or belief|He's a [staunch] supporter of the monarchy.|steadfast, loyal|disloyal
+pugnacious|adj|pʌɡˈneɪʃəs|kampflustig|angriffslustig|wanting to fight or argue|The [pugnacious] lawyer attacked every witness.|belligerent, combative|peaceable
+self-effacing|adj|ˌself ɪˈfeɪsɪŋ|bescheiden|unauffällig; zurückhaltend|not wanting to attract attention to yourself|He's a modest, [self-effacing] man.|modest, humble|boastful
+sardonic|adj|sɑːˈdɒnɪk|spöttisch|sarkastisch; höhnisch|mocking in a way that shows you think you are better than others|He gave a [sardonic] smile.|mocking, sarcastic|
+
+@verbs-c2 | Nuancierte Verben | Ausdrucksstarke Verben für präzises, gehobenes Englisch.
+exacerbate|v|ɪɡˈzæsəbeɪt|verschärfen|verschlimmern|to make a problem or bad situation worse|The drought [exacerbated] the food shortage.|aggravate, worsen|alleviate
+ameliorate|v|əˈmiːliəreɪt|verbessern|lindern|to make something bad better (formal)|Measures to [ameliorate] living conditions were introduced.|improve, alleviate|worsen
+abdicate|v|ˈæbdɪkeɪt|abdanken|sich entziehen|to give up a position of power; to fail to take responsibility|The king [abdicated] in 1936.|renounce, step down|
+assuage|v|əˈsweɪdʒ|besänftigen|lindern; stillen|to make an unpleasant feeling less strong|Nothing could [assuage] her guilt.|ease, soothe|intensify
+belittle|v|bɪˈlɪtl|herabsetzen|schmälern; abwerten|to make someone or something seem unimportant|Don't [belittle] her achievements.|disparage, demean|praise
+bolster|v|ˈbəʊlstə|stärken|untermauern; Auftrieb geben|to support or strengthen something|The good news [bolstered] investor confidence.|boost, reinforce|undermine
+cajole|v|kəˈdʒəʊl|beschwatzen|überreden|to persuade someone by praising them or making promises|She [cajoled] him into helping.|coax, wheedle|
+capitulate|v|kəˈpɪtʃuleɪt|kapitulieren|nachgeben|to stop resisting and accept defeat|The government finally [capitulated] to their demands.|surrender, give in|resist
+circumvent|v|ˌsɜːkəmˈvent|umgehen||to find a way to avoid a rule or problem|They tried to [circumvent] the law.|get round, bypass|
+condone|v|kənˈdəʊn|dulden|billigen; gutheißen|to accept or allow behaviour that is morally wrong|We cannot [condone] violence.|tolerate, excuse|condemn
+corroborate|v|kəˈrɒbəreɪt|bestätigen|erhärten; untermauern|to provide evidence that supports a statement|Witnesses [corroborated] his story.|confirm, substantiate|contradict
+curtail|v|kɜːˈteɪl|beschneiden|einschränken; kürzen|to reduce or limit something|The new law [curtails] press freedom.|restrict, limit|extend
+debunk|v|ˌdiːˈbʌŋk|entlarven|widerlegen|to show that a belief or idea is false|Scientists have [debunked] the myth.|disprove, discredit|
+decry|v|dɪˈkraɪ|anprangern|verurteilen|to publicly criticise something strongly|Critics [decried] the decision as unfair.|denounce, condemn|praise
+delineate|v|dɪˈlɪnieɪt|darlegen|umreißen; abgrenzen|to describe or explain something in detail; to mark the limits of something|The report [delineates] the responsibilities of each department.|outline, describe|
+denigrate|v|ˈdenɪɡreɪt|verunglimpfen|herabwürdigen|to criticise someone unfairly and say they are not good|He's always [denigrating] his rivals.|disparage, belittle|praise
+disseminate|v|dɪˈsemɪneɪt|verbreiten|streuen|to spread information or knowledge widely|The results were [disseminated] to all hospitals.|spread, distribute|
+eschew|v|ɪsˈtʃuː|meiden|vermeiden; verzichten auf|to deliberately avoid something (formal)|He [eschews] all forms of publicity.|avoid, shun|embrace
+exonerate|v|ɪɡˈzɒnəreɪt|entlasten|freisprechen; rehabilitieren|to officially say that someone is not guilty|The investigation [exonerated] the police officers.|acquit, clear|convict
+extrapolate|v|ɪkˈstræpəleɪt|hochrechnen|ableiten; extrapolieren|to use known facts to guess something about the future or a wider situation|We can [extrapolate] from these figures.|infer, project|
+galvanise|v|ˈɡælvənaɪz|aufrütteln|mobilisieren; anspornen|to shock or excite someone into taking action|The crisis [galvanised] the community into action.|spur, mobilise|
+impede|v|ɪmˈpiːd|behindern|erschweren|to slow down or prevent progress|Bad weather [impeded] the rescue.|hinder, hamper|
+juxtapose|v|ˌdʒʌkstəˈpəʊz|gegenüberstellen|nebeneinanderstellen|to put things next to each other to show contrast|The exhibition [juxtaposes] old and new photographs.|contrast, compare|
+mollify|v|ˈmɒlɪfaɪ|beschwichtigen|besänftigen|to make someone less angry or upset|The manager tried to [mollify] the angry customers.|placate, appease|enrage
+obfuscate|v|ˈɒbfʌskeɪt|verschleiern|vernebeln|to make something unclear so that it is harder to understand|Politicians often [obfuscate] the truth.|obscure, cloud|clarify
+ostracise|v|ˈɒstrəsaɪz|ächten|ausgrenzen|to exclude someone from a group|She was [ostracised] by her colleagues.|exclude, shun|include
+placate|v|pləˈkeɪt|beruhigen|beschwichtigen|to make someone less angry|The offer was meant to [placate] the protesters.|appease, pacify|provoke
+preclude|v|prɪˈkluːd|ausschließen|verhindern; unmöglich machen|to prevent something or make it impossible|His injury [precludes] him from playing.|prevent, rule out|
+proliferate|v|prəˈlɪfəreɪt|sich stark vermehren|wuchern; um sich greifen|to increase greatly in number or amount|Fast-food chains have [proliferated] in recent years.|multiply, mushroom|decline
+rectify|v|ˈrektɪfaɪ|berichtigen|beheben; korrigieren|to correct something that is wrong|We will [rectify] the mistake immediately.|correct, remedy|
+relinquish|v|rɪˈlɪŋkwɪʃ|abtreten|aufgeben; loslassen|to give up power, control or a right, often unwillingly|He refused to [relinquish] control of the company.|surrender, cede|retain
+reprimand|v|ˈreprɪmɑːnd|rügen|tadeln; zurechtweisen|to tell someone officially that they have done something wrong|He was [reprimanded] for being late.|rebuke, scold|praise
+rescind|v|rɪˈsɪnd|widerrufen|aufheben; rückgängig machen|to officially end a law, decision or agreement|The council [rescinded] its decision.|revoke, repeal|
+stifle|v|ˈstaɪfl|ersticken|unterdrücken; abwürgen|to stop something from happening or developing|Too many rules can [stifle] creativity.|suppress, smother|encourage
+supersede|v|ˌsuːpəˈsiːd|ablösen|ersetzen; verdrängen|to replace something older or less effective|The old model has been [superseded] by a faster version.|replace, supplant|
+thwart|v|θwɔːt|vereiteln|durchkreuzen|to stop someone from doing what they planned|Police [thwarted] the robbery.|foil, frustrate|
+vilify|v|ˈvɪlɪfaɪ|verteufeln|verunglimpfen|to say or write unfair things about someone to make others think badly of them|He was [vilified] in the press.|demonise, denigrate|praise
+vindicate|v|ˈvɪndɪkeɪt|rechtfertigen|bestätigen; rehabilitieren|to prove that someone was right or not guilty|The results [vindicated] her decision.|justify, exonerate|
+waver|v|ˈweɪvə|schwanken|zögern; wanken|to be unable to make a decision; to become weaker|She never [wavered] in her support.|hesitate, falter|
+wield|v|wiːld|ausüben|schwingen; handhaben|to have and use power or influence; to hold a weapon or tool|The media [wields] enormous power.|exercise, exert|
+abate|v|əˈbeɪt|abflauen|nachlassen|to become less strong|The storm finally [abated].|subside, ease|intensify
+acquiesce|v|ˌækwiˈes|einwilligen|sich fügen|to accept something without arguing, even if you do not want to|She [acquiesced] to his demands.|comply, consent|resist
+epitomise|v|ɪˈpɪtəmaɪz|verkörpern|der Inbegriff sein von|to be a perfect example of something|She [epitomises] the modern working mother.|embody, personify|
+encroach|v|ɪnˈkrəʊtʃ|übergreifen|eindringen; beeinträchtigen|to gradually take more of someone's time, rights or land than is right|The new rules [encroach] on our privacy.|intrude, infringe|

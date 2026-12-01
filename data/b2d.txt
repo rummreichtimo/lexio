@@ -1,0 +1,143 @@
+// Lexio vocabulary – B2 (part 4)
+!level B2
+
+@health-b2 | Gesundheit & Medizin | Arztbesuch, Krankheiten und ein gesunder Lebensstil.
+diagnosis|n|ˌdaɪəɡˈnəʊsɪs|die Diagnose|der Befund|the act of identifying an illness from its signs|The doctor confirmed the [diagnosis].|identification|
+chronic|adj|ˈkrɒnɪk|chronisch|dauerhaft|lasting for a long time or happening often (of an illness)|She suffers from [chronic] back pain.|persistent, long-term|acute
+acute|adj|əˈkjuːt|akut|heftig; scharf|severe and sudden (of an illness or problem)|He was taken to hospital with [acute] appendicitis.|severe, sudden|chronic
+contagious|adj|kənˈteɪdʒəs|ansteckend||able to be passed from one person to another by contact|Measles is highly [contagious].|infectious, catching|
+immune|adj|ɪˈmjuːn|immun|unempfänglich|protected against a disease|Once you've had chickenpox, you're [immune] to it.|resistant, protected|susceptible
+side effect|n|ˈsaɪd ɪfekt|die Nebenwirkung||an extra, usually bad, effect of a drug|Drowsiness is a common [side effect].|adverse reaction|
+dose|n|dəʊs|die Dosis|die Gabe|an amount of medicine taken at one time|Take one [dose] every four hours.|measure, amount|
+painkiller|n|ˈpeɪnkɪlə|das Schmerzmittel||a drug that reduces pain|I took a [painkiller] for my headache.|analgesic|
+ward|n|wɔːd|die Station|der Krankensaal|a room or area in a hospital for patients with similar needs|She's in the children's [ward].|unit|
+surgeon|n|ˈsɜːdʒən|der Chirurg|die Chirurgin|a doctor who performs operations|The [surgeon] removed the tumour.||
+nutrition|n|njuˈtrɪʃn|die Ernährung|die Nährstoffversorgung|the process of eating the right food to be healthy|Good [nutrition] is vital for children.|nourishment, diet|
+deficiency|n|dɪˈfɪʃnsi|der Mangel||a lack of something that is needed|Vitamin D [deficiency] is common in winter.|lack, shortage|
+obesity|n|əʊˈbiːsəti|die Fettleibigkeit|das starke Übergewicht|the state of being very fat in a way that is unhealthy|Childhood [obesity] is rising.||
+sedentary|adj|ˈsednteri|sitzend|bewegungsarm|involving a lot of sitting and little exercise|A [sedentary] lifestyle is bad for your heart.|inactive|active
+hygiene|n|ˈhaɪdʒiːn|die Hygiene|die Sauberkeit|the practice of keeping yourself and your surroundings clean|Good [hygiene] prevents infection.|cleanliness, sanitation|
+outbreak|n|ˈaʊtbreɪk|der Ausbruch||the sudden start of a disease or war|There has been an [outbreak] of flu.|epidemic, eruption|
+epidemic|n|ˌepɪˈdemɪk|die Epidemie|die Seuche|a large number of cases of a disease in one area at the same time|The country faced a cholera [epidemic].|outbreak, plague|
+recovery|n|rɪˈkʌvəri|die Genesung|die Erholung|the process of becoming healthy again|She made a full [recovery].|recuperation, healing|relapse
+relapse|n|rɪˈlæps|der Rückfall||becoming ill again after seeming to get better|He suffered a [relapse] after leaving hospital.|setback|recovery
+fatigue|n|fəˈtiːɡ|die Ermüdung|die Erschöpfung|extreme tiredness|Symptoms include headaches and [fatigue].|tiredness, exhaustion|energy
+insomnia|n|ɪnˈsɒmniə|die Schlaflosigkeit||the condition of being unable to sleep|Stress often causes [insomnia].|sleeplessness|
+sprain|v|spreɪn|verstauchen||to injure a joint by twisting it suddenly|I [sprained] my ankle playing football.|twist|
+bruise|n|bruːz|der blaue Fleck|der Bluterguss|a dark mark on the skin caused by being hit|She had a [bruise] on her arm.|contusion|
+scar|n|skɑː|die Narbe||a mark left on the skin after a wound has healed|He has a [scar] on his forehead.|mark|
+wound|n|wuːnd|die Wunde|die Verwundung|an injury, especially a cut, to the body|The nurse cleaned the [wound].|injury, cut|
+bleed|v|bliːd|bluten||to lose blood|His nose was [bleeding].|haemorrhage|
+vomit|v|ˈvɒmɪt|sich übergeben|erbrechen|to bring food back up from the stomach through the mouth|The patient [vomited] twice.|be sick, throw up|
+nausea|n|ˈnɔːziə|die Übelkeit||the feeling that you are going to vomit|Pregnant women often suffer from [nausea].|sickness, queasiness|
+fever|n|ˈfiːvə|das Fieber||a high body temperature caused by illness|The child has a [fever].|temperature|
+remedy|n|ˈremədi|das Heilmittel|das Mittel; die Abhilfe|a treatment or medicine for an illness; a way of solving a problem|Honey is a traditional [remedy] for sore throats.|cure, treatment|
+blood pressure|n|ˈblʌd preʃə|der Blutdruck||the pressure of blood in the body|The nurse checked my [blood pressure].||
+heart attack|n|ˈhɑːt ətæk|der Herzinfarkt||a sudden serious medical condition in which the heart stops working normally|He had a [heart attack] at 50.|cardiac arrest|
+stroke|n|strəʊk|der Schlaganfall|der Schlag; der Strich|a sudden illness caused by a lack of blood to the brain|She's recovering from a [stroke].||
+disability|n|ˌdɪsəˈbɪləti|die Behinderung||a physical or mental condition that limits a person's movements or activities|The building is accessible for people with [disabilities].|impairment|
+donor|n|ˈdəʊnə|der Spender|die Spenderin|a person who gives blood, an organ or money|She's a regular blood [donor].|giver, contributor|recipient
+well-balanced|adj|ˌwel ˈbælənst|ausgewogen|ausgeglichen|containing the right amounts of different things; emotionally stable|Eat a [well-balanced] diet.|balanced|unbalanced
+workout|n|ˈwɜːkaʊt|die Trainingseinheit|das Workout|a period of physical exercise|I do a 30-minute [workout] every morning.|exercise session|
+stamina|n|ˈstæmɪnə|die Ausdauer|die Kondition|the physical or mental strength to do something for a long time|Running builds [stamina].|endurance, staying power|
+posture|n|ˈpɒstʃə|die Körperhaltung|die Haltung|the position in which you hold your body|Bad [posture] can cause back pain.|bearing, stance|
+cholesterol|n|kəˈlestərɒl|das Cholesterin||a fatty substance in the blood that can cause heart disease|Eating less fat lowers [cholesterol].||
+allergy|n|ˈælədʒi|die Allergie||a medical condition in which you react badly to something|She has a nut [allergy].|sensitivity|
+inject|v|ɪnˈdʒekt|spritzen|injizieren|to put a drug into the body using a needle|The nurse [injected] the vaccine into his arm.|administer|
+examine|v|ɪɡˈzæmɪn|untersuchen|prüfen|to look at something carefully; to check someone's body|The doctor [examined] her carefully.|check, inspect|
+prognosis|n|prɒɡˈnəʊsɪs|die Prognose|die Heilungsaussicht|a doctor's opinion about how a disease will develop|The [prognosis] is good.|outlook|
+life expectancy|n|ˈlaɪf ɪkspektənsi|die Lebenserwartung||the number of years a person is likely to live|[Life expectancy] has risen steadily.||
+
+@travel-culture | Reisen, Kultur & Freizeit | Unterwegs, im Museum, im Theater und in der Freizeit.
+itinerary|n|aɪˈtɪnərəri|die Reiseroute|der Reiseplan|a plan of a journey including the places you will visit|Our [itinerary] includes three days in Rome.|schedule, route|
+landmark|n|ˈlændmɑːk|das Wahrzeichen|der Meilenstein|a building or place that is easily recognised; an important event|The Eiffel Tower is Paris's most famous [landmark].|monument, milestone|
+heritage|n|ˈherɪtɪdʒ|das kulturelle Erbe|das Erbe|traditions, buildings and history that a country has had for many years|The city is proud of its cultural [heritage].|legacy, tradition|
+cuisine|n|kwɪˈziːn|die Kochkunst|die Küche|a style of cooking|I love Italian [cuisine].|cooking, food|
+delicacy|n|ˈdelɪkəsi|die Delikatesse|die Feinheit; die Zartheit|a rare or expensive food that is pleasant to eat|Snails are a [delicacy] in France.|treat, speciality|
+hospitality|n|ˌhɒspɪˈtæləti|die Gastfreundschaft|das Gastgewerbe|friendly and generous behaviour towards guests|Thank you for your kind [hospitality].|friendliness, welcome|
+tourist trap|n|ˈtʊərɪst træp|die Touristenfalle||a place that attracts many tourists and charges too much|The restaurant is a real [tourist trap].||
+off the beaten track|phr||abseits der Touristenpfade|abgelegen|in a place far away from where most people go|We stayed in a village [off the beaten track].|remote, secluded|
+backpack|v|ˈbækpæk|mit dem Rucksack reisen|als Rucksacktourist unterwegs sein|to travel cheaply carrying your things in a backpack|She spent a year [backpacking] around Asia.||
+hostel|n|ˈhɒstl|das Hostel|die Jugendherberge|a cheap place to stay for travellers|We stayed in a youth [hostel].|guest house|
+package holiday|n|ˈpækɪdʒ ˌhɒlədeɪ|die Pauschalreise||a holiday with travel and accommodation arranged and sold together|We booked a [package holiday] to Crete.|package tour|
+picturesque|adj|ˌpɪktʃəˈresk|pittoresk|malerisch|pretty, especially in an old-fashioned way|We visited a [picturesque] fishing village.|charming, scenic|ugly
+exotic|adj|ɪɡˈzɒtɪk|exotisch||from or typical of a distant country, and therefore exciting|They sell [exotic] fruits.|foreign, unusual|familiar
+sunburn|n|ˈsʌnbɜːn|der Sonnenbrand||red, painful skin caused by too much sun|I got terrible [sunburn] on the first day.||
+visa|n|ˈviːzə|das Visum||an official mark in your passport allowing you to enter a country|Do I need a [visa] to visit China?|permit|
+boarding pass|n|ˈbɔːdɪŋ pɑːs|die Bordkarte||a card you must show to get on a plane|Please have your [boarding pass] ready.||
+layover|n|ˈleɪəʊvə|der Zwischenstopp|der Aufenthalt|a short stop between parts of a journey, especially flights|We had a three-hour [layover] in Dubai.|stopover|
+turbulence|n|ˈtɜːbjələns|die Turbulenzen|die Unruhe|sudden violent movements of air that shake a plane|Please fasten your seat belts – we're expecting [turbulence].||
+exhibition|n|ˌeksɪˈbɪʃn|die Ausstellung||a public show of art or other objects|We saw a great [exhibition] at the museum.|display, show|
+gallery|n|ˈɡæləri|die Galerie|die Kunsthalle|a building where works of art are shown|The [gallery] has a famous collection of Monets.|museum|
+sculpture|n|ˈskʌlptʃə|die Skulptur|die Plastik; die Bildhauerei|a work of art made by shaping stone, wood or metal|There's a bronze [sculpture] in the square.|statue, carving|
+performance|n|pəˈfɔːməns|die Aufführung|die Leistung; die Vorstellung|the act of performing a play or concert; how well someone does something|The [performance] lasted three hours.|show, production|
+premiere|n|ˈpremieə|die Premiere|die Erstaufführung|the first public performance of a play or film|The film's [premiere] is next week.|opening night, debut|
+review|n|rɪˈvjuː|die Rezension|die Kritik; die Überprüfung|an article giving an opinion about a book, film, etc.|The play got excellent [reviews].|write-up, appraisal|
+sequel|n|ˈsiːkwəl|die Fortsetzung||a book or film that continues the story of an earlier one|The [sequel] was even better than the original.|follow-up|prequel
+plot|n|plɒt|die Handlung|die Verschwörung; das Grundstück|the main events of a story|The film has a very complicated [plot].|storyline, story|
+cast|n|kɑːst|die Besetzung|das Ensemble; der Gips|all the actors in a film or play|The film has an all-star [cast].|actors, line-up|
+pastime|n|ˈpɑːstaɪm|der Zeitvertreib|das Hobby|something you do for pleasure in your free time|Reading is my favourite [pastime].|hobby, leisure activity|
+leisure|n|ˈleʒə|die Freizeit|die Muße|time when you are not working|What do you do in your [leisure] time?|free time, relaxation|work
+venue|n|ˈvenjuː|der Veranstaltungsort|der Austragungsort|the place where an event happens|The [venue] for the concert has been changed.|location, site|
+sold out|adj|ˌsəʊld ˈaʊt|ausverkauft||with all tickets or goods sold|The concert was completely [sold out].||
+custom|n|ˈkʌstəm|der Brauch|die Sitte|a traditional way of behaving in a society|It's a local [custom] to give gifts at New Year.|tradition, practice|
+tourism|n|ˈtʊərɪzəm|der Tourismus|der Fremdenverkehr|the business of providing services for people on holiday|The island depends on [tourism].||
+overcrowded|adj|ˌəʊvəˈkraʊdɪd|überlaufen|überfüllt; übervölkert|with too many people|The beaches are [overcrowded] in August.|packed, congested|empty
+peak season|n|ˌpiːk ˈsiːzn|die Hauptsaison|die Hochsaison|the time of year when most people go on holiday|Prices are higher in [peak season].|high season|off-season
+off-season|n|ˈɒf siːzn|die Nebensaison||the time of year when fewer people go on holiday|Hotels are cheaper in the [off-season].|low season|peak season
+in advance|exp||im Voraus|vorab|before a particular time|Book your tickets [in advance].|beforehand, ahead of time|
+culture shock|n|ˈkʌltʃə ʃɒk|der Kulturschock||feelings of confusion when you visit or live in a very different culture|She experienced [culture shock] when she moved to Japan.||
+homesick|adj|ˈhəʊmsɪk|heimwehkrank|Heimweh haben|unhappy because you are away from home|I felt [homesick] during my first week abroad.||
+wanderlust|n|ˈwɒndəlʌst|das Fernweh|die Reiselust|a strong desire to travel|Her [wanderlust] took her to over 50 countries.|travel bug|
+memorable|adj|ˈmemərəbl|denkwürdig|unvergesslich|worth remembering because it is special|It was a truly [memorable] trip.|unforgettable|forgettable
+spontaneous|adj|spɒnˈteɪniəs|spontan||done without planning|We made a [spontaneous] decision to go to Paris.|impulsive, unplanned|planned
+unwind|v|ʌnˈwaɪnd|entspannen|abschalten|to relax after work or stress|I like to [unwind] with a good book.|relax, wind down|
+guided tour|n|ˌɡaɪdɪd ˈtʊə|die Führung||a visit to a place with someone who explains things|We took a [guided tour] of the castle.|tour|
+accessible|adj|əkˈsesəbl|zugänglich|erreichbar; barrierefrei|easy to reach, enter or use|The museum is fully [accessible] to wheelchair users.|reachable, available|inaccessible
+
+@emotions-b2 | Gefühle & Reaktionen | Gefühle genau benennen – inklusive typischer falscher Freunde.
+overwhelmed|adj|ˌəʊvəˈwelmd|überwältigt|überfordert|having such strong feelings that you cannot think clearly; having too much to deal with|I felt [overwhelmed] by all the work.|swamped, overcome|
+thrilled|adj|θrɪld|hocherfreut|begeistert|very pleased and excited|I was [thrilled] to get the job.|delighted|disappointed
+devastated|adj|ˈdevəsteɪtɪd|am Boden zerstört|erschüttert|extremely upset and shocked|She was [devastated] by the news.|crushed, shattered|
+heartbroken|adj|ˈhɑːtbrəʊkən|untröstlich|todtraurig|extremely sad, especially after losing someone you love|He was [heartbroken] when she left.|devastated, grief-stricken|
+resentful|adj|rɪˈzentfl|grollend|nachtragend; verbittert|feeling angry because you think you have been treated unfairly|She felt [resentful] about being ignored.|bitter, aggrieved|
+reluctant|adj|rɪˈlʌktənt|widerwillig|zögerlich; unwillig|not wanting to do something|He was [reluctant] to admit his mistake.|unwilling, hesitant|eager
+eager|adj|ˈiːɡə|eifrig|begierig; gespannt|wanting very much to do or have something|She's [eager] to start her new job.|keen, enthusiastic|reluctant
+keen|adj|kiːn|scharf auf|interessiert; eifrig|wanting to do something very much; very interested|I'm not very [keen] on football.|eager, enthusiastic|unenthusiastic
+irritated|adj|ˈɪrɪteɪtɪd|gereizt|verärgert; genervt|annoyed|He was [irritated] by her constant questions.|annoyed, exasperated|pleased
+exasperated|adj|ɪɡˈzɑːspəreɪtɪd|entnervt|aufgebracht|extremely annoyed because you cannot do anything to change a situation|She gave an [exasperated] sigh.|infuriated, fed up|
+indifferent|adj|ɪnˈdɪfrənt|gleichgültig||having no interest in or sympathy for something|He seemed completely [indifferent] to her feelings.|uninterested, apathetic|concerned
+apprehensive|adj|ˌæprɪˈhensɪv|beklommen|besorgt; ängstlich|worried that something bad might happen|I'm a bit [apprehensive] about the interview.|anxious, uneasy|confident
+content|adj|kənˈtent|zufrieden||happy and satisfied|She seems [content] with her life.|satisfied, pleased|discontented
+nostalgic|adj|nɒˈstældʒɪk|nostalgisch|wehmütig|feeling happy and a little sad when thinking about the past|The song made me feel [nostalgic].|wistful, sentimental|
+overjoyed|adj|ˌəʊvəˈdʒɔɪd|überglücklich||extremely happy|We were [overjoyed] at the birth of our son.|elated, delighted|
+bewildered|adj|bɪˈwɪldəd|verwirrt|ratlos|very confused|She looked [bewildered] by the question.|confused, baffled|
+baffled|adj|ˈbæfld|verblüfft|ratlos|completely unable to understand something|Scientists are [baffled] by the results.|puzzled, perplexed|
+astonished|adj|əˈstɒnɪʃt|erstaunt|verwundert|very surprised|I was [astonished] at how much she knew.|amazed, astounded|
+terrified|adj|ˈterəfaɪd|zu Tode erschrocken|panische Angst haben|extremely frightened|She's [terrified] of flying.|petrified, horrified|
+insecure|adj|ˌɪnsɪˈkjʊə|unsicher|verunsichert|lacking confidence|He feels [insecure] about his appearance.|unconfident|confident
+sympathetic|adj|ˌsɪmpəˈθetɪk|mitfühlend|verständnisvoll|showing that you understand and care about someone's problems (not "likeable")|She was very [sympathetic] when I told her.|understanding, compassionate|unsympathetic
+likeable|adj|ˈlaɪkəbl|sympathisch|liebenswert; nett|pleasant and easy to like|He's a very [likeable] man.|pleasant, agreeable|unpleasant
+guilt|n|ɡɪlt|das Schuldgefühl|die Schuld|the unhappy feeling of having done something wrong|She felt a lot of [guilt] about leaving her children.|remorse, shame|
+shame|n|ʃeɪm|die Scham|die Schande|the bad feeling you have when you know you have done something wrong or embarrassing|He felt deep [shame] about lying.|humiliation|pride
+relief|n|rɪˈliːf|die Erleichterung||the pleasant feeling when something unpleasant stops|It was a [relief] to hear she was safe.|reassurance, comfort|
+compassion|n|kəmˈpæʃn|das Mitgefühl|die Anteilnahme|a strong feeling of sympathy for people who are suffering|She showed great [compassion] for the refugees.|sympathy, empathy|
+resentment|n|rɪˈzentmənt|die Verbitterung|der Groll|a feeling of anger because you think you have been treated unfairly|There's a lot of [resentment] about the pay cuts.|bitterness, grudge|
+loneliness|n|ˈləʊnlinəs|die Einsamkeit||the state of being unhappy because you are alone|Many elderly people suffer from [loneliness].|isolation, solitude|
+hesitant|adj|ˈhezɪtənt|zaghaft|zögerlich|slow to act or speak because you are uncertain|She was [hesitant] about accepting the offer.|uncertain, unsure|decisive
+tense|adj|tens|angespannt|verkrampft|nervous and worried, unable to relax|The atmosphere in the room was [tense].|strained, nervous|relaxed
+calm down|pv||sich beruhigen||to become less angry, upset or excited|[Calm down] – it's not the end of the world.|relax, settle down|
+cheer up|pv||sich aufheitern|aufmuntern; fröhlicher werden|to become or make someone happier|[Cheer up] – things will get better.|brighten up|
+lose your temper|exp||die Beherrschung verlieren|wütend werden|to suddenly become very angry|He [lost his temper] and started shouting.|blow up|keep calm
+get on someone's nerves|exp||jemandem auf die Nerven gehen||to annoy someone|His constant whistling [gets on my nerves].|irritate, annoy|
+burst into tears|exp||in Tränen ausbrechen||to suddenly start crying|She [burst into tears] when she heard the news.|break down|
+over the moon|phr||im siebten Himmel|überglücklich sein|extremely happy|She was [over the moon] about her exam results.|delighted, thrilled|
+down in the dumps|phr||niedergeschlagen|deprimiert|sad and without hope|He's been [down in the dumps] since he lost his job.|depressed, low|
+on edge|phr||nervös|gereizt; angespannt|nervous and unable to relax|I've been [on edge] all day waiting for the call.|nervous, tense|relaxed
+moved|adj|muːvd|bewegt|gerührt|having strong feelings of sadness or sympathy|I was deeply [moved] by her story.|touched, affected|unmoved
+touched|adj|tʌtʃt|gerührt|berührt|feeling happy and grateful because of someone's kindness|I was [touched] by their kindness.|moved|
+hurt|adj|hɜːt|verletzt|gekränkt|upset because of something someone said or did|She felt [hurt] that he hadn't called.|wounded, offended|
+offended|adj|əˈfendɪd|beleidigt|gekränkt|upset because someone has been rude or disrespectful|He was [offended] by her comments.|insulted, hurt|
+envious|adj|ˈenviəs|neidisch|missgünstig|wanting something that someone else has|I'm so [envious] of your holiday!|jealous, covetous|
+sentimental|adj|ˌsentɪˈmentl|sentimental|gefühlsbetont|having strong feelings of love or sadness, especially about the past|The ring has great [sentimental] value.|nostalgic, emotional|
+impatient|adj|ɪmˈpeɪʃnt|ungeduldig||unable to wait calmly|Don't be so [impatient]!|restless|patient

@@ -1,0 +1,185 @@
+// Lexio vocabulary – C1 (part 3)
+!level C1
+
+@verbs-c1 | Präzise Verben | Statt „make“ und „get“: Verben, die genau das Richtige sagen.
+alleviate|v|əˈliːvieɪt|lindern|mildern|to make pain or a problem less severe|The drug helps to [alleviate] pain.|ease, relieve|aggravate, worsen
+mitigate|v|ˈmɪtɪɡeɪt|abmildern|verringern; entschärfen|to make something bad less serious or harmful|Measures were taken to [mitigate] the effects of the flood.|lessen, alleviate|aggravate
+aggravate|v|ˈæɡrəveɪt|verschlimmern|verschärfen; ärgern|to make a bad situation worse|His rude comments only [aggravated] the situation.|worsen, exacerbate|alleviate
+accelerate|v|əkˈseləreɪt|beschleunigen||to happen or make something happen faster|The government wants to [accelerate] economic growth.|speed up, hasten|slow down
+adhere|v|ədˈhɪə|sich halten an|einhalten; haften|to obey a rule or follow a belief; to stick firmly to a surface|All staff must [adhere] to the safety rules.|comply, follow|
+anticipate|v|ænˈtɪsɪpeɪt|vorhersehen|erwarten; vorwegnehmen|to expect something and prepare for it|We don't [anticipate] any problems.|expect, foresee|
+assert|v|əˈsɜːt|behaupten|geltend machen; durchsetzen|to state firmly that something is true|She [asserted] that she was innocent.|declare, maintain|
+comply|v|kəmˈplaɪ|einhalten|befolgen; sich fügen|to obey a rule or do what you are asked|All products must [comply] with EU regulations.|obey, conform|disobey
+compensate|v|ˈkɒmpenseɪt|entschädigen|ausgleichen; kompensieren|to pay someone for loss or injury; to balance a bad effect|The airline [compensated] passengers for the delay.|reimburse, make up for|
+comprise|v|kəmˈpraɪz|umfassen|bestehen aus|to consist of particular parts|The house [comprises] three bedrooms and a kitchen.|consist of, include|
+deteriorate|v|dɪˈtɪəriəreɪt|sich verschlechtern|verfallen|to become worse|His health [deteriorated] rapidly.|worsen, decline|improve
+discern|v|dɪˈsɜːn|erkennen|wahrnehmen; unterscheiden|to notice or understand something that is not obvious|It was hard to [discern] any pattern in the data.|perceive, detect|
+dispel|v|dɪˈspel|zerstreuen|ausräumen|to make a feeling or belief disappear|The report should [dispel] any fears about safety.|banish, eliminate|
+endorse|v|ɪnˈdɔːs|befürworten|unterstützen; werben für|to publicly approve of or support someone or something|The plan was [endorsed] by the committee.|approve, back|oppose
+enhance|v|ɪnˈhɑːns|steigern|verbessern; hervorheben|to improve the quality or value of something|The lighting [enhances] the beauty of the room.|improve, boost|diminish
+entail|v|ɪnˈteɪl|mit sich bringen|erfordern; zur Folge haben|to involve something as a necessary part or result|The job [entails] a lot of travelling.|involve, require|
+envisage|v|ɪnˈvɪzɪdʒ|sich vorstellen|vorsehen; ins Auge fassen|to imagine something as possible in the future|I don't [envisage] any major changes.|foresee, imagine|
+exceed|v|ɪkˈsiːd|überschreiten|übersteigen; übertreffen|to be greater than a number or amount; to go beyond a limit|The cost must not [exceed] £100.|surpass, go beyond|
+facilitate|v|fəˈsɪlɪteɪt|erleichtern|ermöglichen; fördern|to make something possible or easier|The new software will [facilitate] communication.|enable, assist|hinder
+foster|v|ˈfɒstə|fördern|pflegen; in Pflege nehmen|to encourage the development of something; to care for a child who is not your own|The club aims to [foster] good relations between nations.|promote, nurture|
+hamper|v|ˈhæmpə|behindern|erschweren|to stop something from happening or progressing easily|Rescue efforts were [hampered] by bad weather.|hinder, impede|facilitate
+hinder|v|ˈhɪndə|hemmen|behindern; aufhalten|to make it difficult for someone to do something|High taxes [hinder] economic growth.|hamper, obstruct|help
+induce|v|ɪnˈdjuːs|herbeiführen|auslösen; bewegen zu|to cause something to happen; to persuade someone to do something|Some drugs can [induce] sleep.|cause, bring about|
+initiate|v|ɪˈnɪʃieɪt|einleiten|anstoßen; in Gang setzen|to cause something to begin|The government has [initiated] a new peace process.|launch, start|
+intervene|v|ˌɪntəˈviːn|eingreifen|einschreiten; intervenieren|to become involved in a situation to improve or stop it|The police had to [intervene] in the fight.|step in, interfere|
+jeopardise|v|ˈdʒepədaɪz|aufs Spiel setzen|gefährden|to risk harming or destroying something|One mistake could [jeopardise] the whole project.|endanger, threaten|protect
+mediate|v|ˈmiːdieɪt|schlichten|vermitteln|to try to end a disagreement between two groups|The UN offered to [mediate] between the two sides.|arbitrate, negotiate|
+obstruct|v|əbˈstrʌkt|blockieren|versperren; behindern|to block a road or path; to prevent something from happening|A fallen tree [obstructed] the road.|block, impede|clear
+perceive|v|pəˈsiːv|wahrnehmen|auffassen; empfinden|to notice or understand something in a particular way|She is [perceived] as a strong leader.|see, regard|
+persevere|v|ˌpɜːsɪˈvɪə|durchhalten|nicht aufgeben; beharrlich sein|to continue trying despite difficulties|If you [persevere], you will succeed.|persist, keep going|give up
+pursue|v|pəˈsjuː|verfolgen|nachgehen; anstreben|to try to achieve something over a long time; to follow someone|She went to Paris to [pursue] a career in fashion.|strive for, chase|abandon
+reconcile|v|ˈrekənsaɪl|in Einklang bringen|versöhnen|to make two different ideas or facts exist together; to make people friends again|It's hard to [reconcile] work with family life.|harmonise, square|
+render|v|ˈrendə|machen|wiedergeben; leisten|to cause someone or something to be in a particular state (formal)|The accident [rendered] him unable to walk.|make, leave|
+retain|v|rɪˈteɪn|behalten|bewahren; einbehalten|to keep or continue to have something|The town has [retained] its old charm.|keep, preserve|lose
+revive|v|rɪˈvaɪv|wiederbeleben|neu beleben|to make something active, popular or successful again|The government is trying to [revive] the economy.|restore, rejuvenate|
+scrutinise|v|ˈskruːtənaɪz|genau prüfen|unter die Lupe nehmen|to examine something very carefully|The contract was [scrutinised] by lawyers.|examine, inspect|
+surpass|v|səˈpɑːs|übertreffen||to be better or greater than someone or something|Sales have [surpassed] all expectations.|exceed, outdo|
+thrive|v|θraɪv|gedeihen|florieren; aufblühen|to grow, develop or be successful|The business is [thriving].|flourish, prosper|decline
+uphold|v|ʌpˈhəʊld|aufrechterhalten|wahren; bestätigen|to support or maintain a law, principle or decision|The court [upheld] the original verdict.|maintain, preserve|overturn
+utilise|v|ˈjuːtəlaɪz|nutzen|verwenden|to use something effectively (formal)|We need to [utilise] our resources better.|use, employ|
+yield|v|jiːld|hervorbringen|ergeben; nachgeben|to produce a result, profit or crop; to give way|The investment [yielded] a high return.|produce, generate|
+alienate|v|ˈeɪliəneɪt|vor den Kopf stoßen|befremden; entfremden|to make someone feel they do not belong or are not wanted|The new policy [alienated] many voters.|estrange, isolate|
+deem|v|diːm|erachten|halten für|to consider or judge something in a particular way (formal)|The building was [deemed] unsafe.|consider, regard|
+confine|v|kənˈfaɪn|beschränken|einsperren|to keep someone or something within limits|Please [confine] your remarks to the topic.|restrict, limit|
+overhaul|v|ˌəʊvəˈhɔːl|grundlegend überarbeiten|überholen; generalüberholen|to repair or improve something completely|The tax system needs to be [overhauled].|revamp, restructure|
+
+@adjectives-c1 | Nuancierte Adjektive | Feine Bedeutungsunterschiede treffsicher ausdrücken.
+adverse|adj|ˈædvɜːs|nachteilig|ungünstig; negativ|having a negative or harmful effect|The drug has no [adverse] side effects.|negative, unfavourable|favourable
+apparent|adj|əˈpærənt|offensichtlich|scheinbar|easy to see or understand; seeming to be true but possibly not|It soon became [apparent] that she was lying.|evident, clear|
+commonplace|adj|ˈkɒmənpleɪs|alltäglich|gang und gäbe|happening or seen very often|Mobile phones are now [commonplace].|ordinary, usual|rare
+conspicuous|adj|kənˈspɪkjuəs|auffällig|auffallend|very easy to notice|He felt [conspicuous] in his bright suit.|noticeable, prominent|inconspicuous
+detrimental|adj|ˌdetrɪˈmentl|schädlich|nachteilig|causing harm or damage|Smoking is [detrimental] to your health.|harmful, damaging|beneficial
+elusive|adj|ɪˈluːsɪv|schwer fassbar|schwer zu erreichen; flüchtig|difficult to find, catch or achieve|Success has proved [elusive] for the team.|evasive, slippery|
+explicit|adj|ɪkˈsplɪsɪt|ausdrücklich|deutlich; explizit|stated clearly and in detail|She gave [explicit] instructions.|clear, specific|implicit
+implicit|adj|ɪmˈplɪsɪt|unausgesprochen|implizit; stillschweigend|suggested but not directly expressed|There was [implicit] criticism in his words.|implied, tacit|explicit
+imminent|adj|ˈɪmɪnənt|bevorstehend|unmittelbar drohend|likely to happen very soon|The storm is [imminent].|impending, approaching|distant
+inadequate|adj|ɪnˈædɪkwət|unzureichend|ungenügend|not good enough or not enough|The facilities are [inadequate].|insufficient, deficient|adequate
+indispensable|adj|ˌɪndɪˈspensəbl|unverzichtbar|unentbehrlich|absolutely necessary|A good dictionary is [indispensable].|essential, vital|dispensable
+intricate|adj|ˈɪntrɪkət|kompliziert|verwickelt; aufwendig|having many small parts or details|The carpet has an [intricate] pattern.|complex, elaborate|simple
+lucid|adj|ˈluːsɪd|klar|verständlich; bei klarem Verstand|clearly expressed and easy to understand|She gave a [lucid] explanation of the theory.|clear, intelligible|confusing
+mediocre|adj|ˌmiːdiˈəʊkə|mittelmäßig||not very good; of average quality|The food was [mediocre].|average, so-so|excellent
+negligible|adj|ˈneɡlɪdʒəbl|vernachlässigbar|unerheblich|so small that it is not important|The difference in price is [negligible].|insignificant, trivial|significant
+obsolete|adj|ˈɒbsəliːt|veraltet|überholt; ausgedient|no longer used because something newer exists|Fax machines are now almost [obsolete].|outdated, outmoded|modern
+paramount|adj|ˈpærəmaʊnt|von größter Bedeutung|vorrangig; oberst|more important than anything else|Safety is of [paramount] importance.|supreme, foremost|
+profound|adj|prəˈfaʊnd|tiefgreifend|tief; tiefgründig|very great or intense; showing deep understanding|The war had a [profound] effect on him.|deep, far-reaching|superficial
+superficial|adj|ˌsuːpəˈfɪʃl|oberflächlich|vordergründig|only on the surface; not deep or thorough|He has only a [superficial] knowledge of the subject.|shallow, cursory|profound
+prominent|adj|ˈprɒmɪnənt|prominent|bekannt; hervorstehend|important or well known; easily seen|She's a [prominent] scientist.|eminent, notable|obscure
+robust|adj|rəʊˈbʌst|robust|stabil; kräftig|strong and unlikely to break or fail|We need a more [robust] system.|sturdy, strong|fragile
+rudimentary|adj|ˌruːdɪˈmentri|elementar|rudimentär; grundlegend|very basic or simple|He has a [rudimentary] knowledge of French.|basic, elementary|advanced
+stringent|adj|ˈstrɪndʒənt|streng|strikt|very strict and precise|The country has [stringent] gun laws.|strict, rigorous|lax
+susceptible|adj|səˈseptəbl|anfällig|empfänglich|easily influenced or harmed by something|Children are [susceptible] to infection.|vulnerable, prone|resistant
+tentative|adj|ˈtentətɪv|vorläufig|zaghaft; vorsichtig|not definite or certain; done without confidence|We've made [tentative] plans for the summer.|provisional, hesitant|definite
+unprecedented|adj|ʌnˈpresɪdentɪd|beispiellos|noch nie dagewesen|never having happened before|The pandemic caused [unprecedented] disruption.|unparalleled, unheard-of|
+volatile|adj|ˈvɒlətaɪl|unbeständig|instabil; explosiv|likely to change suddenly and unexpectedly|Oil prices are very [volatile].|unstable, erratic|stable
+widespread|adj|ˈwaɪdspred|weit verbreitet|verbreitet|existing or happening in many places or among many people|There is [widespread] support for the plan.|extensive, prevalent|limited
+ample|adj|ˈæmpl|reichlich|genügend|enough or more than enough|There's [ample] room for everyone.|plenty of, abundant|insufficient
+arduous|adj|ˈɑːdjuəs|beschwerlich|mühsam; anstrengend|difficult and needing a lot of effort|It was a long and [arduous] journey.|strenuous, gruelling|easy
+bleak|adj|bliːk|trostlos|düster; öde|without hope or encouragement; cold and unpleasant|The future looks [bleak].|grim, dismal|promising
+blatant|adj|ˈbleɪtnt|unverhohlen|offenkundig; dreist|very obvious and done without shame|That's a [blatant] lie!|flagrant, glaring|subtle
+cumbersome|adj|ˈkʌmbəsəm|umständlich|sperrig; schwerfällig|large and difficult to carry; slow and complicated|The application process is very [cumbersome].|unwieldy, awkward|convenient
+dire|adj|ˈdaɪə|katastrophal|schrecklich; äußerst|extremely serious or terrible|The country is in [dire] need of help.|desperate, grave|
+feeble|adj|ˈfiːbl|schwach|kraftlos; lahm|very weak; not convincing|He made a [feeble] excuse.|weak, lame|strong
+hectic|adj|ˈhektɪk|hektisch|turbulent|full of activity and very busy|I've had a [hectic] week.|frantic, chaotic|calm
+lavish|adj|ˈlævɪʃ|üppig|verschwenderisch; großzügig|large, expensive and impressive|They threw a [lavish] party.|luxurious, extravagant|modest
+meagre|adj|ˈmiːɡə|dürftig|mager; kärglich|very small in amount|He lives on a [meagre] pension.|scanty, paltry|generous
+ominous|adj|ˈɒmɪnəs|bedrohlich|unheilvoll|suggesting that something bad is going to happen|There was an [ominous] silence.|threatening, menacing|promising
+resilient|adj|rɪˈzɪliənt|widerstandsfähig|belastbar|able to recover quickly from difficulties|Children are often surprisingly [resilient].|tough, hardy|vulnerable
+subtle|adj|ˈsʌtl|subtil|fein; unaufdringlich|not obvious; small but important|There's a [subtle] difference between the two words.|delicate, understated|obvious
+unanimous|adj|juˈnænɪməs|einstimmig|einmütig|agreed by everyone|The decision was [unanimous].|united, undivided|divided
+vital|adj|ˈvaɪtl|lebenswichtig|unerlässlich; vital|extremely important or necessary|It is [vital] that you follow the instructions.|essential, crucial|unimportant
+inconsistent|adj|ˌɪnkənˈsɪstənt|widersprüchlich|uneinheitlich; inkonsequent|not staying the same; containing contradictions|His statements were [inconsistent].|contradictory, erratic|consistent
+overt|adj|əʊˈvɜːt|offen|unverhohlen; offenkundig|done or shown openly|There was no [overt] hostility.|open, blatant|covert
+
+@phrasal-c1 | Phrasal Verbs (C1) | Anspruchsvolle Verbverbindungen für Beruf und Diskussion.
+brush up on|pv||auffrischen||to practise and improve a skill you have not used for some time|I need to [brush up on] my French before the trip.|refresh, revise|
+come across as|pv||wirken|rüberkommen als|to seem to have a particular quality|He [comes across as] very confident.|seem, appear|
+crack down on|pv||hart durchgreifen gegen||to start dealing with a problem in a stricter way|Police are [cracking down on] drink-driving.|clamp down on|
+draw up|pv||aufsetzen|entwerfen; ausarbeiten|to prepare a written document such as a contract or plan|The lawyer [drew up] a new contract.|draft, prepare|
+fall through|pv||scheitern|ins Wasser fallen; platzen|to fail to happen|The deal [fell through] at the last minute.|collapse, founder|
+get round to|pv||dazu kommen|endlich schaffen|to finally do something after a delay|I never [got round to] reading that book.|find time for|
+hold back|pv||zurückhalten|bremsen; verbergen|to stop someone or something from making progress; to not show a feeling|Lack of money is [holding back] the project.|restrain, hinder|
+iron out|pv||ausbügeln|beseitigen; klären|to solve small problems or difficulties|We still need to [iron out] a few details.|resolve, smooth out|
+kick off|pv||beginnen|anfangen; anpfeifen|to start (informal)|The meeting [kicked off] with a short presentation.|start, begin|wrap up
+lay out|pv||darlegen|anordnen; ausbreiten|to explain something clearly; to arrange something|The report [lays out] the main options.|set out, present|
+map out|pv||planen|entwerfen; ausarbeiten|to plan something in detail|She has [mapped out] her whole career.|plan, outline|
+phase out|pv||auslaufen lassen|schrittweise abschaffen|to gradually stop using or providing something|Petrol cars will be [phased out] by 2035.|discontinue, withdraw|phase in
+play down|pv||herunterspielen|verharmlosen|to make something seem less important than it really is|The government tried to [play down] the crisis.|downplay, minimise|emphasise
+rope in|pv||einspannen|anheuern|to persuade someone to help with something|I've been [roped in] to help with the party.|enlist|
+scale back|pv||zurückfahren|verringern; einschränken|to reduce the size or amount of something|The company has [scaled back] its plans.|cut back, reduce|expand
+see through|pv||durchschauen||to recognise that someone is trying to trick you|I [saw through] his lies immediately.|not be fooled by|
+set aside|pv||beiseitelegen|zurücklegen; außer Acht lassen|to save something for a particular purpose; to ignore something|Try to [set aside] some money each month.|reserve, put by|
+sign off|pv||genehmigen|freigeben; sich abmelden|to give official approval to something|The manager has to [sign off] on all expenses.|approve, authorise|
+single out|pv||herausgreifen|hervorheben; auswählen|to choose one person or thing from a group for special attention|She was [singled out] for praise.|pick out, select|
+step down|pv||zurücktreten|sein Amt niederlegen|to leave an important job or position|The CEO [stepped down] after the scandal.|resign, quit|
+step up|pv||verstärken|erhöhen; intensivieren|to increase the amount or speed of an activity|Police have [stepped up] security.|increase, intensify|scale back
+stumble upon|pv||zufällig stoßen auf||to find something by chance|We [stumbled upon] a lovely little café.|come across, chance upon|
+sum up|pv||resümieren|zusammenfassen|to give a short summary of the main points|To [sum up], the project was a success.|summarise, recap|
+take in|pv||begreifen|aufnehmen; hereinlegen|to understand and remember information; to deceive someone|It's a lot of information to [take in].|absorb, grasp|
+tip off|pv||einen Tipp geben|warnen|to give someone secret information, especially to the police|Police were [tipped off] about the robbery.|alert|
+touch on|pv||kurz ansprechen|streifen; erwähnen|to mention a subject briefly|The speaker only [touched on] the issue of cost.|mention, refer to|
+water down|pv||verwässern|abschwächen|to make a plan or statement weaker or less effective|The proposals were [watered down] after protests.|dilute, weaken|
+weed out|pv||aussortieren|ausmerzen|to remove unwanted people or things from a group|The test is designed to [weed out] weak candidates.|eliminate, root out|
+wind down|pv||abschalten|zur Ruhe kommen; zurückfahren|to relax after a period of work; to gradually reduce|I need a glass of wine to [wind down].|relax, unwind|
+zero in on|pv||sich konzentrieren auf|anvisieren|to give all your attention to one thing|The report [zeroes in on] three key problems.|focus on, home in on|
+bounce back|pv||sich erholen|wieder auf die Beine kommen|to become successful or healthy again after a difficult period|The economy has [bounced back] quickly.|recover, rebound|
+butt in|pv||sich einmischen|dazwischenreden|to interrupt a conversation rudely|Sorry to [butt in], but I have a question.|interrupt, cut in|
+chip in|pv||beisteuern|sich beteiligen; einwerfen|to give money or help together with others; to add a comment|We all [chipped in] to buy her a present.|contribute|
+drag on|pv||sich hinziehen|sich in die Länge ziehen|to continue for longer than necessary|The meeting [dragged on] for hours.|go on and on|
+face up to|pv||sich stellen|ins Auge sehen|to accept that a difficult situation exists and deal with it|You have to [face up to] your problems.|confront|avoid
+fend off|pv||abwehren||to defend yourself against an attack or criticism|She [fended off] questions from reporters.|ward off, repel|
+gloss over|pv||beschönigen|übergehen|to avoid talking about something unpleasant|The report [glosses over] the company's failures.|skate over|highlight
+own up|pv||gestehen|zugeben|to admit that you have done something wrong|Nobody [owned up] to breaking the window.|confess, admit|
+pan out|pv||sich entwickeln|klappen; ausgehen|to happen or develop in a particular way|Let's see how things [pan out].|turn out, work out|
+shrug off|pv||abtun|ignorieren; abschütteln|to treat something as unimportant|He [shrugged off] the criticism.|dismiss, brush aside|
+
+@idioms-c1 | Redewendungen (C1) | Idiomatische Wendungen für souveränes, natürliches Englisch.
+a can of worms|phr||ein Wespennest|eine heikle Angelegenheit|a complicated situation that causes many new problems|Changing the rules would open [a can of worms].|a hornet's nest|
+a double-edged sword|phr||ein zweischneidiges Schwert||something that has both good and bad effects|Fame can be [a double-edged sword].||
+at the drop of a hat|phr||ohne zu zögern|sofort; auf Anhieb|immediately, without hesitating|He'd travel anywhere [at the drop of a hat].|instantly|
+back to square one|phr||wieder bei null|zurück auf Anfang|back to the beginning after a failed attempt|The deal fell through, so we're [back to square one].|back to the drawing board|
+bend over backwards|phr||sich ein Bein ausreißen|alles Menschenmögliche tun|to try very hard to help or please someone|The staff [bent over backwards] to help us.|go out of your way|
+bite off more than you can chew|phr||sich übernehmen|sich zu viel zumuten|to try to do more than you are able to|I think I've [bitten off more than I can chew].|overcommit|
+burn the midnight oil|phr||bis spät in die Nacht arbeiten|die Nacht durcharbeiten|to work late into the night|She's been [burning the midnight oil] to finish her thesis.||
+by the skin of your teeth|phr||mit knapper Not|gerade noch|only just; by a very small margin|He passed the exam [by the skin of his teeth].|narrowly, barely|
+cut corners|phr||pfuschen|an der falschen Stelle sparen|to do something badly or cheaply to save time or money|Don't [cut corners] when it comes to safety.|skimp|
+draw the line|phr||die Grenze ziehen|Schluss machen bei|to set a limit on what you will accept|I don't mind helping, but I [draw the line] at lying.||
+get the ball rolling|phr||den Stein ins Rollen bringen|etwas in Gang bringen|to start something|Let's [get the ball rolling] with a quick introduction.|kick off|
+go the extra mile|phr||mehr tun als nötig|sich besonders anstrengen|to make more effort than is expected|She always [goes the extra mile] for her clients.|go above and beyond|
+in the same boat|phr||im selben Boot sitzen|in derselben Lage sein|in the same difficult situation as others|Don't worry – we're all [in the same boat].||
+at arm's length|phr||auf Distanz|auf Abstand|avoiding becoming too close or friendly with someone|She keeps her colleagues [at arm's length].|at a distance|
+off the top of my head|phr||aus dem Stegreif|spontan; ohne nachzusehen|without checking or thinking carefully|[Off the top of my head], I'd say about fifty people.|offhand|
+on thin ice|phr||auf dünnem Eis||in a risky situation where you could easily get into trouble|You're [on thin ice] after missing so many classes.|at risk|
+play it by ear|phr||spontan entscheiden|improvisieren|to decide what to do as the situation develops|Let's not make plans – we'll [play it by ear].|improvise, wing it|
+rock the boat|phr||Staub aufwirbeln|für Unruhe sorgen|to cause problems by changing a situation|He didn't want to [rock the boat] by complaining.|make waves|
+the elephant in the room|phr||der Elefant im Raum|das unausgesprochene Problem|an obvious problem that nobody wants to talk about|Money was [the elephant in the room] at the meeting.||
+throw in the towel|phr||das Handtuch werfen|aufgeben|to admit defeat|After three years, he [threw in the towel].|give up, quit|
+turn a blind eye|phr||ein Auge zudrücken|wegsehen|to pretend not to notice something wrong|The teacher [turned a blind eye] to the cheating.|overlook, ignore|
+under the radar|phr||unbemerkt|unter dem Radar|without attracting attention|The deal went [under the radar] for months.|unnoticed|
+up to scratch|phr||den Anforderungen genügend|gut genug|good enough; meeting the required standard|His work isn't [up to scratch].|satisfactory, up to par|
+a steep learning curve|phr||eine steile Lernkurve|viel Neues in kurzer Zeit|a situation in which you have to learn a lot quickly|Starting the new job was [a steep learning curve].||
+add insult to injury|phr||noch eins draufsetzen|alles noch schlimmer machen|to make a bad situation even worse|To [add insult to injury], they lost our luggage too.||
+cross that bridge when we come to it|phr||sich zu gegebener Zeit darum kümmern|das klären wir später; abwarten|to deal with a problem only when it actually happens|Let's [cross that bridge when we come to it].||
+a wake-up call|phr||ein Weckruf|ein Warnsignal|an event that makes people realise there is a serious problem|The heart attack was [a wake-up call].|warning|
+hit the ground running|phr||sofort durchstarten|von Anfang an voll loslegen|to start a new activity with great energy and success|The new manager [hit the ground running].||
+in a nutshell|phr||kurz gesagt|in aller Kürze|in a very few words|[In a nutshell], we need more money.|briefly, in short|
+jump on the bandwagon|phr||auf den Zug aufspringen||to join others in doing something fashionable or successful|Many brands have [jumped on the bandwagon] of sustainability.|follow the trend|
+keep a low profile|phr||sich bedeckt halten|wenig Aufsehen erregen|to avoid attracting attention|After the scandal, he [kept a low profile].|lie low|
+the bottom line|phr||unterm Strich|das Wesentliche; das Endergebnis|the most important fact in a situation|[The bottom line] is that we can't afford it.|the crux|
+touch and go|phr||auf Messers Schneide|ungewiss; kritisch|uncertain whether something will succeed|It was [touch and go] whether we would make the flight.|uncertain, precarious|
+water under the bridge|phr||Schnee von gestern|vergeben und vergessen|something in the past that is no longer important|Our argument is [water under the bridge] now.||
+far-fetched|adj|ˌfɑː ˈfetʃt|weit hergeholt|unwahrscheinlich|very unlikely to be true|His story sounds a bit [far-fetched].|implausible, unlikely|plausible
+get the wrong end of the stick|phr||etwas falsch verstehen|den falschen Eindruck bekommen|to misunderstand something|I think you've [got the wrong end of the stick].|misunderstand|
+a chip on your shoulder|phr||einen Komplex haben|verbittert sein|a feeling of resentment because you think you have been treated unfairly|He's got [a chip on his shoulder] about not going to university.|grudge|
+in the pipeline|phr||in Planung|in Vorbereitung|being planned or developed|Several new projects are [in the pipeline].|planned, in preparation|
+make a mountain out of a molehill|phr||aus einer Mücke einen Elefanten machen||to treat a small problem as if it were very serious|You're [making a mountain out of a molehill].|overreact|
+out of your depth|phr||überfordert|ins Schwimmen geraten|in a situation that is too difficult for you|I felt completely [out of my depth] in the meeting.|overwhelmed|
+pay lip service to|phr||ein Lippenbekenntnis ablegen|nur so tun als ob|to say you support something without doing anything to help it|Many companies only [pay lip service to] diversity.||
+put all your eggs in one basket|phr||alles auf eine Karte setzen||to depend completely on one plan or thing|Don't [put all your eggs in one basket].||
+the icing on the cake|phr||das Tüpfelchen auf dem i|die Krönung|something that makes a good situation even better|Winning the award was [the icing on the cake].|the cherry on top|
+sit on the fence|phr||sich nicht festlegen|unentschlossen sein|to avoid choosing a side in a disagreement|You can't [sit on the fence] forever.|be undecided|
+take the plunge|phr||den Sprung wagen|es wagen|to decide to do something risky or important|They finally [took the plunge] and got married.|go for it|

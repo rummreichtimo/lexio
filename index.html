@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lexio – Englischer Wortschatz B1–C2</title>
+  <meta name="description" content="Erweitere deinen englischen Wortschatz von B1 bis C2: Lernpfad, Spaced Repetition, Hörübungen und Statistiken. Kostenlos, ohne Werbung, offline nutzbar.">
+  <meta name="theme-color" content="#f2f2f7">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lexio">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="modulepreload" href="js/main.js">
+  <link rel="preload" href="data/b1.txt" as="fetch" crossorigin>
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      var t = localStorage.getItem('lexio.theme');
+      if (t === 'light' || t === 'dark') {
+        document.documentElement.dataset.theme = t;
+        document.documentElement.dataset.lexioTheme = '1';
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/player.css">
+  <style>
+    .boot { min-height: 100dvh; display: grid; place-items: center; align-content: center; gap: 14px; }
+    .boot-logo { width: 72px; height: 72px; border-radius: 18px; background: linear-gradient(145deg, #7471f5, #4744c7); box-shadow: 0 10px 30px rgba(88, 86, 214, .35); animation: boot 1.2s ease-in-out infinite; }
+    .boot p { font: 700 1rem/1 ui-rounded, system-ui, sans-serif; color: rgba(60, 60, 67, .6); }
+    @keyframes boot { 50% { transform: scale(.94); } }
+  </style>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div class="boot" role="status" aria-live="polite">
+      <div class="boot-logo" aria-hidden="true"></div>
+      <p>Lexio lädt …</p>
+    </div>
+  </div>
+  <noscript><p style="padding:24px;text-align:center">Lexio benötigt JavaScript.</p></noscript>
+</body>
+</html>

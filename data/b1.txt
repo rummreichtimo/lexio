@@ -1,0 +1,264 @@
+// Lexio vocabulary – B1
+// english | pos | ipa | deutsch | alternativen (;) | definition | beispiel [Zielform] | synonyme (,) | antonyme (,)
+!level B1
+
+@everyday | Alltag & Zuhause | Wohnen, Einkaufen und der tägliche Ablauf.
+afford|v|əˈfɔːd|sich leisten|sich erlauben|to have enough money or time to buy or do something|We can't [afford] a new car this year.|pay for, manage|
+appliance|n|əˈplaɪəns|das Haushaltsgerät|das Gerät; das Elektrogerät|a machine used in the home, such as a fridge or a washing machine|The flat comes with all the usual kitchen [appliances].|device, machine|
+bargain|n|ˈbɑːɡɪn|das Schnäppchen|der günstige Kauf|something bought for much less than its usual price|At ten pounds, the jacket was a real [bargain].|good deal, steal|rip-off
+budget|n|ˈbʌdʒɪt|das Budget|der Etat; der Haushaltsplan|the amount of money you have available and a plan for how to spend it|We need to stay within our [budget] this month.|allowance, funds|
+chore|n|tʃɔː|die Hausarbeit|die lästige Pflicht; die Routineaufgabe|a routine task, especially an unpleasant one done at home|Doing the ironing is my least favourite [chore].|task, duty|
+clutter|n|ˈklʌtə|das Durcheinander|das Gerümpel; die Unordnung|a lot of things lying around in an untidy way|I need to clear the [clutter] off my desk before I can work.|mess, jumble|order
+convenient|adj|kənˈviːniənt|praktisch|günstig; bequem; passend|easy, useful or suitable for your plans|Is Tuesday a [convenient] time for you to meet?|handy, suitable|inconvenient
+errand|n|ˈerənd|die Besorgung|der Botengang; die Erledigung|a short trip to buy or deliver something or to do a small task|I have to run a few [errands] before lunch.|task, chore|
+household|n|ˈhaʊshəʊld|der Haushalt||all the people who live together in one house|Most [households] in the area own at least one car.|home, family|
+landlord|n|ˈlændlɔːd|der Vermieter|der Hausbesitzer|a person who rents out a house, room or flat to others|Our [landlord] has finally agreed to fix the heating.|owner, lessor|tenant
+tenant|n|ˈtenənt|der Mieter|die Mieterin|a person who pays rent to live in or use a building or land|The new [tenants] are moving in next week.|renter, occupant|landlord
+neighbourhood|n|ˈneɪbəhʊd|die Nachbarschaft|das Viertel; die Gegend|an area of a town and the people who live there|We live in a quiet [neighbourhood] near the park.|area, district|
+receipt|n|rɪˈsiːt|der Kassenbon|die Quittung; der Beleg|a piece of paper showing that you have paid for something|Keep the [receipt] in case you want to return it.|proof of purchase|
+refund|n|ˈriːfʌnd|die Rückerstattung|die Erstattung|money that is given back to you, for example when you return something|The shop gave me a full [refund] for the broken kettle.|reimbursement, repayment|
+replace|v|rɪˈpleɪs|ersetzen|austauschen|to put something new in the place of something old or broken|We had to [replace] the washing machine after ten years.|swap, substitute|keep
+spare|adj|speə|Ersatz-|übrig; frei; zusätzlich|kept as an extra one in case it is needed; not being used|Do you have a [spare] key I could borrow?|extra, additional|
+stain|n|steɪn|der Fleck||a dirty mark that is difficult to remove|There's a coffee [stain] on my new shirt.|mark, spot|
+tidy|adj|ˈtaɪdi|ordentlich|aufgeräumt|neat and arranged in an organised way|She always keeps her room [tidy].|neat, orderly|messy, untidy
+messy|adj|ˈmesi|unordentlich|chaotisch; schmutzig|untidy or dirty|The kitchen was [messy] after the party.|untidy, chaotic|tidy, neat
+leftovers|n|ˈleftəʊvəz|die Reste|die Essensreste|food that remains uneaten after a meal|We had the [leftovers] from Sunday's roast for lunch.|remains, scraps|
+crowded|adj|ˈkraʊdɪd|überfüllt|voll; gedrängt|full of people|The train was so [crowded] that I had to stand.|packed, busy|empty
+cosy|adj|ˈkəʊzi|gemütlich|behaglich|comfortable, warm and relaxing|They have a [cosy] little flat in the old town.|snug, comfortable|
+ordinary|adj|ˈɔːdnri|gewöhnlich|normal; alltäglich|not special or different in any way|It was just an [ordinary] day at the office.|normal, everyday|extraordinary, unusual
+queue|v|kjuː|Schlange stehen|anstehen|to wait in a line of people|We had to [queue] for an hour to get tickets.|line up, wait|
+rubbish|n|ˈrʌbɪʃ|der Müll|der Abfall; der Quatsch|things you throw away because they are no longer wanted|Could you take the [rubbish] out, please?|waste, garbage, trash|
+recycle|v|riːˈsaɪkl|recyceln|wiederverwerten|to treat things that have been used so that they can be used again|We [recycle] all our glass and paper.|reuse, reprocess|
+supply|n|səˈplaɪ|der Vorrat|die Versorgung; das Angebot|an amount of something available to be used|We keep a [supply] of candles in case of power cuts.|stock, store|demand
+stock up|pv||sich eindecken|Vorräte anlegen|to buy a large amount of something to use later|We [stocked up] on food before the holidays.|buy in, store up|
+second-hand|adj|ˌsekəndˈhænd|gebraucht|aus zweiter Hand|not new; owned by someone else before|She bought a [second-hand] bike for her son.|used, pre-owned|new, brand-new
+utilities|n|juːˈtɪlətiz|die Nebenkosten|die Versorgungsleistungen|services such as electricity, gas and water that people pay for|The rent is £800 a month, including [utilities].|services, amenities|
+deposit|n|dɪˈpɒzɪt|die Kaution|die Anzahlung; das Pfand|money you pay when you rent something, which you get back if nothing is damaged|We got our [deposit] back when we moved out.|down payment, security|
+
+@feelings | Gefühle & Persönlichkeit | Stimmungen beschreiben und Menschen charakterisieren.
+anxious|adj|ˈæŋkʃəs|besorgt|ängstlich; beunruhigt|worried and nervous about something that might happen|She was [anxious] about her exam results.|worried, nervous, uneasy|calm, relaxed
+ashamed|adj|əˈʃeɪmd|beschämt|sich schämen|feeling bad or guilty because of something you have done|He was [ashamed] of the way he had behaved.|guilty, embarrassed|proud
+confident|adj|ˈkɒnfɪdənt|selbstbewusst|zuversichtlich; selbstsicher|feeling sure about your abilities or that something will happen|I'm [confident] that we'll win the match.|self-assured, sure|insecure, doubtful
+disappointed|adj|ˌdɪsəˈpɔɪntɪd|enttäuscht||unhappy because something was not as good as you hoped|We were [disappointed] with the hotel.|let down, dissatisfied|pleased, satisfied
+embarrassed|adj|ɪmˈbærəst|verlegen|peinlich berührt|feeling shy, awkward or ashamed in front of other people|I was so [embarrassed] when I forgot her name.|awkward, self-conscious|
+frustrated|adj|frʌˈstreɪtɪd|frustriert|genervt|annoyed because you cannot do or achieve what you want|He got [frustrated] when the computer kept crashing.|annoyed, exasperated|satisfied
+grateful|adj|ˈɡreɪtfl|dankbar||feeling or showing thanks for something someone has done|I'm really [grateful] for all your help.|thankful, appreciative|ungrateful
+jealous|adj|ˈdʒeləs|eifersüchtig|neidisch|unhappy because someone has something you want, or afraid of losing someone's love|She was [jealous] of her sister's success.|envious, resentful|
+lonely|adj|ˈləʊnli|einsam||unhappy because you are alone or have no friends|He felt [lonely] after moving to a new city.|isolated, alone|
+relieved|adj|rɪˈliːvd|erleichtert||happy because something unpleasant has stopped or has not happened|I was [relieved] to hear that everyone was safe.|reassured, comforted|worried
+upset|adj|ʌpˈset|aufgebracht|traurig; verärgert; bestürzt|unhappy or worried because something unpleasant has happened|She was very [upset] when she lost her phone.|distressed, hurt|
+curious|adj|ˈkjʊəriəs|neugierig|wissbegierig|wanting to know or learn about something|Children are naturally [curious] about the world.|inquisitive, interested|indifferent
+generous|adj|ˈdʒenərəs|großzügig|freigebig|happy to give money, time or help to others|It was very [generous] of you to pay for dinner.|giving, kind|mean, stingy
+honest|adj|ˈɒnɪst|ehrlich|aufrichtig|telling the truth and not cheating or stealing|To be [honest], I didn't enjoy the film.|truthful, sincere|dishonest
+patient|adj|ˈpeɪʃnt|geduldig||able to wait calmly or accept problems without becoming annoyed|You need to be [patient] with young children.|tolerant, calm|impatient
+reliable|adj|rɪˈlaɪəbl|zuverlässig|verlässlich|able to be trusted to do what is expected|She's one of our most [reliable] employees.|dependable, trustworthy|unreliable
+rude|adj|ruːd|unhöflich|frech; grob|not polite; showing no respect for other people|It's [rude] to interrupt people when they're speaking.|impolite, disrespectful|polite
+selfish|adj|ˈselfɪʃ|egoistisch|selbstsüchtig|caring only about yourself and not about other people|It was [selfish] of him to take the last piece.|self-centred, egotistic|selfless, generous
+shy|adj|ʃaɪ|schüchtern|zurückhaltend|nervous and uncomfortable with other people, especially strangers|He was too [shy] to ask her to dance.|timid, reserved|outgoing, confident
+sensible|adj|ˈsensəbl|vernünftig|besonnen|able to make good judgements based on reason|That sounds like a [sensible] decision.|reasonable, wise|foolish
+sensitive|adj|ˈsensətɪv|sensibel|empfindlich; feinfühlig|easily upset by what people say or do; aware of other people's feelings|He's very [sensitive] about his weight.|touchy, delicate|insensitive
+stubborn|adj|ˈstʌbən|stur|dickköpfig|refusing to change your opinion or behaviour|My dad is too [stubborn] to admit he's wrong.|obstinate, headstrong|flexible
+ambitious|adj|æmˈbɪʃəs|ehrgeizig|ambitioniert|having a strong wish to be successful or powerful|She's an [ambitious] young lawyer.|driven, determined|unambitious
+cheerful|adj|ˈtʃɪəfl|fröhlich|heiter; gut gelaunt|happy and positive|He's always [cheerful], even on Monday mornings.|happy, upbeat|gloomy
+moody|adj|ˈmuːdi|launisch|schlecht gelaunt|changing mood often and quickly, often becoming unhappy or angry|Teenagers can be very [moody].|temperamental, grumpy|even-tempered
+proud|adj|praʊd|stolz||pleased about something you or someone close to you has done|Her parents are very [proud] of her.|pleased, satisfied|ashamed
+scared|adj|skeəd|verängstigt|ängstlich; erschrocken|frightened or afraid|I'm [scared] of spiders.|afraid, frightened|brave
+brave|adj|breɪv|mutig|tapfer|willing to do dangerous or difficult things without fear|It was very [brave] of you to tell the truth.|courageous, bold|cowardly
+mood|n|muːd|die Laune|die Stimmung|the way you feel at a particular time|She's in a really good [mood] today.|temper, frame of mind|
+enthusiastic|adj|ɪnˌθjuːziˈæstɪk|begeistert|enthusiastisch|showing a lot of interest and excitement|The students were very [enthusiastic] about the project.|eager, keen|indifferent
+fed up|adj|ˌfed ˈʌp|genervt|die Nase voll haben; es satthaben|annoyed or bored with something you have experienced for too long|I'm [fed up] with all this rain.|sick and tired, annoyed|
+furious|adj|ˈfjʊəriəs|wütend|stinksauer; rasend|extremely angry|She was [furious] when she found out.|livid, enraged|calm
+
+@work-study | Arbeit & Ausbildung | Job, Bewerbung, Studium und Prüfungen.
+apply|v|əˈplaɪ|sich bewerben|beantragen; anwenden|to make a formal request, usually in writing, for a job, a place at university, etc.|She [applied] for a job at the bank.|put in for, request|
+application|n|ˌæplɪˈkeɪʃn|die Bewerbung|der Antrag; die Anwendung|a formal written request for a job, a place at college, etc.|I've sent off ten job [applications].|request, submission|
+candidate|n|ˈkændɪdət|der Kandidat|der Bewerber; die Bewerberin|a person who applies for a job or is trying to be elected|There were over fifty [candidates] for the position.|applicant, contender|
+colleague|n|ˈkɒliːɡ|der Kollege|die Kollegin; der Mitarbeiter|a person you work with|I'm going for a drink with some [colleagues].|co-worker, associate|
+deadline|n|ˈdedlaɪn|die Frist|der Abgabetermin; der Stichtag|a time or day by which something must be done|The [deadline] for the essay is Friday.|time limit, due date|
+degree|n|dɪˈɡriː|der Abschluss|der Studienabschluss; der akademische Grad|a qualification given by a university after a course of study|She has a [degree] in economics.|qualification, diploma|
+employee|n|ɪmˈplɔɪiː|der Arbeitnehmer|der Angestellte; der Mitarbeiter|a person who is paid to work for someone else|The company has 200 [employees].|worker, staff member|employer
+employer|n|ɪmˈplɔɪə|der Arbeitgeber||a person or company that pays people to work for them|My [employer] pays for my travel costs.|boss, company|employee
+experience|n|ɪkˈspɪəriəns|die Erfahrung|die Berufserfahrung|knowledge or skill gained from doing a job or activity|Do you have any [experience] of working with children?|background, practice|inexperience
+interview|n|ˈɪntəvjuː|das Vorstellungsgespräch|das Interview|a formal meeting where someone is asked questions to see if they are suitable for a job|I've got a job [interview] tomorrow morning.|meeting, assessment|
+qualification|n|ˌkwɒlɪfɪˈkeɪʃn|die Qualifikation|der Abschluss; die Befähigung|an official record showing that you have finished a course or have certain skills|You need a teaching [qualification] for this job.|certificate, credential|
+salary|n|ˈsæləri|das Gehalt||a fixed amount of money paid to someone each year for their work|She earns a good [salary].|pay, income|
+wage|n|weɪdʒ|der Lohn||money paid every week or hour for work|The minimum [wage] was raised last year.|pay, earnings|
+skill|n|skɪl|die Fähigkeit|die Fertigkeit; das Können|an ability to do something well, usually gained through training|Good communication [skills] are essential.|ability, talent|
+task|n|tɑːsk|die Aufgabe|der Auftrag|a piece of work that has to be done|My first [task] was to answer the phone.|job, assignment|
+training|n|ˈtreɪnɪŋ|die Ausbildung|die Schulung; das Training|the process of learning the skills needed for a job|All new staff receive two weeks of [training].|instruction, coaching|
+internship|n|ˈɪntɜːnʃɪp|das Praktikum||a period of work, often unpaid, to gain experience in a job|He did a three-month [internship] at a law firm.|placement, traineeship|
+promotion|n|prəˈməʊʃn|die Beförderung|die Werbung; die Förderung|a move to a more important job or position|She got a [promotion] after only a year.|advancement, upgrade|demotion
+resign|v|rɪˈzaɪn|kündigen|zurücktreten|to officially leave your job|He [resigned] after a disagreement with his boss.|quit, step down|
+retire|v|rɪˈtaɪə|in Rente gehen|in den Ruhestand gehen|to stop working because you have reached a certain age|My father [retired] at the age of 65.|stop working|
+unemployed|adj|ˌʌnɪmˈplɔɪd|arbeitslos|erwerbslos|without a paid job|He's been [unemployed] for six months.|jobless, out of work|employed
+lecture|n|ˈlektʃə|die Vorlesung|der Vortrag|a talk given to a group of people, especially students, to teach them about a subject|I have a [lecture] on history at nine.|talk, presentation|
+term|n|tɜːm|das Semester|das Trimester; die Amtszeit|one of the periods into which a school or university year is divided|The summer [term] starts in April.|semester, session|
+assignment|n|əˈsaɪnmənt|die Hausarbeit|die Aufgabe; der Auftrag|a piece of work given to someone as part of their studies or job|I have to hand in my [assignment] by Monday.|task, project|
+revise|v|rɪˈvaɪz|lernen (für eine Prüfung)|wiederholen; überarbeiten|to study again something you have already learned, before an exam|I need to [revise] for my maths exam.|review, study|
+fail|v|feɪl|durchfallen|scheitern; versagen|to not pass a test or exam; to not succeed|He [failed] his driving test twice.|flunk|pass, succeed
+achieve|v|əˈtʃiːv|erreichen|erzielen; schaffen|to succeed in doing something good, usually with effort|She [achieved] her goal of running a marathon.|accomplish, attain|
+career|n|kəˈrɪə|die Laufbahn|die Karriere; der Werdegang|the series of jobs a person has in a particular area of work|He had a long [career] in teaching.|profession, occupation|
+shift|n|ʃɪft|die Schicht||a period of work time in a factory, hospital, etc.|She works the night [shift] at the hospital.|turn, stint|
+staff|n|stɑːf|das Personal|die Belegschaft; die Mitarbeiter|the people who work for an organisation|All [staff] must wear a name badge.|employees, workforce|
+part-time|adj|ˌpɑːt ˈtaɪm|Teilzeit-|in Teilzeit|for only part of the usual working day or week|She has a [part-time] job in a café.||full-time
+department|n|dɪˈpɑːtmənt|die Abteilung|der Fachbereich|a section of a large organisation such as a company or university|He works in the marketing [department].|division, section|
+
+@travel | Reisen & Freizeit | Unterwegs sein, planen und erleben.
+accommodation|n|əˌkɒməˈdeɪʃn|die Unterkunft||a place to live or stay|The price includes flights and [accommodation].|lodging, housing|
+abroad|adv|əˈbrɔːd|im Ausland|ins Ausland|in or to a foreign country|She's studying [abroad] this year.|overseas|at home
+arrival|n|əˈraɪvl|die Ankunft||the act of reaching a place|Our [arrival] was delayed by fog.|coming, landing|departure
+departure|n|dɪˈpɑːtʃə|die Abfahrt|der Abflug; die Abreise|the act of leaving a place|Check the [departure] times on the board.|leaving, exit|arrival
+book|v|bʊk|buchen|reservieren|to arrange to have a seat, room or ticket at a particular time|We've [booked] a table for eight o'clock.|reserve|cancel
+cancel|v|ˈkænsl|absagen|stornieren|to decide that an arranged event will not happen|Our flight was [cancelled] because of the storm.|call off, scrap|book
+delay|n|dɪˈleɪ|die Verspätung|die Verzögerung|a period of time by which something is late|There was a two-hour [delay] at the airport.|hold-up, wait|
+destination|n|ˌdestɪˈneɪʃn|das Reiseziel|der Zielort; das Ziel|the place someone is travelling to|Spain is a popular holiday [destination].|goal, end point|origin
+journey|n|ˈdʒɜːni|die Reise|die Fahrt|an act of travelling from one place to another|The [journey] to work takes an hour.|trip, voyage|
+luggage|n|ˈlʌɡɪdʒ|das Gepäck||the bags and cases you take with you when travelling|How much [luggage] are you allowed on the plane?|baggage, bags|
+sightseeing|n|ˈsaɪtsiːɪŋ|die Besichtigung|das Sightseeing|visiting interesting places as a tourist|We spent the day [sightseeing] in Rome.|touring|
+souvenir|n|ˌsuːvəˈnɪə|das Andenken|das Souvenir|something you buy to remind you of a place you have visited|I bought a mug as a [souvenir].|keepsake, memento|
+excursion|n|ɪkˈskɜːʃn|der Ausflug||a short trip for pleasure, usually made by a group|We went on an [excursion] to the castle.|trip, outing|
+reservation|n|ˌrezəˈveɪʃn|die Reservierung|die Buchung; der Vorbehalt|an arrangement to keep a seat, room, etc. for someone|I'd like to make a [reservation] for two nights.|booking|
+scenery|n|ˈsiːnəri|die Landschaft|die Kulisse|the natural features of an area, such as mountains and forests|The [scenery] in Scotland is breathtaking.|landscape, view|
+fare|n|feə|der Fahrpreis|das Fahrgeld|the money you pay to travel by bus, train, plane, etc.|Bus [fares] have gone up again.|fee, price|
+platform|n|ˈplætfɔːm|der Bahnsteig|das Gleis; die Plattform|the area next to the track at a railway station|The train leaves from [platform] 4.||
+passenger|n|ˈpæsɪndʒə|der Fahrgast|der Passagier|a person travelling in a vehicle who is not driving it|All [passengers] must wear seat belts.|traveller, rider|driver
+customs|n|ˈkʌstəmz|der Zoll||the place at a border where bags are checked|We were stopped at [customs] for an hour.||
+explore|v|ɪkˈsplɔː|erkunden|erforschen|to travel around a place to learn about it|We spent a week [exploring] the coast.|discover, investigate|
+pack|v|pæk|packen|einpacken|to put things into a bag or case for a trip|Have you [packed] your suitcase yet?|load|unpack
+view|n|vjuː|die Aussicht|der Blick; die Ansicht|what you can see from a particular place|The hotel room had a wonderful [view] of the sea.|outlook, panorama|
+recommend|v|ˌrekəˈmend|empfehlen||to suggest that someone or something would be good or suitable|Can you [recommend] a good restaurant?|suggest, advise|
+local|adj|ˈləʊkl|örtlich|einheimisch; lokal|relating to the area where you live or are visiting|We tried some of the [local] dishes.|regional, native|foreign
+remote|adj|rɪˈməʊt|abgelegen|entlegen|far away from towns and other people|They stayed in a [remote] village in the mountains.|isolated, distant|central
+check in|pv||einchecken|sich anmelden|to arrive at a hotel or airport and report that you are there|We [checked in] at the hotel at three.|register|check out
+set off|pv||aufbrechen|losfahren; sich auf den Weg machen|to start a journey|We [set off] early to avoid the traffic.|leave, depart|
+jet lag|n|ˈdʒet læɡ|der Jetlag||tiredness after a long flight across time zones|I'm still suffering from [jet lag].||
+hike|n|haɪk|die Wanderung||a long walk in the countryside|We went for a [hike] in the hills.|walk, trek|
+crowd|n|kraʊd|die Menschenmenge|die Menge; das Gedränge|a large group of people in one place|A huge [crowd] gathered in the square.|throng, mass|
+
+@health | Gesundheit & Körper | Beschwerden, Behandlung und Lebensstil.
+ache|n|eɪk|der Schmerz|die Schmerzen|a continuous pain that is not strong|I've got a terrible [ache] in my back.|pain, soreness|
+appointment|n|əˈpɔɪntmənt|der Termin|die Verabredung|an arrangement to meet someone at a particular time|I have a doctor's [appointment] at ten.|meeting, booking|
+bandage|n|ˈbændɪdʒ|der Verband|die Binde|a long piece of cloth for wrapping around an injury|The nurse put a [bandage] on my knee.|dressing|
+cure|n|kjʊə|das Heilmittel|die Heilung|a medicine or treatment that makes an illness go away|There is still no [cure] for the common cold.|remedy, treatment|
+diet|n|ˈdaɪət|die Ernährung|die Diät|the food that a person usually eats|A healthy [diet] includes lots of fruit and vegetables.|nutrition, food|
+fit|adj|fɪt|fit|in Form; gesund|healthy and strong, especially because of exercise|She keeps [fit] by swimming every day.|healthy, in shape|unfit
+injury|n|ˈɪndʒəri|die Verletzung||physical harm or damage to someone's body|He missed the game because of a knee [injury].|wound, harm|
+pill|n|pɪl|die Tablette|die Pille|a small round piece of medicine that you swallow|Take two [pills] after every meal.|tablet, capsule|
+prescription|n|prɪˈskrɪpʃn|das Rezept|die Verordnung|a doctor's written instruction for medicine|You can only get this medicine on [prescription].||
+recover|v|rɪˈkʌvə|sich erholen|genesen; wiedererlangen|to become healthy again after an illness or injury|It took her weeks to [recover] from the flu.|get better, heal|deteriorate
+symptom|n|ˈsɪmptəm|das Symptom|das Anzeichen|a sign of an illness|Common [symptoms] include fever and a cough.|sign, indication|
+treatment|n|ˈtriːtmənt|die Behandlung|die Therapie|medical care given to a patient|She's receiving [treatment] for a back problem.|therapy, care|
+sore|adj|sɔː|wund|schmerzhaft|painful, especially when touched|I've got a [sore] throat.|painful, tender|
+swollen|adj|ˈswəʊlən|geschwollen||larger than normal, often because of an injury|His ankle was badly [swollen].|puffy, inflamed|
+dizzy|adj|ˈdɪzi|schwindelig||feeling as if everything is spinning and you might fall|I felt [dizzy] when I stood up too quickly.|light-headed, giddy|
+exhausted|adj|ɪɡˈzɔːstɪd|erschöpft|todmüde|extremely tired|I was [exhausted] after the long walk.|worn out, drained|energetic
+pregnant|adj|ˈpreɡnənt|schwanger||having a baby developing inside the body|She's six months [pregnant].|expecting|
+allergic|adj|əˈlɜːdʒɪk|allergisch||having an allergy to something|I'm [allergic] to cats.|sensitive|
+infection|n|ɪnˈfekʃn|die Infektion|die Entzündung|a disease caused by bacteria or a virus|She has an ear [infection].||
+surgery|n|ˈsɜːdʒəri|die Operation|der chirurgische Eingriff; die Arztpraxis|medical treatment in which a doctor cuts open the body|He needed [surgery] on his shoulder.|operation|
+emergency|n|iˈmɜːdʒənsi|der Notfall||a sudden serious situation that needs immediate action|In an [emergency], call 112.|crisis|
+heal|v|hiːl|heilen|verheilen|to become healthy again, or to make a wound healthy again|The cut [healed] quickly.|cure, mend|
+stress|n|stres|der Stress|die Belastung|great worry caused by a difficult situation|She's been under a lot of [stress] at work.|pressure, strain|
+habit|n|ˈhæbɪt|die Gewohnheit|die Angewohnheit|something you do often and regularly, often without thinking|Smoking is a bad [habit].|routine, custom|
+lifestyle|n|ˈlaɪfstaɪl|der Lebensstil|die Lebensweise|the way someone lives|A healthy [lifestyle] can prevent many diseases.|way of life|
+overweight|adj|ˌəʊvəˈweɪt|übergewichtig||heavier than is healthy|Being [overweight] increases the risk of heart disease.|heavy, obese|underweight
+painful|adj|ˈpeɪnfl|schmerzhaft|schmerzlich|causing pain|The injection wasn't [painful] at all.|sore, agonising|painless
+sneeze|v|sniːz|niesen||to suddenly force air out through your nose and mouth|The dust made me [sneeze].||
+faint|v|feɪnt|ohnmächtig werden|in Ohnmacht fallen|to become unconscious for a short time|He [fainted] at the sight of blood.|pass out, black out|come round
+check-up|n|ˈtʃek ʌp|die Vorsorgeuntersuchung|die Kontrolluntersuchung|a general medical examination to see if you are healthy|You should have a [check-up] once a year.|examination, medical|
+
+@communication | Kommunikation & Meinung | Gespräche führen, zustimmen und widersprechen.
+admit|v|ədˈmɪt|zugeben|eingestehen|to agree that something is true, especially something bad|He [admitted] that he had made a mistake.|confess, acknowledge|deny
+argue|v|ˈɑːɡjuː|streiten|argumentieren; behaupten|to speak angrily to someone because you disagree|My brothers are always [arguing].|quarrel, bicker|
+complain|v|kəmˈpleɪn|sich beschweren|klagen|to say that you are not satisfied with something|We [complained] to the manager about the noise.|grumble, protest|praise
+convince|v|kənˈvɪns|überzeugen||to make someone believe that something is true|She [convinced] me that she was right.|assure, satisfy|
+persuade|v|pəˈsweɪd|überreden|überzeugen|to make someone agree to do something by giving reasons|I [persuaded] him to come to the party.|talk into, coax|dissuade
+deny|v|dɪˈnaɪ|leugnen|bestreiten; abstreiten|to say that something is not true|He [denied] stealing the money.|refute, contradict|admit
+discuss|v|dɪˈskʌs|besprechen|diskutieren|to talk about something with other people|We need to [discuss] the plan in more detail.|talk about, debate|
+gossip|n|ˈɡɒsɪp|der Klatsch|der Tratsch|talk about other people's private lives, often unkind or untrue|Don't believe all the [gossip] you hear.|tittle-tattle, hearsay|
+rumour|n|ˈruːmə|das Gerücht||a story that may or may not be true and is passed from person to person|There's a [rumour] that the company is closing.|hearsay, whisper|fact
+mention|v|ˈmenʃn|erwähnen||to speak or write about something briefly|She didn't [mention] that she was leaving.|refer to, note|
+opinion|n|əˈpɪnjən|die Meinung|die Ansicht|what you think about something|In my [opinion], the film was too long.|view, belief|
+point of view|exp||der Standpunkt|die Sichtweise|a particular way of thinking about a situation|Try to see it from my [point of view].|perspective, viewpoint|
+disagree|v|ˌdɪsəˈɡriː|anderer Meinung sein|nicht übereinstimmen; widersprechen|to have a different opinion from someone|I [disagree] with you about this.|differ, object|agree
+apologise|v|əˈpɒlədʒaɪz|sich entschuldigen||to say that you are sorry for something|You should [apologise] to your sister.|say sorry|
+interrupt|v|ˌɪntəˈrʌpt|unterbrechen||to stop someone speaking by saying something yourself|Please don't [interrupt] me while I'm talking.|cut in, break in|
+pronounce|v|prəˈnaʊns|aussprechen||to make the sound of a word or letter in a particular way|How do you [pronounce] your surname?|say, articulate|
+suggest|v|səˈdʒest|vorschlagen|nahelegen|to mention an idea or plan for others to consider|I [suggest] we take a short break.|propose, put forward|
+warn|v|wɔːn|warnen||to tell someone about a possible danger or problem|They [warned] us about the icy roads.|caution, alert|
+whisper|v|ˈwɪspə|flüstern||to speak very quietly using your breath|She [whispered] something in his ear.|murmur|shout
+exaggerate|v|ɪɡˈzædʒəreɪt|übertreiben||to describe something as bigger or more important than it really is|Don't [exaggerate] – it wasn't that bad!|overstate, inflate|understate, play down
+misunderstand|v|ˌmɪsʌndəˈstænd|missverstehen||to understand something wrongly|I think you [misunderstood] what I said.|misinterpret, misread|
+reply|v|rɪˈplaɪ|antworten|erwidern|to answer someone|She didn't [reply] to my email.|respond, answer|
+announce|v|əˈnaʊns|ankündigen|bekannt geben; verkünden|to tell people something officially|They [announced] their engagement last week.|declare, proclaim|
+comment|n|ˈkɒment|der Kommentar|die Bemerkung|something you say or write that expresses your opinion|He made a few [comments] about my work.|remark, observation|
+insist|v|ɪnˈsɪst|darauf bestehen|beharren|to say firmly that something must happen or is true|She [insisted] on paying for the meal.|demand, maintain|
+encourage|v|ɪnˈkʌrɪdʒ|ermutigen|fördern|to give someone support and confidence to do something|My teacher [encouraged] me to apply.|motivate, inspire|discourage
+blame|v|bleɪm|die Schuld geben|beschuldigen; verantwortlich machen|to say that someone is responsible for something bad|Don't [blame] me – it wasn't my fault!|accuse, hold responsible|
+gesture|n|ˈdʒestʃə|die Geste|die Gebärde|a movement of the hands or head that expresses something|He made a rude [gesture] at the driver.|signal, sign|
+tone|n|təʊn|der Ton|der Tonfall|the quality of someone's voice that shows how they feel|I didn't like the [tone] of his email.|manner, voice|
+reveal|v|rɪˈviːl|enthüllen|verraten; offenbaren|to make known something that was secret or surprising|She refused to [reveal] the name of her source.|disclose, divulge|conceal, hide
+
+@actions | Handeln & Entscheiden | Häufige Verben und Nomen für Pläne, Probleme und Ergebnisse.
+avoid|v|əˈvɔɪd|vermeiden|ausweichen; meiden|to stay away from someone or something, or to prevent something from happening|Try to [avoid] driving in the rush hour.|steer clear of, evade|face
+attempt|n|əˈtempt|der Versuch||an effort to do something difficult|He passed his test at the first [attempt].|try, effort|
+decrease|v|dɪˈkriːs|abnehmen|sinken; verringern|to become or make something smaller in amount|The number of visitors has [decreased] this year.|decline, drop|increase
+consider|v|kənˈsɪdə|in Betracht ziehen|erwägen; nachdenken über|to think carefully about something before deciding|We're [considering] moving to Berlin.|think about, contemplate|ignore
+deal with|pv||sich kümmern um|umgehen mit; bewältigen|to take action to solve a problem or do a task|Who is going to [deal with] the complaints?|handle, tackle|
+estimate|v|ˈestɪmeɪt|schätzen|veranschlagen|to guess the size, value or cost of something|They [estimated] the cost at around £5,000.|guess, calculate|
+expect|v|ɪkˈspekt|erwarten|rechnen mit|to think that something will happen|I [expect] it will rain later.|anticipate, assume|
+ignore|v|ɪɡˈnɔː|ignorieren|nicht beachten|to pay no attention to something or someone|She [ignored] my advice.|disregard, overlook|notice
+improve|v|ɪmˈpruːv|verbessern|sich verbessern|to make something better or to become better|Your English has [improved] a lot.|enhance, get better|worsen
+intend|v|ɪnˈtend|beabsichtigen|vorhaben|to have a plan in your mind to do something|I [intend] to finish the report today.|plan, mean|
+manage|v|ˈmænɪdʒ|schaffen|bewältigen; leiten|to succeed in doing something difficult|Did you [manage] to find a parking space?|succeed, cope|fail
+prevent|v|prɪˈvent|verhindern|vorbeugen|to stop something from happening|Wearing a helmet can [prevent] serious injuries.|stop, avert|allow, cause
+reduce|v|rɪˈdjuːs|reduzieren|verringern; senken|to make something smaller in size, amount or price|We need to [reduce] our energy use.|cut, lower|increase
+refuse|v|rɪˈfjuːz|sich weigern|ablehnen; verweigern|to say you will not do or accept something|He [refused] to answer the question.|decline, reject|accept, agree
+regret|v|rɪˈɡret|bereuen|bedauern|to feel sorry about something you did or did not do|I [regret] not studying harder at school.|be sorry about, rue|
+rely on|pv||sich verlassen auf|angewiesen sein auf|to need or trust someone or something|You can always [rely on] her to help.|depend on, count on|
+remind|v|rɪˈmaɪnd|erinnern|ermahnen|to make someone remember something|[Remind] me to call my mother tonight.|prompt, jog someone's memory|
+solve|v|sɒlv|lösen||to find an answer to a problem|The police are trying to [solve] the crime.|resolve, work out|
+succeed|v|səkˈsiːd|Erfolg haben|gelingen|to achieve what you wanted or tried to do|She [succeeded] in passing the exam.|triumph, make it|fail
+support|v|səˈpɔːt|unterstützen|stützen; befürworten|to help or encourage someone or something|My family [supported] me during the difficult times.|back, help|oppose
+waste|v|weɪst|verschwenden|vergeuden|to use more of something than necessary or use it badly|Don't [waste] your money on that.|squander, throw away|save
+cope|v|kəʊp|zurechtkommen|bewältigen|to deal successfully with a difficult situation|How do you [cope] with so much stress?|manage, get by|
+force|v|fɔːs|zwingen||to make someone do something they do not want to do|Nobody [forced] you to come.|compel, make|
+hesitate|v|ˈhezɪteɪt|zögern||to pause before doing or saying something because you are uncertain|Don't [hesitate] to call if you need help.|pause, waver|
+postpone|v|pəˈspəʊn|verschieben|aufschieben|to change an event to a later time|The match was [postponed] because of the rain.|delay, put off|bring forward
+risk|n|rɪsk|das Risiko|die Gefahr|the possibility of something bad happening|There's a [risk] that the plan won't work.|danger, chance|safety
+effort|n|ˈefət|die Mühe|die Anstrengung|physical or mental energy needed to do something|It took a lot of [effort] to finish on time.|work, exertion|
+progress|n|ˈprəʊɡres|der Fortschritt|die Fortschritte|movement towards achieving something|We've made good [progress] this week.|advance, development|
+solution|n|səˈluːʃn|die Lösung||a way to solve a problem|We need to find a [solution] quickly.|answer, fix|problem
+purpose|n|ˈpɜːpəs|der Zweck|die Absicht; das Ziel|the reason why something is done or exists|What is the [purpose] of your visit?|aim, goal|
+
+@phrasal-b1 | Phrasal Verbs (Basis) | Unverzichtbare Verbverbindungen für den Alltag.
+bring up|pv||großziehen|ansprechen; erziehen|to care for a child until it is an adult; to mention a subject|She was [brought up] by her grandparents.|raise, rear|
+carry on|pv||weitermachen|fortfahren|to continue doing something|[Carry on] with your work while I make a call.|continue, keep going|stop
+come across|pv||zufällig finden|stoßen auf; zufällig treffen|to find or meet something or someone by chance|I [came across] some old photos in the attic.|stumble upon, encounter|
+figure out|pv||herausfinden|verstehen; ausknobeln|to understand or solve something by thinking|I can't [figure out] how this machine works.|work out, solve|
+find out|pv||erfahren|herausbekommen|to get information about something|Did you [find out] what time the film starts?|discover, learn|
+get on with|pv||sich verstehen mit|auskommen mit|to have a friendly relationship with someone|I [get on with] my colleagues really well.|get along with|
+give up|pv||aufgeben|aufhören mit|to stop doing something, or to stop trying|He [gave up] smoking last year.|quit, stop|keep on
+look after|pv||sich kümmern um|aufpassen auf|to take care of someone or something|Can you [look after] the kids this evening?|take care of, mind|neglect
+look forward to|pv||sich freuen auf||to feel happy about something that is going to happen|I'm really [looking forward to] the holidays.|anticipate|dread
+look up|pv||nachschlagen|nachsehen|to search for information in a book or online|[Look up] any words you don't know.|check, search for|
+make up|pv||erfinden|sich ausdenken; sich versöhnen|to invent a story or excuse|He [made up] an excuse for being late.|invent, fabricate|
+pick up|pv||abholen|aufheben; aufschnappen|to collect someone or something from a place|Can you [pick up] the kids from school?|collect, fetch|drop off
+put off|pv||aufschieben|hinauszögern|to delay doing something|Stop [putting off] your homework!|delay, defer|
+run out of|pv||ausgehen (Vorrat)|nicht mehr haben; knapp werden|to use all of something so that none is left|We've [run out of] milk.|use up, exhaust|
+set up|pv||gründen|einrichten; aufbauen|to start a business or organisation; to prepare equipment|She [set up] her own company in 2015.|establish, found|
+show up|pv||auftauchen|erscheinen|to arrive somewhere, especially unexpectedly or late|He [showed up] an hour late.|turn up, appear|
+take off|pv||abheben|starten; ausziehen|to leave the ground and begin to fly|The plane [took off] on time.|depart, lift off|land
+turn down|pv||ablehnen|leiser stellen|to refuse an offer or request|She [turned down] the job offer.|reject, decline|accept
+work out|pv||trainieren|herausfinden; klappen|to do physical exercise; to find a solution|I [work out] at the gym three times a week.|exercise, train|
+break down|pv||eine Panne haben|zusammenbrechen; kaputtgehen|to stop working (of a machine or vehicle)|Our car [broke down] on the motorway.|fail, stop working|
+call off|pv||absagen|abblasen|to cancel an event|The concert was [called off] due to bad weather.|cancel, scrap|
+fill in|pv||ausfüllen||to write information in the spaces on a form|Please [fill in] this form.|complete|
+get over|pv||hinwegkommen über|sich erholen von; überwinden|to recover from an illness or something upsetting|It took him months to [get over] the break-up.|recover from, overcome|
+go on|pv||vor sich gehen|passieren; weitermachen|to happen; to continue|What's [going on] here?|happen, continue|
+hand in|pv||abgeben|einreichen|to give something to a person in authority|Please [hand in] your essays by Friday.|submit, turn in|
+keep up with|pv||mithalten mit|Schritt halten mit|to move or progress at the same speed as someone or something|It's hard to [keep up with] all the changes.|keep pace with|fall behind
+point out|pv||hinweisen auf|aufmerksam machen auf|to tell someone about a fact or mistake|She [pointed out] that the shop was closed on Sundays.|indicate, mention|
+put up with|pv||ertragen|sich gefallen lassen; hinnehmen|to accept something unpleasant without complaining|I can't [put up with] this noise any longer.|tolerate, endure|
+take up|pv||anfangen (Hobby)|aufnehmen; Platz einnehmen|to start doing a new activity|He's [taken up] tennis.|start, begin|give up
+turn up|pv||erscheinen|auftauchen; lauter stellen|to arrive or appear somewhere|Only ten people [turned up] for the meeting.|show up, arrive|

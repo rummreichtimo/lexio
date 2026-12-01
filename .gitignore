@@ -1,0 +1,3 @@
+# Local tooling and the claude.ai embed entry (not part of the hosted app)
+.claude/
+lexio-app.html

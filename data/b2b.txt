@@ -1,0 +1,184 @@
+// Lexio vocabulary – B2 (part 2)
+!level B2
+
+@society | Gesellschaft & Politik | Politik, Wahlen und gesellschaftliche Themen.
+election|n|ɪˈlekʃn|die Wahl||a process in which people vote to choose a leader or party|The next general [election] is in May.|vote, ballot|
+campaign|n|kæmˈpeɪn|die Kampagne|der Wahlkampf; der Feldzug|a series of planned activities to achieve a political or social aim|She led a successful [campaign] against the new road.|drive, crusade|
+policy|n|ˈpɒləsi|die Politik|die Richtlinie; der Grundsatz|a plan of action agreed by a government, party or organisation|The government has changed its [policy] on immigration.|strategy, approach|
+citizen|n|ˈsɪtɪzn|der Bürger|die Bürgerin; der Staatsbürger|a person who has the legal right to belong to a country|She became a British [citizen] last year.|national, resident|
+democracy|n|dɪˈmɒkrəsi|die Demokratie||a system of government in which people choose their leaders by voting|Free elections are essential to [democracy].||dictatorship
+protest|n|ˈprəʊtest|der Protest|die Demonstration|a public event at which people show strong disagreement|Thousands joined the [protest] against the war.|demonstration, rally|
+immigration|n|ˌɪmɪˈɡreɪʃn|die Einwanderung|die Immigration|the process of coming to live permanently in a foreign country|[Immigration] is a key issue in the election.||emigration
+refugee|n|ˌrefjuˈdʒiː|der Flüchtling|der Geflüchtete|a person forced to leave their country because of war, danger or persecution|The camp houses thousands of [refugees].|asylum seeker, exile|
+equality|n|iˈkwɒləti|die Gleichberechtigung|die Gleichheit|the fact of being equal in rights, status and opportunities|They are fighting for gender [equality].|fairness, parity|inequality
+discrimination|n|dɪˌskrɪmɪˈneɪʃn|die Diskriminierung|die Benachteiligung|treating a person or group unfairly because of their race, sex, age, etc.|Age [discrimination] at work is illegal.|prejudice, bias|
+minority|n|maɪˈnɒrəti|die Minderheit||a small part of a group; a group that is different from the rest of the population|Only a [minority] of students supported the plan.||majority
+majority|n|məˈdʒɒrəti|die Mehrheit||the larger number or part of something|The [majority] of people voted in favour.|most, bulk|minority
+taxpayer|n|ˈtækspeɪə|der Steuerzahler|die Steuerzahlerin|a person who pays tax|The project was funded with [taxpayers'] money.||
+welfare|n|ˈwelfeə|die Sozialhilfe|das Wohlergehen; die Fürsorge|help given by the state to people in need; health and happiness|Cuts to [welfare] have hit the poorest families.|social security, well-being|
+unemployment|n|ˌʌnɪmˈplɔɪmənt|die Arbeitslosigkeit||the state of not having a job; the number of people without jobs|[Unemployment] has fallen to 4%.|joblessness|employment
+population|n|ˌpɒpjuˈleɪʃn|die Bevölkerung|die Einwohnerzahl|all the people living in a particular place|The city has a [population] of two million.|inhabitants|
+ageing|adj|ˈeɪdʒɪŋ|alternd|überaltert|becoming older|Europe has an [ageing] population.|growing older|
+housing|n|ˈhaʊzɪŋ|der Wohnraum|die Wohnungen; das Wohnungswesen|buildings for people to live in|There's a shortage of affordable [housing].|homes, accommodation|
+homeless|adj|ˈhəʊmləs|obdachlos|wohnungslos|having no place to live|The charity provides food for [homeless] people.|without a home|
+issue|n|ˈɪʃuː|das Thema|die Frage; das Problem; die Ausgabe|an important topic or problem that people discuss|Climate change is a global [issue].|matter, concern|
+reform|n|rɪˈfɔːm|die Reform|die Neuordnung|a change made to improve a system or organisation|The government promised major [reforms] to education.|improvement, overhaul|
+parliament|n|ˈpɑːləmənt|das Parlament||the group of elected people who make the laws of a country|The new law was passed by [parliament].|legislature, assembly|
+opposition|n|ˌɒpəˈzɪʃn|die Opposition|der Widerstand|the main political parties not in power; strong disagreement|The [opposition] criticised the budget.|resistance|support
+elect|v|ɪˈlekt|wählen|ernennen|to choose someone for a position by voting|She was [elected] mayor in 2020.|vote in, choose|
+debate|n|dɪˈbeɪt|die Debatte|die Diskussion|a formal discussion in which people express different opinions|There was a heated [debate] about the new law.|discussion, dispute|
+human rights|n|ˌhjuːmən ˈraɪts|die Menschenrechte||the basic rights that every person should have, such as freedom and justice|The organisation campaigns for [human rights].|civil liberties|
+freedom of speech|n|ˌfriːdəm əv ˈspiːtʃ|die Meinungsfreiheit|die Redefreiheit|the right to say what you think without being punished|[Freedom of speech] is protected by the constitution.|free speech|censorship
+corruption|n|kəˈrʌpʃn|die Korruption|die Bestechlichkeit|dishonest or illegal behaviour by people in power|The minister resigned after accusations of [corruption].|bribery, dishonesty|integrity
+diversity|n|daɪˈvɜːsəti|die Vielfalt|die Diversität|a range of many different people or things|The city is famous for its cultural [diversity].|variety, multiculturalism|uniformity
+generation|n|ˌdʒenəˈreɪʃn|die Generation||all the people born at about the same time|The younger [generation] uses social media differently.|age group|
+volunteer|n|ˌvɒlənˈtɪə|der Freiwillige|der Ehrenamtliche|a person who does a job without being paid|The festival is run entirely by [volunteers].|helper|
+community|n|kəˈmjuːnəti|die Gemeinschaft|die Gemeinde|the people living in one area, or a group with shared interests|The new centre will benefit the whole [community].|society, neighbourhood|
+inequality|n|ˌɪnɪˈkwɒləti|die Ungleichheit||an unfair situation in which some people have more opportunities or money than others|Income [inequality] has grown in recent years.|disparity, imbalance|equality
+privilege|n|ˈprɪvəlɪdʒ|das Privileg|das Vorrecht; die Ehre|a special right or advantage that only some people have|Education should be a right, not a [privilege].|advantage, entitlement|
+globalisation|n|ˌɡləʊbəlaɪˈzeɪʃn|die Globalisierung||the process by which businesses and cultures around the world become more connected|[Globalisation] has created both winners and losers.||
+public opinion|n|ˌpʌblɪk əˈpɪnjən|die öffentliche Meinung||the opinions held by most people in a society|[Public opinion] has turned against the war.||
+ban|v|bæn|verbieten||to officially say that something is not allowed|Smoking has been [banned] in all restaurants.|prohibit, forbid|allow, permit
+regulation|n|ˌreɡjuˈleɪʃn|die Vorschrift|die Regelung; die Regulierung|an official rule made by a government or organisation|New safety [regulations] come into force next month.|rule, directive|
+minister|n|ˈmɪnɪstə|der Minister|die Ministerin; der Pfarrer|a member of the government in charge of a particular area|The health [minister] announced new measures.|secretary|
+mayor|n|meə|der Bürgermeister|die Bürgermeisterin|the person elected to lead a town or city|The [mayor] opened the new library.||
+poll|n|pəʊl|die Umfrage|die Wahl; die Abstimmung|a survey of public opinion, or the process of voting|The latest [poll] puts the Greens in second place.|survey, ballot|
+abolish|v|əˈbɒlɪʃ|abschaffen||to officially end a law, system or institution|The death penalty was [abolished] in 1965.|scrap, eliminate|establish
+integration|n|ˌɪntɪˈɡreɪʃn|die Integration|die Eingliederung|the process of becoming part of a group or society|Language classes help the [integration] of newcomers.|inclusion, assimilation|segregation
+prejudice|n|ˈpredʒədɪs|das Vorurteil|die Voreingenommenheit|an unfair opinion about someone formed without knowing much about them|We must fight racial [prejudice].|bias, bigotry|tolerance
+tackle|v|ˈtækl|angehen|in Angriff nehmen; anpacken|to make a determined effort to deal with a difficult problem|The government must [tackle] youth unemployment.|address, deal with|ignore
+
+@environment | Umwelt & Natur | Klima, Ressourcen und Naturschutz.
+climate change|n|ˈklaɪmət tʃeɪndʒ|der Klimawandel||changes in the earth's weather patterns, especially those caused by human activity|[Climate change] is the biggest threat to our planet.|global warming|
+global warming|n|ˌɡləʊbl ˈwɔːmɪŋ|die Erderwärmung|die globale Erwärmung|the increase in the earth's temperature caused by gases trapped in the atmosphere|[Global warming] is causing sea levels to rise.|climate change|
+emissions|n|iˈmɪʃnz|die Emissionen|der Ausstoß|gases sent out into the air|We need to cut carbon [emissions] by half.|discharge, pollution|
+carbon footprint|n|ˌkɑːbən ˈfʊtprɪnt|der CO2-Fußabdruck|die CO2-Bilanz|the amount of carbon dioxide a person or activity produces|Flying less is the easiest way to reduce your [carbon footprint].||
+renewable|adj|rɪˈnjuːəbl|erneuerbar||able to be replaced naturally, such as energy from wind or sun|Germany is investing heavily in [renewable] energy.|sustainable, green|non-renewable
+fossil fuel|n|ˈfɒsl fjuːəl|der fossile Brennstoff||fuel such as coal, oil or gas formed from the remains of animals and plants|We must stop burning [fossil fuels].||
+sustainable|adj|səˈsteɪnəbl|nachhaltig||able to continue without damaging the environment|We need more [sustainable] forms of transport.|eco-friendly, green|unsustainable
+pollution|n|pəˈluːʃn|die Verschmutzung|die Umweltverschmutzung|harmful substances in the air, water or soil|Air [pollution] is a major problem in big cities.|contamination|
+contaminate|v|kənˈtæmɪneɪt|verseuchen|verunreinigen; kontaminieren|to make something dirty or dangerous by adding harmful substances|The river was [contaminated] with chemicals.|pollute, poison|purify
+endangered|adj|ɪnˈdeɪndʒəd|vom Aussterben bedroht|gefährdet|at risk of no longer existing|The giant panda is an [endangered] species.|threatened, at risk|
+habitat|n|ˈhæbɪtæt|der Lebensraum|das Habitat|the natural home of an animal or plant|Destruction of their [habitat] threatens many species.|environment, home|
+wildlife|n|ˈwaɪldlaɪf|die Tierwelt|die Wildtiere; die Natur|animals, birds and plants living in natural conditions|The park is rich in [wildlife].|fauna, nature|
+deforestation|n|diːˌfɒrɪˈsteɪʃn|die Abholzung|die Entwaldung|the cutting down of trees in a large area|[Deforestation] is destroying the rainforest.|clearance|reforestation
+drought|n|draʊt|die Dürre|die Trockenheit|a long period with little or no rain|The [drought] has destroyed most of the crops.|dry spell|flood
+flood|n|flʌd|die Überschwemmung|das Hochwasser; die Flut|a large amount of water covering an area that is usually dry|The [floods] forced hundreds of people from their homes.|deluge, inundation|drought
+natural disaster|n|ˌnætʃrəl dɪˈzɑːstə|die Naturkatastrophe||a sudden event such as a flood or earthquake that causes great damage|Earthquakes are among the deadliest [natural disasters].|catastrophe|
+conservation|n|ˌkɒnsəˈveɪʃn|der Naturschutz|der Erhalt; die Erhaltung|the protection of the natural environment|She works for a wildlife [conservation] group.|preservation, protection|destruction
+landfill|n|ˈlændfɪl|die Mülldeponie|die Deponie|a place where large amounts of rubbish are buried|Most plastic ends up in [landfill].|rubbish dump|
+biodegradable|adj|ˌbaɪəʊdɪˈɡreɪdəbl|biologisch abbaubar||able to be broken down naturally without harming the environment|These bags are fully [biodegradable].|compostable|
+eco-friendly|adj|ˌiːkəʊ ˈfrendli|umweltfreundlich||not harmful to the environment|We only use [eco-friendly] cleaning products.|green, environmentally friendly|harmful
+greenhouse gas|n|ˌɡriːnhaʊs ˈɡæs|das Treibhausgas||a gas such as carbon dioxide that traps heat in the atmosphere|Methane is a powerful [greenhouse gas].||
+resources|n|rɪˈzɔːsɪz|die Ressourcen|die Rohstoffe; die Mittel|things such as water, minerals or energy that a country can use|The country is rich in natural [resources].|assets, reserves|
+scarce|adj|skeəs|knapp|rar; selten|not available in large amounts|Water is becoming [scarce] in many regions.|rare, limited|plentiful, abundant
+consumption|n|kənˈsʌmpʃn|der Verbrauch|der Konsum|the amount of energy, food, etc. that is used|Energy [consumption] rises in winter.|use, usage|
+environmentalist|n|ɪnˌvaɪrənˈmentəlɪst|der Umweltschützer|die Umweltschützerin|a person who works to protect the environment|[Environmentalists] protested against the new airport.|conservationist, activist|
+extinction|n|ɪkˈstɪŋkʃn|das Aussterben||the situation in which a species no longer exists|Many animals face [extinction].|dying out|survival
+ecosystem|n|ˈiːkəʊsɪstəm|das Ökosystem||all the living things in an area and the way they affect each other|Plastic is damaging the marine [ecosystem].|environment|
+harmful|adj|ˈhɑːmfl|schädlich||causing damage or injury|Smoking is [harmful] to your health.|damaging, detrimental|harmless
+toxic|adj|ˈtɒksɪk|giftig|toxisch|poisonous and harmful|The factory released [toxic] chemicals into the river.|poisonous, noxious|non-toxic
+heatwave|n|ˈhiːtweɪv|die Hitzewelle||a period of unusually hot weather|Europe is experiencing a severe [heatwave].||cold snap
+earthquake|n|ˈɜːθkweɪk|das Erdbeben||a sudden violent shaking of the ground|The [earthquake] destroyed hundreds of buildings.|quake, tremor|
+rainforest|n|ˈreɪnfɒrɪst|der Regenwald||a thick tropical forest with a lot of rain|The Amazon [rainforest] is often called the lungs of the planet.|jungle|
+organic|adj|ɔːˈɡænɪk|biologisch|Bio-; organisch|produced without artificial chemicals|We try to buy [organic] vegetables.|natural|
+preserve|v|prɪˈzɜːv|erhalten|bewahren; konservieren|to keep something in its original state and protect it from harm|We must [preserve] the forests for future generations.|protect, conserve|destroy
+threaten|v|ˈθretn|bedrohen|gefährden|to be likely to harm or destroy something|Rising sea levels [threaten] coastal cities.|endanger, menace|protect
+sea level|n|ˈsiː levl|der Meeresspiegel||the average height of the sea|[Sea levels] are rising faster than expected.||
+wind farm|n|ˈwɪnd fɑːm|der Windpark||a group of wind turbines that produce electricity|A new [wind farm] is being built off the coast.||
+single-use|adj|ˌsɪŋɡl ˈjuːs|Einweg-||designed to be used only once and then thrown away|Many countries have banned [single-use] plastic bags.|disposable|reusable
+reusable|adj|riːˈjuːzəbl|wiederverwendbar|Mehrweg-|able to be used again|Bring a [reusable] bottle instead of buying water.||disposable, single-use
+crop|n|krɒp|die Ernte|die Feldfrucht; das Getreide|a plant grown in large amounts, especially for food|The farmers lost most of their [crops] in the storm.|harvest, produce|
+soil|n|sɔɪl|der Boden|die Erde|the top layer of the earth in which plants grow|The [soil] here is very fertile.|earth, ground|
+impact|n|ˈɪmpækt|die Auswirkung|der Einfluss; der Aufprall|a powerful effect that something has on a situation or person|Tourism has a huge [impact] on the environment.|effect, influence|
+endanger|v|ɪnˈdeɪndʒə|gefährden|in Gefahr bringen|to put someone or something in a situation where they could be harmed or destroyed|Hunting [endangers] many rare animals.|threaten, jeopardise|protect
+
+@law | Recht & Kriminalität | Gericht, Polizei und Gesetz.
+offence|n|əˈfens|die Straftat|das Vergehen; die Beleidigung|an illegal act; a crime|Driving without insurance is a serious [offence].|crime, violation|
+suspect|n|ˈsʌspekt|der Verdächtige|die Verdächtige|a person who is thought to have committed a crime|Police have arrested two [suspects].||
+arrest|v|əˈrest|verhaften|festnehmen|to take a person to a police station because they are believed to have committed a crime|He was [arrested] for drunk driving.|detain, apprehend|release
+accuse|v|əˈkjuːz|beschuldigen|anklagen; vorwerfen|to say that someone has done something wrong or illegal|She was [accused] of stealing from her employer.|blame, allege|
+charge|v|tʃɑːdʒ|anklagen|berechnen; aufladen|to formally accuse someone of a crime|He has been [charged] with murder.|indict|acquit
+guilty|adj|ˈɡɪlti|schuldig|schuldbewusst|responsible for doing something illegal or wrong; feeling bad about something you did|The jury found him [guilty].|culpable, responsible|innocent
+innocent|adj|ˈɪnəsnt|unschuldig|harmlos; naiv|not guilty of a crime|She insists that she's [innocent].|blameless|guilty
+witness|n|ˈwɪtnəs|der Zeuge|die Zeugin|a person who sees a crime or accident and can describe what happened|Police are appealing for [witnesses] to come forward.|eyewitness, observer|
+court|n|kɔːt|das Gericht|der Gerichtshof; der Hof|the place where legal cases are decided|The case will go to [court] next month.|tribunal|
+judge|n|dʒʌdʒ|der Richter|die Richterin|the person in a court who decides how criminals are punished|The [judge] sentenced him to five years.|magistrate, justice|
+jury|n|ˈdʒʊəri|die Geschworenen|die Jury|a group of ordinary people who decide if someone is guilty in a court|The [jury] took two days to reach a verdict.|panel|
+verdict|n|ˈvɜːdɪkt|das Urteil|der Urteilsspruch|the decision made by a jury or judge at the end of a trial|The [verdict] was not guilty.|judgement, ruling|
+sentence|n|ˈsentəns|die Strafe|das Strafmaß; der Satz|the punishment given by a court|He received a ten-year prison [sentence].|punishment, penalty|
+fine|n|faɪn|die Geldstrafe|das Bußgeld|money you have to pay as punishment|She got a £100 [fine] for speeding.|penalty|
+victim|n|ˈvɪktɪm|das Opfer||a person who has been harmed, injured or killed by a crime or accident|The [victim] was taken to hospital.|casualty, sufferer|perpetrator
+burglary|n|ˈbɜːɡləri|der Einbruch|der Einbruchdiebstahl|the crime of entering a building illegally to steal things|There's been a rise in [burglaries] in the area.|break-in|
+theft|n|θeft|der Diebstahl||the crime of stealing something|Car [theft] is common in this part of the city.|stealing, robbery|
+fraud|n|frɔːd|der Betrug||the crime of deceiving people to get money or goods|He was jailed for tax [fraud].|deception, scam|
+shoplifting|n|ˈʃɒplɪftɪŋ|der Ladendiebstahl||stealing goods from a shop|She was caught [shoplifting] in a department store.||
+vandalism|n|ˈvændəlɪzəm|der Vandalismus|die mutwillige Zerstörung|deliberate damage to public or private property|The bus shelter was destroyed by [vandalism].|destruction, damage|
+illegal|adj|ɪˈliːɡl|illegal|gesetzwidrig; verboten|not allowed by law|It's [illegal] to drive without a licence.|unlawful, prohibited|legal
+legal|adj|ˈliːɡl|legal|rechtlich; gesetzlich; juristisch|allowed by law; connected with the law|You should get [legal] advice before signing.|lawful, permitted|illegal
+lawyer|n|ˈlɔɪə|der Anwalt|die Anwältin; der Jurist|a person trained to advise people about the law and represent them in court|You should talk to a [lawyer] before you sign anything.|attorney, solicitor|
+punishment|n|ˈpʌnɪʃmənt|die Bestrafung|die Strafe|the act of punishing someone|The [punishment] should fit the crime.|penalty|reward
+release|v|rɪˈliːs|freilassen|entlassen; veröffentlichen|to allow someone to leave prison or a place where they were kept|He was [released] after serving three years.|free, set free|imprison
+investigate|v|ɪnˈvestɪɡeɪt|ermitteln|untersuchen|to try to find out the facts about a crime or problem|Police are [investigating] the murder.|examine, look into|
+detective|n|dɪˈtektɪv|der Ermittler|der Kriminalbeamte; der Detektiv|a police officer whose job is to find information about crimes|[Detectives] are questioning a man about the robbery.|investigator, inspector|
+commit|v|kəˈmɪt|begehen|verüben; sich verpflichten|to do something illegal or wrong|He was found guilty of [committing] the crime.|carry out, perpetrate|
+law-abiding|adj|ˈlɔː əbaɪdɪŋ|gesetzestreu||obeying the law|Most citizens are [law-abiding].|honest, decent|criminal
+bribe|n|braɪb|das Bestechungsgeld|die Bestechung|money or a gift given to persuade someone to do something dishonest|The official was accused of taking [bribes].|kickback, backhander|
+security camera|n|sɪˈkjʊərəti ˌkæmrə|die Überwachungskamera||a camera that records what happens in a place to prevent crime|The theft was caught on a [security camera].|CCTV camera|
+alibi|n|ˈæləbaɪ|das Alibi||proof that you were somewhere else when a crime happened|He had a perfect [alibi] for the night of the murder.||
+kidnap|v|ˈkɪdnæp|entführen||to take someone away illegally and keep them prisoner, often to demand money|The businessman was [kidnapped] and held for ransom.|abduct|
+smuggle|v|ˈsmʌɡl|schmuggeln||to take things or people into or out of a country illegally|They tried to [smuggle] drugs across the border.|traffic, sneak|
+appeal|v|əˈpiːl|Berufung einlegen|appellieren; ansprechen|to formally ask a higher court to change a decision; to be attractive or interesting|His lawyers plan to [appeal] against the sentence.|challenge, contest|
+confess|v|kənˈfes|gestehen|beichten|to admit that you have done something wrong or illegal|He [confessed] to the robbery.|own up|deny
+patrol|v|pəˈtrəʊl|patrouillieren|Streife fahren|to go around an area regularly to protect it|Police [patrol] the streets at night.|guard, monitor|
+rob|v|rɒb|ausrauben|überfallen; berauben|to steal money or property from a person or place, often using force|Two men [robbed] the bank last night.|hold up, mug|
+criminal record|n|ˌkrɪmɪnl ˈrekɔːd|das Vorstrafenregister|die Vorstrafen|an official record of the crimes a person has committed|Applicants must not have a [criminal record].|previous convictions|
+self-defence|n|ˌself dɪˈfens|die Notwehr|die Selbstverteidigung|the use of force to protect yourself from attack|He claimed he had acted in [self-defence].||
+lenient|adj|ˈliːniənt|milde|nachsichtig|not as strict or severe as expected when punishing someone|Many people thought the sentence was too [lenient].|mild, soft|harsh, strict
+reoffend|v|ˌriːəˈfend|rückfällig werden|erneut straffällig werden|to commit a crime again after being punished|Education programmes help prisoners not to [reoffend].||
+legislation|n|ˌledʒɪsˈleɪʃn|die Gesetzgebung|die Gesetze|a law or set of laws passed by a parliament|New [legislation] will protect workers' rights.|laws, statutes|
+
+@relationships | Beziehungen & Charakter | Familie, Freundschaft und zwischenmenschlicher Umgang.
+acquaintance|n|əˈkweɪntəns|der Bekannte|die Bekannte; die Bekanntschaft|a person you know but who is not a close friend|He's not really a friend, just an [acquaintance].||
+relative|n|ˈrelətɪv|der Verwandte|die Verwandte|a member of your family|We're visiting [relatives] in Spain.|family member, kin|
+sibling|n|ˈsɪblɪŋ|das Geschwisterteil|die Geschwister; der Bruder oder die Schwester|a brother or sister|I have three [siblings].|brother or sister|
+spouse|n|spaʊs|der Ehepartner|die Ehepartnerin; der Gatte|a husband or wife|Employees and their [spouses] are invited.|partner, husband or wife|
+engaged|adj|ɪnˈɡeɪdʒd|verlobt|beschäftigt; besetzt|having formally agreed to marry someone|They got [engaged] last summer.|betrothed|
+divorce|n|dɪˈvɔːs|die Scheidung||the legal ending of a marriage|Their [divorce] was finalised last year.|separation|marriage
+split up|pv||sich trennen|Schluss machen|to end a romantic relationship|They [split up] after five years together.|break up, separate|get together
+fall out|pv||sich zerstreiten|sich verkrachen|to have an argument and stop being friends|She [fell out] with her best friend over a boy.|quarrel, argue|make up
+trust|n|trʌst|das Vertrauen||the belief that someone is honest and will not harm you|[Trust] is the basis of any good relationship.|faith, confidence|distrust, mistrust
+loyal|adj|ˈlɔɪəl|treu|loyal|always supporting your friends, beliefs or country|He has always been a [loyal] friend.|faithful, devoted|disloyal
+betray|v|bɪˈtreɪ|verraten|hintergehen; betrügen|to be disloyal to someone who trusts you|She felt [betrayed] when he told everyone her secret.|deceive, let down|
+bond|n|bɒnd|die Bindung|das Band; die Verbindung|a close feeling that unites two or more people|There's a strong [bond] between the twins.|connection, tie|
+empathy|n|ˈempəθi|das Einfühlungsvermögen|die Empathie|the ability to understand other people's feelings|Good nurses need a lot of [empathy].|understanding, compassion|
+considerate|adj|kənˈsɪdərət|rücksichtsvoll|aufmerksam|kind and thinking of other people's needs and feelings|It was very [considerate] of you to call.|thoughtful, kind|inconsiderate, thoughtless
+thoughtful|adj|ˈθɔːtfl|aufmerksam|nachdenklich; fürsorglich|showing that you think about other people's needs|What a [thoughtful] present!|considerate, caring|thoughtless
+arrogant|adj|ˈærəɡənt|arrogant|überheblich|behaving as if you are better or more important than others|He's so [arrogant] that he never listens to anyone.|conceited, haughty|modest, humble
+modest|adj|ˈmɒdɪst|bescheiden|zurückhaltend|not talking much about your abilities or achievements|She's very [modest] about her success.|humble, unassuming|arrogant, boastful
+bossy|adj|ˈbɒsi|herrisch|rechthaberisch|always telling other people what to do|My older sister is really [bossy].|domineering, overbearing|
+easy-going|adj|ˌiːzi ˈɡəʊɪŋ|locker|gelassen; unkompliziert|relaxed and not easily upset|My parents are pretty [easy-going].|laid-back, relaxed|uptight
+outgoing|adj|ˌaʊtˈɡəʊɪŋ|kontaktfreudig|aufgeschlossen; extrovertiert|friendly and enjoying meeting other people|She's very [outgoing] and makes friends easily.|sociable, extrovert|shy, reserved
+reserved|adj|rɪˈzɜːvd|zurückhaltend|reserviert; verschlossen|slow to show feelings or opinions|He's quite [reserved] until you get to know him.|quiet, restrained|outgoing
+trustworthy|adj|ˈtrʌstwɜːði|vertrauenswürdig||able to be trusted|She's an honest and [trustworthy] person.|reliable, dependable|untrustworthy
+hostile|adj|ˈhɒstaɪl|feindselig|feindlich|unfriendly and aggressive|The crowd was [hostile] towards the speaker.|unfriendly, aggressive|friendly
+tolerant|adj|ˈtɒlərənt|tolerant|duldsam|accepting other people's beliefs or behaviour even if you do not agree|We should be [tolerant] of other cultures.|open-minded, accepting|intolerant
+commitment|n|kəˈmɪtmənt|die Verpflichtung|das Engagement; die Hingabe|a promise to do something or to stay loyal to someone|Marriage is a lifelong [commitment].|dedication, obligation|
+flatmate|n|ˈflætmeɪt|der Mitbewohner|die Mitbewohnerin|a person you share a flat with|My [flatmate] never does the washing-up.|roommate|
+date|v|deɪt|ausgehen mit|eine Beziehung haben mit|to have a romantic relationship with someone|They've been [dating] for six months.|go out with, see|
+propose|v|prəˈpəʊz|einen Heiratsantrag machen|vorschlagen|to ask someone to marry you; to suggest a plan|He [proposed] to her on the beach.|pop the question|
+peer|n|pɪə|der Gleichaltrige|der Gleichgestellte; der Altersgenosse|a person of the same age or social position as you|Teenagers are strongly influenced by their [peers].|contemporary, equal|
+peer pressure|n|ˈpɪə preʃə|der Gruppenzwang||the influence from people of your age to behave like them|Many teenagers start smoking because of [peer pressure].|social pressure|
+upbringing|n|ˈʌpbrɪŋɪŋ|die Erziehung|das Aufwachsen|the way a child is cared for and taught how to behave|She had a strict religious [upbringing].|childhood, rearing|
+role model|n|ˈrəʊl mɒdl|das Vorbild||a person you admire and try to copy|Sports stars should be good [role models].|example, idol|
+mature|adj|məˈtʃʊə|reif|erwachsen|behaving in a sensible way like an adult|She's very [mature] for her age.|grown-up, responsible|immature
+immature|adj|ˌɪməˈtʃʊə|unreif|kindisch|behaving in a way that is not sensible for your age|Stop being so [immature]!|childish, juvenile|mature
+argument|n|ˈɑːɡjumənt|der Streit|die Auseinandersetzung; das Argument|an angry disagreement between people|They had a big [argument] about money.|quarrel, row|agreement
+row|n|raʊ|der Krach|der Streit|a noisy argument (British, informal)|The neighbours were having a [row] at 2 a.m.|quarrel, argument|
+forgive|v|fəˈɡɪv|verzeihen|vergeben|to stop being angry with someone who has done something wrong|I'll never [forgive] him for what he did.|pardon, excuse|
+rivalry|n|ˈraɪvlri|die Rivalität|die Konkurrenz|competition between people who want the same thing|There's a lot of [rivalry] between the two brothers.|competition|
+affectionate|adj|əˈfekʃənət|liebevoll|zärtlich; anhänglich|showing love and caring feelings|She's a very [affectionate] child.|loving, caring|cold
+rely heavily on|exp||stark angewiesen sein auf|sich stark verlassen auf|to depend a lot on someone or something|Elderly people often [rely heavily on] their families.|depend on|
+keep in touch|exp||in Kontakt bleiben|sich melden|to continue to communicate with someone|Let's [keep in touch] after the course ends.|stay in contact|lose touch
+get to know|exp||kennenlernen||to spend time with someone so that you know them better|It takes time to [get to know] new colleagues.|become acquainted with|
+take after|pv||nachschlagen|ähneln (Eltern)|to look or behave like an older member of your family|She [takes after] her mother – they're both so stubborn.|resemble|

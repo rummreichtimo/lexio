@@ -1,0 +1,148 @@
+// Lexio vocabulary – C1 (part 1)
+!level C1
+
+@academic | Akademisches Englisch | Wortschatz für Studium, Fachtexte und Essays.
+albeit|conj|ɔːlˈbiːɪt|wenn auch|obgleich; obwohl|although; even though (formal)|The plan was successful, [albeit] more expensive than expected.|although, even if|
+ambiguous|adj|æmˈbɪɡjuəs|mehrdeutig|zweideutig; unklar|having more than one possible meaning|The wording of the contract is [ambiguous].|equivocal, unclear|unambiguous, clear
+coherent|adj|kəʊˈhɪərənt|schlüssig|zusammenhängend; kohärent|logical and well organised; clear and easy to understand|She presented a [coherent] argument.|logical, consistent|incoherent
+comprehensive|adj|ˌkɒmprɪˈhensɪv|umfassend|vollständig; ausführlich|including everything that is needed|The report gives a [comprehensive] overview of the problem.|thorough, exhaustive|limited
+concept|n|ˈkɒnsept|das Konzept|der Begriff; die Vorstellung|an idea or principle|The [concept] of freedom varies between cultures.|idea, notion|
+constitute|v|ˈkɒnstɪtjuːt|darstellen|bilden; ausmachen|to form or be something|Women [constitute] 60% of the workforce.|make up, represent|
+context|n|ˈkɒntekst|der Kontext|der Zusammenhang|the situation in which something happens and which helps explain it|You have to see the quote in [context].|circumstances, background|
+criteria|n|kraɪˈtɪəriə|die Kriterien|die Maßstäbe|standards by which something is judged (plural of criterion)|What [criteria] are used to select candidates?|standards, benchmarks|
+derive|v|dɪˈraɪv|ableiten|herleiten; stammen von|to get something from something else; to come from|Many English words are [derived] from Latin.|stem, originate|
+distinct|adj|dɪˈstɪŋkt|deutlich|unterschiedlich; eindeutig|clearly different or separate; easy to notice|There are three [distinct] phases in the project.|separate, discrete|indistinct
+empirical|adj|ɪmˈpɪrɪkl|empirisch|erfahrungsbasiert|based on observation or experiment rather than theory|There is little [empirical] evidence for the theory.|observed, experimental|theoretical
+framework|n|ˈfreɪmwɜːk|der Rahmen|das Gerüst; das Rahmenwerk|a set of ideas or rules used to make decisions or understand something|The law provides a [framework] for cooperation.|structure, system|
+hypothesis|n|haɪˈpɒθəsɪs|die Hypothese|die Annahme|an idea suggested to explain something that has not yet been proved|The results support our [hypothesis].|theory, supposition|
+implication|n|ˌɪmplɪˈkeɪʃn|die Auswirkung|die Folge; die Andeutung|a possible effect or result; something suggested but not said directly|What are the [implications] of this decision?|ramification, repercussion|
+imply|v|ɪmˈplaɪ|andeuten|implizieren; unterstellen|to suggest something without saying it directly|Are you [implying] that I'm lying?|suggest, insinuate|
+infer|v|ɪnˈfɜː|folgern|schließen; ableiten|to form an opinion from the information available|What can we [infer] from these results?|deduce, conclude|
+inherent|adj|ɪnˈhɪərənt|inhärent|innewohnend; naturgegeben|existing as a natural and permanent part of something|There are risks [inherent] in any investment.|intrinsic, built-in|
+interpret|v|ɪnˈtɜːprɪt|interpretieren|deuten; auslegen; dolmetschen|to explain the meaning of something|How do you [interpret] these figures?|construe, explain|
+notion|n|ˈnəʊʃn|die Vorstellung|der Begriff; die Idee|an idea or belief|I reject the [notion] that money buys happiness.|idea, concept|
+paradigm|n|ˈpærədaɪm|das Paradigma|das Denkmuster|a typical example or model of how something works|The discovery led to a [paradigm] shift in physics.|model, pattern|
+premise|n|ˈpremɪs|die Prämisse|die Voraussetzung; die Annahme|an idea or theory on which an argument is based|The film is based on the [premise] that time travel is possible.|assumption, presupposition|
+prior to|prep|ˈpraɪə tə|vor|vorher; bevor|before (formal)|All forms must be completed [prior to] the interview.|before|after
+subsequent|adj|ˈsʌbsɪkwənt|nachfolgend|anschließend; später|happening after something else|[Subsequent] studies confirmed the results.|later, following|previous, prior
+thesis|n|ˈθiːsɪs|die Abschlussarbeit|die These; die Dissertation|a long piece of writing for a university degree; a statement that is argued|She's writing her [thesis] on climate policy.|dissertation|
+underlying|adj|ˌʌndəˈlaɪɪŋ|zugrunde liegend||real but not immediately obvious|We need to address the [underlying] causes of poverty.|fundamental, root|
+validity|n|vəˈlɪdəti|die Gültigkeit|die Stichhaltigkeit|the state of being logically or legally acceptable|Critics questioned the [validity] of the study.|soundness, legitimacy|
+whereby|adv|weəˈbaɪ|wodurch|wobei; womit|by which (formal)|They set up a system [whereby] staff can work from home.|by which|
+discourse|n|ˈdɪskɔːs|der Diskurs|die Abhandlung|serious discussion or writing about a subject|Social media has changed political [discourse].|discussion, debate|
+methodology|n|ˌmeθəˈdɒlədʒi|die Methodik|die Methodologie|a set of methods used in a particular area of study|The study's [methodology] has been criticised.|methods, procedure|
+abstract|adj|ˈæbstrækt|abstrakt||based on general ideas rather than real things|Love is an [abstract] concept.|theoretical, conceptual|concrete
+cite|v|saɪt|zitieren|anführen|to mention something as an example or proof; to quote|The author [cites] several recent studies.|quote, refer to|
+plagiarism|n|ˈpleɪdʒərɪzəm|das Plagiat||copying another person's work and pretending it is your own|He was expelled for [plagiarism].|copying|
+peer review|n|ˌpɪə rɪˈvjuː|das Peer-Review|die Begutachtung durch Fachkollegen|the evaluation of research by other experts before it is published|The paper passed [peer review] last month.||
+footnote|n|ˈfʊtnəʊt|die Fußnote||a note at the bottom of a page giving extra information|The source is given in a [footnote].||
+bibliography|n|ˌbɪbliˈɒɡrəfi|das Literaturverzeichnis|die Bibliografie|a list of books and articles used in writing something|Include a [bibliography] at the end of your essay.|reference list|
+outline|v|ˈaʊtlaɪn|umreißen|skizzieren; darlegen|to describe the main facts or ideas of something|The minister [outlined] her plans for reform.|sketch, summarise|
+elaborate|v|ɪˈlæbəreɪt|näher ausführen|erläutern; präzisieren|to give more details about something|Could you [elaborate] on that point?|expand on, clarify|
+clarify|v|ˈklærəfaɪ|klarstellen|klären; verdeutlichen|to make something clearer or easier to understand|Let me [clarify] what I meant.|explain, elucidate|confuse
+summarise|v|ˈsʌməraɪz|zusammenfassen||to give a short statement of the main points|Can you [summarise] the article in one paragraph?|sum up, condense|
+consensus|n|kənˈsensəs|der Konsens|die Übereinstimmung|general agreement among a group|There is a broad [consensus] that action is needed.|agreement, accord|disagreement
+insight|n|ˈɪnsaɪt|die Erkenntnis|der Einblick; die Einsicht|a clear, deep understanding of a situation|The book offers fascinating [insights] into life in China.|understanding, perception|
+rationale|n|ˌræʃəˈnɑːl|die Begründung|die Grundlage; die Logik|the reasons behind a decision or belief|What's the [rationale] behind this policy?|reasoning, justification|
+correlation|n|ˌkɒrəˈleɪʃn|der Zusammenhang|die Korrelation; die Wechselbeziehung|a connection between two things in which one changes when the other does|There's a strong [correlation] between smoking and lung cancer.|link, relationship|
+variable|n|ˈveəriəbl|die Variable|die veränderliche Größe|a factor that can change and affect a result|We controlled for other [variables] such as age.|factor, parameter|constant
+quantitative|adj|ˈkwɒntɪtətɪv|quantitativ||relating to amounts that can be measured|The study used [quantitative] methods.||qualitative
+qualitative|adj|ˈkwɒlɪtətɪv|qualitativ||relating to how good something is, rather than how much|We conducted [qualitative] interviews with patients.||quantitative
+approximately|adv|əˈprɒksɪmətli|ungefähr|etwa; circa|close to an exact number but not exactly|The journey takes [approximately] three hours.|roughly, about|exactly
+predominantly|adv|prɪˈdɒmɪnəntli|überwiegend|vorwiegend|mostly; mainly|The audience was [predominantly] young.|mainly, largely|
+thereby|adv|ˌðeəˈbaɪ|dadurch|somit|as a result of this action (formal)|He signed the contract, [thereby] losing his right to appeal.|thus|
+hence|adv|hens|daher|folglich; deswegen|for this reason (formal)|The sugar is natural, [hence] the sweet taste.|thus, consequently|
+
+@analysis | Analysieren & Argumentieren | Thesen prüfen, Zusammenhänge erklären, präzise urteilen.
+advocate|v|ˈædvəkeɪt|befürworten|eintreten für|to publicly support a particular policy or way of doing things|She [advocates] a four-day working week.|support, champion|oppose
+allege|v|əˈledʒ|behaupten|unterstellen; mutmaßen|to say that someone has done something wrong without proving it|He is [alleged] to have taken bribes.|claim, assert|
+attribute|v|əˈtrɪbjuːt|zuschreiben|zurückführen auf|to say or believe that something is the result of something else|She [attributes] her success to hard work.|ascribe, credit|
+bias|n|ˈbaɪəs|die Voreingenommenheit|die Verzerrung; die Neigung|an unfair preference for or against something|There's a clear political [bias] in the report.|prejudice, partiality|impartiality
+compelling|adj|kəmˈpelɪŋ|zwingend|überzeugend; fesselnd|so strong or interesting that you have to pay attention or believe it|There is [compelling] evidence that the drug works.|convincing, persuasive|weak
+concede|v|kənˈsiːd|einräumen|zugestehen; zugeben|to admit, often unwillingly, that something is true|He [conceded] that he had made a mistake.|admit, acknowledge|deny
+counterargument|n|ˈkaʊntərɑːɡjumənt|das Gegenargument||an argument that opposes another argument|Consider the strongest [counterargument] to your view.|rebuttal|
+discrepancy|n|dɪˈskrepənsi|die Diskrepanz|die Abweichung; die Unstimmigkeit|a difference between things that should be the same|There's a [discrepancy] between the two reports.|inconsistency, divergence|agreement
+distort|v|dɪˈstɔːt|verzerren|entstellen; verfälschen|to change facts or ideas so that they are no longer true|The newspaper [distorted] what she actually said.|twist, misrepresent|
+evaluate|v|ɪˈvæljueɪt|auswerten|bewerten; beurteilen|to judge the value or quality of something after careful thought|We need to [evaluate] the success of the programme.|assess, appraise|
+fallacy|n|ˈfæləsi|der Trugschluss|der Irrtum|a false idea or belief; a mistake in reasoning|It's a [fallacy] that money makes you happy.|misconception, myth|
+flawed|adj|flɔːd|fehlerhaft|mangelhaft|having a mistake or weakness|The research was seriously [flawed].|faulty, defective|flawless
+refute|v|rɪˈfjuːt|widerlegen||to prove that something is wrong|She [refuted] the claims made against her.|disprove, rebut|confirm, prove
+nuance|n|ˈnjuːɑːns|die Nuance|die Feinheit|a very slight difference in meaning, sound or colour|Translators must capture every [nuance] of the text.|subtlety, shade|
+plausible|adj|ˈplɔːzəbl|plausibel|glaubhaft; einleuchtend|seeming likely to be true|His explanation sounded [plausible].|credible, believable|implausible
+presume|v|prɪˈzjuːm|vermuten|annehmen; sich anmaßen|to believe that something is true without proof|I [presume] you know why I'm here.|assume, suppose|
+scrutiny|n|ˈskruːtəni|die genaue Prüfung|die Kontrolle; die Musterung|careful and thorough examination|The plans are under close [scrutiny].|examination, inspection|
+sceptical|adj|ˈskeptɪkl|skeptisch|zweifelnd|having doubts that something is true or useful|Many experts are [sceptical] about the plan.|doubtful, dubious|convinced
+speculate|v|ˈspekjuleɪt|spekulieren|mutmaßen|to guess possible answers without having all the facts|It's too early to [speculate] about the cause.|guess, conjecture|
+substantiate|v|səbˈstænʃieɪt|untermauern|belegen; erhärten|to provide evidence to prove that something is true|He couldn't [substantiate] his claims.|corroborate, support|
+trivial|adj|ˈtrɪviəl|belanglos|trivial; unbedeutend|not important or serious|Don't worry about such [trivial] details.|insignificant, petty|important
+undermine|v|ˌʌndəˈmaɪn|untergraben|schwächen; aushöhlen|to gradually make something weaker or less effective|Constant criticism [undermined] her confidence.|weaken, erode|strengthen
+viable|adj|ˈvaɪəbl|tragfähig|realisierbar; lebensfähig|able to work successfully|Is the project financially [viable]?|workable, sustainable|unviable
+feasible|adj|ˈfiːzəbl|machbar|durchführbar|possible and likely to succeed|It's not [feasible] to finish by Friday.|practicable, achievable|impossible
+contend|v|kənˈtend|behaupten|kämpfen; sich auseinandersetzen|to say that something is true, especially in an argument; to compete|The lawyers [contend] that the evidence is false.|maintain, argue|
+prevalent|adj|ˈprevələnt|verbreitet|vorherrschend; weit verbreitet|existing very commonly in a particular place or time|The disease is more [prevalent] in hot countries.|widespread, common|rare
+tangible|adj|ˈtændʒəbl|greifbar|spürbar; konkret|real and able to be shown or touched|The policy has brought [tangible] benefits.|concrete, palpable|intangible
+overlook|v|ˌəʊvəˈlʊk|übersehen|außer Acht lassen; überblicken|to fail to notice or consider something|We [overlooked] one important detail.|miss, neglect|notice
+underestimate|v|ˌʌndərˈestɪmeɪt|unterschätzen||to think something is smaller or less important than it really is|Never [underestimate] your opponent.|underrate|overestimate
+overestimate|v|ˌəʊvərˈestɪmeɪt|überschätzen||to think something is bigger or more important than it really is|They [overestimated] the demand for the product.|overrate|underestimate
+disproportionate|adj|ˌdɪsprəˈpɔːʃənət|unverhältnismäßig||too large or too small compared with something else|The punishment was [disproportionate] to the crime.|excessive, unequal|proportionate
+arbitrary|adj|ˈɑːbɪtrəri|willkürlich|beliebig|based on chance or personal whim rather than reason|The decision seemed completely [arbitrary].|capricious, random|reasoned
+coincide|v|ˌkəʊɪnˈsaɪd|zusammenfallen|übereinstimmen|to happen at the same time; to be the same|My birthday [coincides] with the start of the holidays.|clash, concur|
+reinforce|v|ˌriːɪnˈfɔːs|verstärken|bekräftigen; untermauern|to make an idea or feeling stronger|The new evidence [reinforces] our view.|strengthen, bolster|weaken
+trigger|v|ˈtrɪɡə|auslösen||to make something happen suddenly|The news [triggered] a wave of protests.|spark, provoke|
+stem from|pv||herrühren von|zurückgehen auf; stammen aus|to be caused by something|His problems [stem from] a lack of confidence.|arise from, originate in|
+account for|pv||ausmachen|erklären; Rechenschaft ablegen|to form a particular amount; to explain the reason for something|Women [account for] half of all students.|make up, explain|
+in light of|exp||angesichts|im Lichte von|because of; considering|[In light of] the new evidence, the case was reopened.|considering, given|
+by no means|exp||keineswegs|auf keinen Fall|not at all|The problem is [by no means] solved.|not at all, far from|
+notwithstanding|prep|ˌnɒtwɪðˈstændɪŋ|ungeachtet|trotz|despite (formal)|[Notwithstanding] the cost, the project went ahead.|despite, in spite of|
+so-called|adj|ˌsəʊ ˈkɔːld|sogenannt||used to show that you think a word or name is not suitable|The [so-called] experts got it completely wrong.|supposed, alleged|
+overly|adv|ˈəʊvəli|übermäßig|allzu|too; excessively|The report is [overly] optimistic.|excessively, unduly|
+hold true|exp||zutreffen|gelten|to be true or valid|This rule doesn't [hold true] in every case.|apply, be valid|
+shed light on|exp||Licht bringen in|aufklären; erhellen|to help explain something|The study [sheds light on] how memory works.|clarify, illuminate|
+vested interest|n|ˌvestɪd ˈɪntrəst|das Eigeninteresse|das persönliche Interesse|a personal reason for wanting something to happen, often for financial gain|Oil companies have a [vested interest] in the debate.|stake|
+
+@business-c1 | Wirtschaft & Management | Strategie, Verhandlung und Unternehmensführung.
+acquisition|n|ˌækwɪˈzɪʃn|die Übernahme|die Anschaffung; der Erwerb|the act of buying a company or something large|The [acquisition] of the rival firm cost $2 billion.|takeover|
+merger|n|ˈmɜːdʒə|die Fusion|der Zusammenschluss|the joining together of two companies into one|The [merger] created the country's largest bank.|amalgamation, union|split
+stakeholder|n|ˈsteɪkhəʊldə|der Interessenvertreter|die Anspruchsgruppe; der Beteiligte|a person or group with an interest in a business or project|We consulted all [stakeholders] before making a decision.|interested party|
+asset|n|ˈæset|der Vermögenswert|das Kapital; der Gewinn|something valuable owned by a person or company; a useful quality or person|Her language skills are a great [asset] to the team.|resource, advantage|liability
+liability|n|ˌlaɪəˈbɪləti|die Haftung|die Verbindlichkeit; die Belastung|legal responsibility for something; a person or thing that causes problems|The company denied [liability] for the accident.|responsibility, burden|asset
+overheads|n|ˈəʊvəhedz|die Gemeinkosten|die laufenden Kosten|regular costs of running a business, such as rent and electricity|Moving to a smaller office reduced our [overheads].|running costs|
+profitable|adj|ˈprɒfɪtəbl|profitabel|gewinnbringend; rentabel|making a profit|The business became [profitable] in its second year.|lucrative, money-making|unprofitable
+lucrative|adj|ˈluːkrətɪv|lukrativ|einträglich|producing a lot of money|She has a [lucrative] job in finance.|profitable, well-paid|unprofitable
+forecast|n|ˈfɔːkɑːst|die Prognose|die Vorhersage|a statement about what is likely to happen|The sales [forecast] for next year looks good.|prediction, projection|
+outsource|v|ˈaʊtsɔːs|auslagern|outsourcen|to pay another company to do work that your company used to do itself|Many firms [outsource] their IT services.|contract out, subcontract|
+streamline|v|ˈstriːmlaɪn|rationalisieren|optimieren; verschlanken|to make a system or organisation more efficient|We need to [streamline] our production process.|simplify, rationalise|
+incentive|n|ɪnˈsentɪv|der Anreiz|der Ansporn|something that encourages you to do something|Tax breaks are an [incentive] to invest.|motivation, inducement|deterrent
+deterrent|n|dɪˈterənt|das Abschreckungsmittel|die Abschreckung|something that makes people decide not to do something|High fines act as a [deterrent].|disincentive|incentive
+leverage|n|ˈliːvərɪdʒ|das Druckmittel|der Einfluss; die Hebelwirkung|the power to influence a situation or person|Their large market share gives them [leverage] in negotiations.|influence, clout|
+benchmark|n|ˈbentʃmɑːk|der Maßstab|der Vergleichswert; die Messlatte|a standard against which other things can be measured|The product sets a new [benchmark] for quality.|standard, yardstick|
+turnover|n|ˈtɜːnəʊvə|der Umsatz|die Fluktuation|the total amount of business a company does in a period; the rate at which staff leave|The company has an annual [turnover] of €5 million.|sales, revenue|
+margin|n|ˈmɑːdʒɪn|die Gewinnspanne|der Rand; die Marge|the difference between the cost and the selling price of something|Profit [margins] are very tight in retail.|markup|
+venture|n|ˈventʃə|das Unternehmen|das Wagnis; das Projekt|a new business activity that involves risk|Their latest business [venture] failed.|enterprise, undertaking|
+launch|v|lɔːntʃ|einführen|auf den Markt bringen; starten|to start a new activity or make a new product available|The company will [launch] its new phone in May.|introduce, release|withdraw
+implement|v|ˈɪmplɪment|umsetzen|durchführen; implementieren|to put a plan or decision into action|The new rules will be [implemented] next year.|carry out, execute|
+allocate|v|ˈæləkeɪt|zuweisen|zuteilen; bereitstellen|to give something to someone for a particular purpose|More money has been [allocated] to training.|assign, distribute|
+prioritise|v|praɪˈɒrətaɪz|priorisieren|Prioritäten setzen|to decide which tasks are most important and deal with them first|You need to learn to [prioritise] your work.|rank, put first|
+consolidate|v|kənˈsɒlɪdeɪt|festigen|konsolidieren; zusammenlegen|to make a position stronger; to combine things into one|The firm has [consolidated] its position as market leader.|strengthen, unite|
+diversify|v|daɪˈvɜːsɪfaɪ|diversifizieren|breiter aufstellen|to start producing or offering more different things|Farmers are being encouraged to [diversify].|branch out, expand|specialise
+accountable|adj|əˈkaʊntəbl|rechenschaftspflichtig|verantwortlich|responsible for your decisions and expected to explain them|Managers must be [accountable] for their decisions.|answerable, responsible|
+bottleneck|n|ˈbɒtlnek|der Engpass||something that slows down progress|Lack of staff is the main [bottleneck] in production.|obstacle, holdup|
+shortfall|n|ˈʃɔːtfɔːl|der Fehlbetrag|das Defizit; die Lücke|an amount by which something is less than what is needed|There's a [shortfall] of £2 million in the budget.|shortage|surplus
+surplus|n|ˈsɜːpləs|der Überschuss||an amount that is more than is needed|The country has a trade [surplus].|excess, glut|deficit, shortfall
+deficit|n|ˈdefɪsɪt|das Defizit|der Fehlbetrag|the amount by which money spent is more than money received|The government is trying to reduce the budget [deficit].|shortfall|surplus
+subsidy|n|ˈsʌbsədi|die Subvention|der Zuschuss|money paid by a government to help an industry or keep prices low|Farmers receive [subsidies] from the EU.|grant, aid|
+monopoly|n|məˈnɒpəli|das Monopol||complete control of the trade in particular goods or services|The company has a [monopoly] on the rail network.|domination|competition
+start-up|n|ˈstɑːt ʌp|das Start-up|das Jungunternehmen|a new small company|She works for a tech [start-up] in Berlin.|new business|
+close a deal|exp||ein Geschäft abschließen|einen Deal machen|to reach a business agreement|We finally [closed the deal] last night.|seal a deal|
+headhunt|v|ˈhedhʌnt|abwerben||to persuade someone to leave their job and work for another company|She was [headhunted] by a rival firm.|poach|
+brainstorm|v|ˈbreɪnstɔːm|brainstormen|Ideen sammeln|to try to develop ideas by discussing them freely as a group|Let's [brainstorm] some ideas for the campaign.|think up, generate ideas|
+agenda|n|əˈdʒendə|die Tagesordnung|die Agenda|a list of things to be discussed at a meeting|What's the first item on the [agenda]?|schedule, programme|
+minutes|n|ˈmɪnɪts|das Protokoll|die Sitzungsniederschrift|a written record of what is said at a meeting|Who's taking the [minutes] today?|record, notes|
+follow up|pv||nachfassen|weiterverfolgen; nachhaken|to take further action connected with something|I'll [follow up] with an email tomorrow.|pursue|
+cutback|n|ˈkʌtbæk|die Kürzung|die Einsparung|a reduction in something, especially money|There have been severe [cutbacks] in public spending.|cut, reduction|increase
+restructure|v|ˌriːˈstrʌktʃə|umstrukturieren|neu ordnen|to organise a company or system in a new way|The company is [restructuring] its sales division.|reorganise, overhaul|
+expertise|n|ˌekspɜːˈtiːz|das Fachwissen|die Expertise; die Sachkenntnis|expert knowledge or skill in a particular area|We need someone with legal [expertise].|know-how, skill|
+scalable|adj|ˈskeɪləbl|skalierbar||able to grow easily in size or amount|We need a [scalable] business model.|expandable|
+hands-on|adj|ˌhændz ˈɒn|praxisorientiert|zupackend; praktisch|involving actually doing something rather than just talking about it|She has a very [hands-on] management style.|practical|theoretical
+stagnate|v|stæɡˈneɪt|stagnieren||to stop developing or making progress|The economy has [stagnated] for years.|stand still|grow, flourish
+bid|n|bɪd|das Angebot|das Gebot; der Versuch|an offer to do work for a particular price; an attempt|Three firms submitted [bids] for the contract.|offer, tender|
