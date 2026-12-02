@@ -45,6 +45,18 @@ Die Einträge sind eigens für diese App verfasst und stammen nicht aus fremden 
 node tools/validate-data.mjs
 ```
 
+### Aussprache-Aufnahmen
+
+Alle Wörter haben eine Aufnahme mit der britischen ElevenLabs-Stimme „George“ (Modell `eleven_flash_v2_5`), abgelegt in `audio/` (MP3, zusammen ca. 14 MB). Die App spielt diese Dateien ab und braucht dafür keinen Schlüssel und keine Verbindung zu ElevenLabs. Für Texte ohne Aufnahme (z. B. Beispielsätze) nutzt sie eine englische Gerätestimme, nie eine deutsche.
+
+Neue oder geänderte Vokabeln nachvertonen (fragt den API-Schlüssel ab und erzeugt nur Fehlendes):
+
+```powershell
+node tools/generate-audio.mjs
+```
+
+Mit `--sentences` werden auch die Beispielsätze vertont, mit `--dry-run` nur die Zeichenzahl geschätzt.
+
 ### Eigene Datendateien
 
 `data/*.txt`, eine Zeile pro Eintrag, Felder durch `|` getrennt:

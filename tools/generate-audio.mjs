@@ -12,12 +12,31 @@
 import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import readline from 'node:readline';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'audio');
-const KEY = process.env.ELEVENLABS_API_KEY;
+let KEY = process.env.ELEVENLABS_API_KEY;
 const VOICE = process.env.ELEVENLABS_VOICE_ID || 'JBFqnCBsd6RMkjVDRZzb'; // George – British, warm
-const MODEL = process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2';
+let MODEL = process.env.ELEVENLABS_MODEL || 'eleven_multilingual_v2';
+
+/** Ask for the key in the terminal without echoing it. */
+function askHidden(question) {
+  return new Promise((resolve) => {
+    const rl = readline.createInterface({ input: process.stdin, output: process.stdout, terminal: true });
+    let muted = false;
+    rl._writeToOutput = (s) => {
+      if (!muted) rl.output.write(s);
+      else if (!/^\r?\n$/.test(s)) rl.output.write('*'.repeat(Math.min(s.length, 1)));
+    };
+    rl.question(question, (answer) => {
+      rl.close();
+      process.stdout.write('\n');
+      resolve(answer.trim());
+    });
+    muted = true;
+  });
+}
 const args = new Set(process.argv.slice(2));
 const withSentences = args.has('--sentences');
 const dryRun = args.has('--dry-run');
@@ -53,10 +72,44 @@ const chars = todo.reduce((n, [t]) => n + t.length, 0);
 console.log(`Texte gesamt: ${texts.size}, noch zu erzeugen: ${todo.length} (${chars.toLocaleString('de-DE')} Zeichen)`);
 console.log(`Stimme: ${VOICE} · Modell: ${MODEL}`);
 if (dryRun) process.exit(0);
+if (!todo.length) {
+  console.log('Alle Aufnahmen sind schon vorhanden.');
+  process.exit(0);
+}
 if (!KEY) {
-  console.error('\nKein API-Schlüssel gefunden. Setze ihn in PowerShell mit:\n  $env:ELEVENLABS_API_KEY = "dein-schlüssel"\n');
+  console.log('\nFüge jetzt deinen ElevenLabs-API-Schlüssel ein (Strg+V oder Rechtsklick) und drücke Enter.');
+  console.log('Er wird nirgends gespeichert und nur an ElevenLabs gesendet.');
+  KEY = await askHidden('API-Schlüssel: ');
+}
+if (!KEY) {
+  console.error('Kein Schlüssel eingegeben – abgebrochen.');
   process.exit(1);
 }
+
+// Check the remaining credits and pick a model that fits, unless one was set explicitly.
+try {
+  const sub = await fetch('https://api.elevenlabs.io/v1/user/subscription', { headers: { 'xi-api-key': KEY } });
+  if (sub.status === 401) {
+    console.error('Der Schlüssel wurde abgelehnt (401). Prüfe ihn unter elevenlabs.io → API Keys.');
+    process.exit(1);
+  }
+  if (sub.ok) {
+    const s = await sub.json();
+    const left = (s.character_limit ?? 0) - (s.character_count ?? 0);
+    console.log(`Verfügbares Guthaben: ${left.toLocaleString('de-DE')} Credits (Tarif: ${s.tier ?? 'unbekannt'})`);
+    if (!process.env.ELEVENLABS_MODEL && left < chars && left >= Math.ceil(chars / 2)) {
+      MODEL = 'eleven_flash_v2_5';
+      console.log('Für das Standardmodell reicht das Guthaben nicht – nutze das günstigere Flash-Modell (halbe Credits pro Zeichen).');
+    } else if (left < Math.ceil(chars / 2)) {
+      console.log('Das Guthaben reicht nicht für alle Aufnahmen. Es werden so viele wie möglich erzeugt; später einfach erneut starten.');
+      if (!process.env.ELEVENLABS_MODEL) MODEL = 'eleven_flash_v2_5';
+    }
+  }
+} catch {
+  /* subscription check is optional */
+}
+console.log(`Erzeuge mit Modell ${MODEL} …`);
+index.model = MODEL;
 mkdirSync(join(OUT, 'w'), { recursive: true });
 mkdirSync(join(OUT, 's'), { recursive: true });
 
