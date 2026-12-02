@@ -4,7 +4,7 @@ import { icon } from '../ui/icons.js';
 import { button, segmented, toggle, dialog, toast } from '../ui/components.js';
 import { store, APP_VERSION } from '../core/store.js';
 import { vocab, syncCustomWords } from '../core/vocab.js';
-import { stt, speak, englishVoices, hasEnglishVoice, missingEnglishVoice, pickVoice } from '../core/speech.js';
+import { stt, speak, englishVoices, hasEnglishVoice, missingEnglishVoice, pickVoice, recorded } from '../core/speech.js';
 import { voiceHelp } from '../ui/voicehelp.js';
 import { applyTheme } from '../ui/theme.js';
 import { refreshChrome } from '../ui/shell.js';
@@ -197,7 +197,8 @@ export function render() {
 
     group('Audio & Aussprache', [
       rowItem('Akzent', segmented([{ value: 'en-GB', label: 'Britisch' }, { value: 'en-US', label: 'Amerikanisch' }], st.accent, (v) => { set('accent', v, { rerender: true }); speak('Hello, nice to meet you.'); }, { label: 'Akzent' }), { ic: 'speaker', tone: 'teal', stacked: true }),
-      voices.length ? rowItem('Stimme', voiceSelect(voices), { ic: 'wave', tone: 'teal', stacked: true, sub: `${voices.length} englische ${voices.length === 1 ? 'Stimme' : 'Stimmen'} auf diesem Gerät` }) : null,
+      recorded.count ? rowItem('Aussprache-Aufnahmen', h('span', { class: 'muted' }, `${fmt(recorded.count)} Aufnahmen`), { ic: 'speaker', tone: 'green', sub: 'Professionelle ElevenLabs-Stimme. Texte ohne Aufnahme liest die Gerätestimme vor.' }) : null,
+      voices.length ? rowItem(recorded.count ? 'Ersatzstimme' : 'Stimme', voiceSelect(voices), { ic: 'wave', tone: 'teal', stacked: true, sub: `${voices.length} englische ${voices.length === 1 ? 'Stimme' : 'Stimmen'} auf diesem Gerät` }) : null,
       rowItem('Sprechtempo', h('div', { class: 'range-wrap' }, rate, rateVal), { ic: 'clock', tone: 'teal' }),
       rowItem('Automatisch vorlesen', toggle(st.autoplay, (v) => set('autoplay', v), { label: 'Automatisch vorlesen' }), { ic: 'speaker', tone: 'teal' }),
       rowItem('Hörübungen', toggle(st.listening && hasEnglishVoice(), (v) => set('listening', v), { label: 'Hörübungen', disabled: !hasEnglishVoice() }), { ic: 'ear', tone: 'teal', sub: hasEnglishVoice() ? null : 'Benötigt eine englische Stimme.' }),

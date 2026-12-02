@@ -2,7 +2,7 @@
 import { store } from './core/store.js';
 import { loadVocab, vocab } from './core/vocab.js';
 import { buildPath } from './core/path.js';
-import { initSpeech } from './core/speech.js';
+import { initSpeech, loadRecordedAudio } from './core/speech.js';
 import { ensureQuests } from './core/gamify.js';
 import { mountShell, refreshChrome } from './ui/shell.js';
 import { applyTheme } from './ui/theme.js';
@@ -17,6 +17,7 @@ async function boot() {
   store.load();
   applyTheme();
   initSpeech();
+  loadRecordedAudio();
   const app = document.getElementById('app');
   try {
     await loadVocab();

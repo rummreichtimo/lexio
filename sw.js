@@ -1,6 +1,6 @@
 // Service worker: precache the app shell and vocabulary, serve offline.
 // Bump VERSION whenever files change so clients pick up the update.
-const VERSION = 'lexio-v1.0.2';
+const VERSION = 'lexio-v1.1.0';
 
 const SHELL = [
   './',
@@ -99,7 +99,8 @@ self.addEventListener('fetch', (event) => {
       const key = req.mode === 'navigate' ? 'index.html' : req;
       const network = fetch(req, { cache: 'no-cache' })
         .then((res) => {
-          if (res.ok && res.type === 'basic') cache.put(key, res.clone());
+          // Only full responses can be cached (audio may arrive as 206 partial content).
+          if (res.status === 200 && res.type === 'basic') cache.put(key, res.clone()).catch(() => {});
           return res;
         })
         .catch(() => null);
