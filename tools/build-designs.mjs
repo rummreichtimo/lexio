@@ -147,7 +147,7 @@ function tokens(d, c, scheme) {
   out['--success-btn-deep'] = mix(out['--green-band'], '#000000', 0.28);
   out['--on-success'] = out['--green-on'];
 
-  out['--material'] = rgba(B, 0.8);
+  out['--material'] = rgba(B, 0.94); // near-opaque: stats must stay readable over animated backdrops
   out['--material-line'] = rgba(T, dark ? 0.1 : 0.08);
   out['--scrim'] = dark ? 'rgba(0, 0, 0, 0.6)' : rgba(mix(T, '#000000', 0.5), 0.34);
   out['--shadow-1'] = dark ? 'none' : `0 1px 2px ${rgba(T, 0.05)}, 0 2px 8px ${rgba(T, 0.04)}`;

@@ -8,6 +8,9 @@
 #app { position: relative; z-index: 1; }
 body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: var(--backdrop, none); }
 .fx-layer { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+/* Height of the phone top bar, so backdrop art starts below it instead of being smeared behind it. */
+:root { --bar-top: 57px; }
+@media (min-width: 768px) { :root { --bar-top: 0px; } }
 .player { background: transparent; }
 .player-foot { background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 .player-foot.is-correct, .player-foot.is-wrong, .player-foot.is-warn { -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -112,11 +115,18 @@ body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-event
    ========================================================================== */
 :root[data-design="sakura"] {
   --r-l: 22px;
+  /* Phones: a small sprig in the corner below the top bar, clear of the page titles. Wide screens: the full branch. */
+  --branch-at: right -16px top calc(var(--sat) + var(--bar-top) - 4px) / 140px auto;
+  --moon-at: calc(100% - 62px) calc(var(--sat) + var(--bar-top) + 38px);
   --branch: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 230 170'%3E%3Cdefs%3E%3Cg id='b'%3E%3Ccircle cy='-7' r='6.4'/%3E%3Ccircle cx='6.7' cy='-2.2' r='6.4'/%3E%3Ccircle cx='4.1' cy='5.7' r='6.4'/%3E%3Ccircle cx='-4.1' cy='5.7' r='6.4'/%3E%3Ccircle cx='-6.7' cy='-2.2' r='6.4'/%3E%3C/g%3E%3C/defs%3E%3Cg fill='none' stroke='%238C6A63' stroke-linecap='round'%3E%3Cpath d='M232 10C188 22 150 44 112 58C86 67 62 82 40 104' stroke-width='5'/%3E%3Cpath d='M160 38C152 22 140 14 124 10' stroke-width='3'/%3E%3Cpath d='M112 58C108 80 100 94 86 108' stroke-width='2.6'/%3E%3C/g%3E%3Cg fill='%23F6C0CF'%3E%3Cuse href='%23b' x='122' y='12'/%3E%3Cuse href='%23b' x='86' y='106'/%3E%3Cuse href='%23b' x='190' y='22' fill='%23F2A7BD'/%3E%3Cuse href='%23b' x='60' y='84' fill='%23F8D0DB'/%3E%3Cuse href='%23b' x='146' y='52' fill='%23F2A7BD'/%3E%3C/g%3E%3Cg fill='%23C2416A'%3E%3Ccircle cx='122' cy='12' r='2.4'/%3E%3Ccircle cx='86' cy='106' r='2.4'/%3E%3Ccircle cx='190' cy='22' r='2.4'/%3E%3Ccircle cx='60' cy='84' r='2.4'/%3E%3Ccircle cx='146' cy='52' r='2.4'/%3E%3C/g%3E%3Cellipse cx='40' cy='104' rx='3.4' ry='5' fill='%23E58FA6' transform='rotate(40 40 104)'/%3E%3C/svg%3E");
-  --backdrop: var(--branch) no-repeat right -6px top calc(var(--sat) - 4px) / 230px auto, radial-gradient(ellipse 70% 40% at 100% 0%, rgba(246, 192, 207, 0.45), transparent 70%), radial-gradient(ellipse 60% 40% at 0% 100%, rgba(253, 226, 210, 0.6), transparent 70%), var(--bg);
+  --backdrop: var(--branch) no-repeat var(--branch-at), radial-gradient(ellipse 70% 40% at 100% 0%, rgba(246, 192, 207, 0.45), transparent 70%), radial-gradient(ellipse 60% 40% at 0% 100%, rgba(253, 226, 210, 0.6), transparent 70%), var(--bg);
+}
+@media (min-width: 768px) {
+  :root[data-design="sakura"] { --branch-at: right -6px top calc(var(--sat) - 4px) / 230px auto; --moon-at: calc(100% - 92px) calc(var(--sat) + 54px); }
 }
 :root[data-design="sakura"][data-scheme="dark"] {
-  --backdrop: radial-gradient(circle at 16% 9%, rgba(255, 246, 230, 0.95) 0 26px, rgba(255, 240, 220, 0.18) 28px, transparent 90px), var(--branch) no-repeat right -6px top calc(var(--sat) - 4px) / 230px auto, radial-gradient(ellipse 70% 45% at 100% 0%, rgba(240, 141, 174, 0.18), transparent 70%), var(--bg);
+  /* The moon hangs behind the branch, both below the top bar. */
+  --backdrop: var(--branch) no-repeat var(--branch-at), radial-gradient(circle at var(--moon-at), rgba(255, 246, 230, 0.95) 0 20px, rgba(255, 240, 220, 0.18) 22px, transparent 72px), radial-gradient(ellipse 70% 45% at 100% 0%, rgba(240, 141, 174, 0.18), transparent 70%), var(--bg);
 }
 :root[data-design="sakura"][data-scheme="dark"] body::before { filter: saturate(0.85); }
 [data-design="sakura"] .page-head h1 { font-weight: 700; letter-spacing: 0.01em; }

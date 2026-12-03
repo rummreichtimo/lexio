@@ -1,6 +1,6 @@
 // Service worker: precache the app shell and vocabulary, serve offline.
 // Bump VERSION whenever files change so clients pick up the update.
-const VERSION = 'lexio-v1.2.0';
+const VERSION = 'lexio-v1.2.1';
 // Web fonts of the designs: cached once, kept across app updates (cache first).
 const FONT_CACHE = 'lexio-fonts-v1';
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];

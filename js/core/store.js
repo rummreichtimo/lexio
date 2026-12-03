@@ -2,7 +2,7 @@
 import { debounce, todayKey } from './util.js';
 
 const KEY = 'lexio.state.v1';
-export const APP_VERSION = '1.2.0';
+export const APP_VERSION = '1.2.1';
 export const SCHEMA = 1;
 
 export const DEFAULT_SETTINGS = {

@@ -94,7 +94,7 @@
   --success-btn: #4F823F;
   --success-btn-deep: #395E2D;
   --on-success: #FFFFFF;
-  --material: rgba(252, 244, 241, 0.8);
+  --material: rgba(252, 244, 241, 0.94);
   --material-line: rgba(58, 46, 51, 0.08);
   --scrim: rgba(29, 23, 26, 0.34);
   --shadow-1: 0 1px 2px rgba(58, 46, 51, 0.05), 0 2px 8px rgba(58, 46, 51, 0.04);
@@ -220,7 +220,7 @@
   --success-btn: #8BC37A;
   --success-btn-deep: #648C58;
   --on-success: #1A1424;
-  --material: rgba(26, 20, 36, 0.8);
+  --material: rgba(26, 20, 36, 0.94);
   --material-line: rgba(246, 236, 239, 0.1);
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow-1: none;
@@ -346,7 +346,7 @@
   --success-btn: #2FD35B;
   --success-btn-deep: #229842;
   --on-success: #03040A;
-  --material: rgba(3, 4, 10, 0.8);
+  --material: rgba(3, 4, 10, 0.94);
   --material-line: rgba(233, 236, 245, 0.1);
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow-1: none;
@@ -472,7 +472,7 @@
   --success-btn: #2E7D4F;
   --success-btn-deep: #215A39;
   --on-success: #FFFFFF;
-  --material: rgba(251, 247, 240, 0.8);
+  --material: rgba(251, 247, 240, 0.94);
   --material-line: rgba(23, 42, 80, 0.08);
   --scrim: rgba(12, 21, 40, 0.34);
   --shadow-1: 0 1px 2px rgba(23, 42, 80, 0.05), 0 2px 8px rgba(23, 42, 80, 0.04);
@@ -598,7 +598,7 @@
   --success-btn: #C8F55A;
   --success-btn-deep: #90B041;
   --on-success: #0B0C14;
-  --material: rgba(11, 12, 20, 0.8);
+  --material: rgba(11, 12, 20, 0.94);
   --material-line: rgba(243, 244, 250, 0.1);
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow-1: none;
@@ -724,7 +724,7 @@
   --success-btn: #5BC236;
   --success-btn-deep: #428C27;
   --on-success: #1B1F3B;
-  --material: rgba(27, 31, 59, 0.8);
+  --material: rgba(27, 31, 59, 0.94);
   --material-line: rgba(242, 242, 248, 0.1);
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow-1: none;
@@ -850,7 +850,7 @@
   --success-btn: #8EE06B;
   --success-btn-deep: #66A14D;
   --on-success: #111111;
-  --material: rgba(255, 244, 214, 0.8);
+  --material: rgba(255, 244, 214, 0.94);
   --material-line: rgba(17, 17, 17, 0.08);
   --scrim: rgba(9, 9, 9, 0.34);
   --shadow-1: 0 1px 2px rgba(17, 17, 17, 0.05), 0 2px 8px rgba(17, 17, 17, 0.04);
@@ -976,7 +976,7 @@
   --success-btn: #9DBF86;
   --success-btn-deep: #718A60;
   --on-success: #0A0A0A;
-  --material: rgba(10, 10, 10, 0.8);
+  --material: rgba(10, 10, 10, 0.94);
   --material-line: rgba(237, 230, 214, 0.1);
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow-1: none;
@@ -1102,7 +1102,7 @@
   --success-btn: #2B8348;
   --success-btn-deep: #1F5E34;
   --on-success: #FFFFFF;
-  --material: rgba(251, 250, 244, 0.8);
+  --material: rgba(251, 250, 244, 0.94);
   --material-line: rgba(31, 42, 68, 0.08);
   --scrim: rgba(16, 21, 34, 0.34);
   --shadow-1: 0 1px 2px rgba(31, 42, 68, 0.05), 0 2px 8px rgba(31, 42, 68, 0.04);
@@ -1228,7 +1228,7 @@
   --success-btn: #2F7A4F;
   --success-btn-deep: #225839;
   --on-success: #FFFFFF;
-  --material: rgba(251, 251, 248, 0.8);
+  --material: rgba(251, 251, 248, 0.94);
   --material-line: rgba(22, 24, 29, 0.08);
   --scrim: rgba(11, 12, 15, 0.34);
   --shadow-1: 0 1px 2px rgba(22, 24, 29, 0.05), 0 2px 8px rgba(22, 24, 29, 0.04);
@@ -1354,7 +1354,7 @@
   --success-btn: #2E864A;
   --success-btn-deep: #216035;
   --on-success: #FFFFFF;
-  --material: rgba(242, 239, 232, 0.8);
+  --material: rgba(242, 239, 232, 0.94);
   --material-line: rgba(20, 20, 20, 0.08);
   --scrim: rgba(10, 10, 10, 0.34);
   --shadow-1: 0 1px 2px rgba(20, 20, 20, 0.05), 0 2px 8px rgba(20, 20, 20, 0.04);
