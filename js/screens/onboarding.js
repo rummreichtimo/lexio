@@ -1,8 +1,9 @@
-// First-run onboarding: welcome, goal, accent, placement test.
+// First-run onboarding: welcome, design, goal, accent, placement test.
 import { h } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { button } from '../ui/components.js';
 import { logo } from '../ui/shell.js';
+import { designPicker } from '../ui/designpicker.js';
 import { store } from '../core/store.js';
 import { vocab } from '../core/vocab.js';
 import { speak, missingEnglishVoice } from '../core/speech.js';
@@ -57,6 +58,12 @@ export function showOnboarding() {
       ),
       button('Los geht’s', { block: true, onClick: () => go(1) }),
     ],
+    () => [
+      h('h1', null, 'Wähle dein Design'),
+      h('p', { class: 'ob-lead' }, 'Zehn Looks, von Kirschblüten bis Sternenfeld. Tippe eins an, die App wechselt sofort. Du kannst es jederzeit in den Einstellungen ändern.'),
+      designPicker(),
+      button('Weiter', { block: true, onClick: () => go(2) }),
+    ],
     () => {
       const name = h('input', { type: 'text', class: 'ob-input', placeholder: 'Wie dürfen wir dich nennen? (optional)', value: s.profile.name, maxlength: 30, autocomplete: 'given-name', 'aria-label': 'Name' });
       name.addEventListener('input', () => { s.profile.name = name.value.trim(); });
@@ -65,7 +72,7 @@ export function showOnboarding() {
         h('p', { class: 'ob-lead' }, 'Wie viel möchtest du täglich lernen? Du kannst das jederzeit ändern – und natürlich immer mehr lernen.'),
         name,
         choice(s.settings.dailyGoal, (v) => { s.settings.dailyGoal = v; render(); }, GOALS.map((g) => ({ value: g.value, title: `${g.title} · ${g.value} XP`, text: g.text }))),
-        button('Weiter', { block: true, onClick: () => go(2) }),
+        button('Weiter', { block: true, onClick: () => go(3) }),
       ];
     },
     () => [
@@ -76,7 +83,7 @@ export function showOnboarding() {
         { value: 'en-US', title: 'Amerikanisches Englisch', text: 'wie in New York' },
       ]),
       missingEnglishVoice() ? h('div', { class: 'card voice-card' }, voiceHelp()) : null,
-      button('Weiter', { block: true, onClick: () => go(3) }),
+      button('Weiter', { block: true, onClick: () => go(4) }),
     ],
     () => [
       h('div', { class: 'ob-hero-icon' }, icon('target', { size: 44 })),

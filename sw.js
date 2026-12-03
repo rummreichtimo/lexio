@@ -1,14 +1,19 @@
 // Service worker: precache the app shell and vocabulary, serve offline.
 // Bump VERSION whenever files change so clients pick up the update.
-const VERSION = 'lexio-v1.1.0';
+const VERSION = 'lexio-v1.2.0';
+// Web fonts of the designs: cached once, kept across app updates (cache first).
+const FONT_CACHE = 'lexio-fonts-v1';
+const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 const SHELL = [
   './',
   'index.html',
   'manifest.webmanifest',
+  'css/tokens.css',
   'css/base.css',
   'css/layout.css',
   'css/player.css',
+  'css/designs.css',
   'assets/icon.svg',
   'assets/icon-192.png',
   'assets/apple-touch-icon.png',
@@ -33,6 +38,9 @@ const SHELL = [
   'js/ui/launch.js',
   'js/ui/shell.js',
   'js/ui/theme.js',
+  'js/ui/designs.js',
+  'js/ui/designpicker.js',
+  'js/ui/fx.js',
   'js/ui/voicehelp.js',
   'js/exercises/index.js',
   'js/exercises/common.js',
@@ -79,7 +87,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== FONT_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -92,6 +100,18 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (FONT_HOSTS.includes(url.hostname)) {
+    event.respondWith(
+      caches.open(FONT_CACHE).then(async (cache) => {
+        const hit = await cache.match(req);
+        if (hit) return hit;
+        const res = await fetch(req);
+        if (res.ok || res.type === 'opaque') cache.put(req, res.clone()).catch(() => {});
+        return res;
+      }),
+    );
+    return;
+  }
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(

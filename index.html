@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lexio – Englischer Wortschatz B1–C2</title>
   <meta name="description" content="Erweitere deinen englischen Wortschatz von B1 bis C2: Lernpfad, Spaced Repetition, Hörübungen und Statistiken. Kostenlos, ohne Werbung, offline nutzbar.">
-  <meta name="theme-color" content="#f2f2f7">
+  <meta name="theme-color" content="#FCF4F1">
   <meta name="color-scheme" content="light dark">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -18,23 +18,40 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="modulepreload" href="js/main.js">
   <link rel="preload" href="data/b1.txt" as="fetch" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <script>
-    // Apply the saved theme before first paint to avoid a flash.
+    // Apply the saved design before first paint so the app never flashes in another look.
     try {
-      var t = localStorage.getItem('lexio.theme');
-      if (t === 'light' || t === 'dark') {
-        document.documentElement.dataset.theme = t;
-        document.documentElement.dataset.lexioTheme = '1';
+      var ls = localStorage, root = document.documentElement;
+      var design = ls.getItem('lexio.design') || 'sakura';
+      var scheme = ls.getItem('lexio.scheme') || 'light';
+      if (ls.getItem('lexio.night') !== '0' && design === 'sakura') {
+        var mode = ls.getItem('lexio.theme') || 'system';
+        scheme = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      root.dataset.design = design;
+      root.dataset.scheme = scheme;
+      root.style.colorScheme = scheme;
+      var fonts = ls.getItem('lexio.fonts');
+      if (fonts && fonts.indexOf('https://fonts.googleapis.com/') === 0) {
+        var l = document.createElement('link');
+        l.id = 'design-fonts';
+        l.rel = 'stylesheet';
+        l.href = fonts;
+        document.head.appendChild(l);
       }
     } catch (e) {}
   </script>
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/player.css">
+  <link rel="stylesheet" href="css/designs.css">
   <style>
     .boot { min-height: 100dvh; display: grid; place-items: center; align-content: center; gap: 14px; }
-    .boot-logo { width: 72px; height: 72px; border-radius: 18px; background: linear-gradient(145deg, #7471f5, #4744c7); box-shadow: 0 10px 30px rgba(88, 86, 214, .35); animation: boot 1.2s ease-in-out infinite; }
-    .boot p { font: 700 1rem/1 ui-rounded, system-ui, sans-serif; color: rgba(60, 60, 67, .6); }
+    .boot-logo { width: 72px; height: 72px; border-radius: 18px; background: linear-gradient(145deg, var(--logo-a), var(--logo-b)); box-shadow: 0 10px 30px color-mix(in srgb, var(--logo-a) 35%, transparent); animation: boot 1.2s ease-in-out infinite; }
+    .boot p { font: 700 1rem/1 var(--font-round); color: var(--text-2); }
     @keyframes boot { 50% { transform: scale(.94); } }
   </style>
   <script type="module" src="js/main.js"></script>

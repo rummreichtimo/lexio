@@ -1,4 +1,4 @@
-// Settings in iOS-style grouped lists: learning, audio, appearance, data, install.
+// Settings in grouped lists: design, learning, audio, appearance, data, install.
 import { h } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
 import { button, segmented, toggle, dialog, toast } from '../ui/components.js';
@@ -6,7 +6,8 @@ import { store, APP_VERSION } from '../core/store.js';
 import { vocab, syncCustomWords } from '../core/vocab.js';
 import { stt, speak, englishVoices, hasEnglishVoice, missingEnglishVoice, pickVoice, recorded } from '../core/speech.js';
 import { voiceHelp } from '../ui/voicehelp.js';
-import { applyTheme } from '../ui/theme.js';
+import { applyTheme, currentDesign } from '../ui/theme.js';
+import { designPicker } from '../ui/designpicker.js';
 import { refreshChrome } from '../ui/shell.js';
 import { router } from '../router.js';
 import { startPlacement } from '../ui/launch.js';
@@ -136,11 +137,20 @@ function voiceSelect(voices) {
   return select;
 }
 
+const FX_LABEL = {
+  petals: 'Fallende Kirschblüten, bei richtigen Antworten ein Blütenwirbel.',
+  stars: 'Funkelnde Sterne und Sternschnuppen, am Lektionsende ein Sprung in den Hyperraum.',
+  orbs: 'Langsam wandernde Leuchtwolken, Lichtringe bei richtigen Antworten.',
+  pixels: 'Blinkender Pixelhimmel, Münzen bei richtigen Antworten.',
+  dust: 'Schwebender Goldstaub, Funkeln bei richtigen Antworten.',
+};
+
 const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 export function render() {
   const st = s();
+  const design = currentDesign();
   const voices = englishVoices();
 
   const nameInput = h('input', { type: 'text', class: 'set-input', value: store.state.profile.name, placeholder: 'Optional', maxlength: 30, autocomplete: 'given-name', 'aria-label': 'Dein Name' });
@@ -183,6 +193,12 @@ export function render() {
     { class: 'page page-settings' },
     h('header', { class: 'page-head' }, h('h1', null, 'Einstellungen')),
 
+    h('section', { class: 'group' },
+      h('h2', { class: 'group-title' }, 'Design'),
+      designPicker({ onChange: () => router.refresh() }),
+      h('p', { class: 'group-foot' }, `Aktiv: ${design.name}. Fortschritt und Einstellungen bleiben beim Wechsel erhalten.`),
+    ),
+
     group('Profil', [rowItem('Name', nameInput, { ic: 'user' })]),
 
     group('Lernen', [
@@ -212,7 +228,8 @@ export function render() {
     ]),
 
     group('Darstellung', [
-      rowItem('Erscheinungsbild', segmented([{ value: 'system', label: 'System' }, { value: 'light', label: 'Hell' }, { value: 'dark', label: 'Dunkel' }], st.theme, (v) => set('theme', v, { theme: true }), { label: 'Erscheinungsbild' }), { ic: 'moon', tone: 'indigo', stacked: true }),
+      design.night ? rowItem('Tag oder Nacht', segmented([{ value: 'system', label: 'Wie Gerät' }, { value: 'light', label: 'Tag' }, { value: 'dark', label: 'Nacht' }], st.theme, (v) => set('theme', v, { theme: true }), { label: 'Tag oder Nacht' }), { ic: 'moon', tone: 'indigo', stacked: true, sub: `${design.name} gibt es auch als Nachtversion.` }) : null,
+      rowItem('Hintergrund-Animation', toggle(st.ambient && !!design.fx, (v) => set('ambient', v, { theme: true }), { label: 'Hintergrund-Animation', disabled: !design.fx }), { ic: 'sparkle', tone: 'indigo', sub: design.fx ? FX_LABEL[design.fx] : 'Dieses Design kommt ohne Animation aus.' }),
       rowItem('Bewegung reduzieren', toggle(st.reduceMotion, (v) => set('reduceMotion', v, { theme: true }), { label: 'Bewegung reduzieren' }), { ic: 'eye', tone: 'indigo', sub: 'Weniger Animationen und kein Konfetti.' }),
     ]),
 

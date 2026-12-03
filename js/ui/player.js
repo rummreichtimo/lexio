@@ -246,6 +246,7 @@ export function startSession(session) {
       if (res.speaking) st.speaking += 1;
       playSound('correct');
       haptic('success');
+      window.dispatchEvent(new CustomEvent('lexio:fx', { detail: { kind: 'correct' } }));
     } else {
       st.wrong += 1;
       st.combo = 0;

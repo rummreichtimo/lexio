@@ -4,6 +4,7 @@ import { icon } from './icons.js';
 import { speak } from '../core/speech.js';
 import { reducedMotion } from '../core/util.js';
 import { STAGES } from '../core/srs.js';
+import { fxCelebrate } from './fx.js';
 
 export function button(label, { variant = 'primary', icon: ic, onClick, block = false, size = '', disabled = false, type = 'button', cls = '', aria } = {}) {
   return h(
@@ -230,6 +231,8 @@ export function openSheet({ title, content, onClose, wide = false }) {
 // ---------- Confetti ----------
 export function confetti({ count = 140, duration = 2400 } = {}) {
   if (reducedMotion()) return;
+  // Designs with an ambient layer celebrate in their own style (petals, warp jump, coins …).
+  if (fxCelebrate()) return;
   const canvas = h('canvas', { class: 'confetti', 'aria-hidden': 'true' });
   document.body.append(canvas);
   const dpr = Math.min(2, window.devicePixelRatio || 1);

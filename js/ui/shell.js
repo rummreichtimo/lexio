@@ -24,7 +24,7 @@ export function logo(size = 34) {
   return h('span', {
     class: 'logo',
     'aria-hidden': 'true',
-    html: `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7471F5"/><stop offset="1" stop-color="#4744C7"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#${id})"/><path d="M19 15.5h26a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H32.5l-9.5 7.5v-7.5h-4a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8Z" fill="#fff"/><path d="m23.5 29.5 6 6 11.5-11.5" fill="none" stroke="#2FC45A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    html: `<svg width="${size}" height="${size}" viewBox="0 0 64 64"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--logo-a)"/><stop offset="1" style="stop-color:var(--logo-b)"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#${id})"/><path d="M19 15.5h26a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H32.5l-9.5 7.5v-7.5h-4a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8Z" style="fill:var(--logo-mark)"/><path d="m23.5 29.5 6 6 11.5-11.5" fill="none" style="stroke:var(--logo-check)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
   });
 }
 

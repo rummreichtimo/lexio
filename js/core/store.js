@@ -2,11 +2,13 @@
 import { debounce, todayKey } from './util.js';
 
 const KEY = 'lexio.state.v1';
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.2.0';
 export const SCHEMA = 1;
 
 export const DEFAULT_SETTINGS = {
-  theme: 'system', // system | light | dark
+  design: 'sakura', // see js/ui/designs.js
+  theme: 'system', // Tag/Nacht for designs with a night variant: system | light | dark
+  ambient: true, // animated design background
   dailyGoal: 30, // XP per day
   direction: 'balanced', // balanced | en-de | de-en
   tolerance: 'normal', // strict | normal | lenient
